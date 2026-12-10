@@ -1,0 +1,49 @@
+{
+  "measurements": {
+    "PC22_0094": {
+      "event": "PC2202L1_ROV07_081",
+      "host_id": "PC22_0093",
+      "host": "Muricea pendula",
+      "width_mm": 32.35,
+      "px_per_mm": 2.782
+    },
+    "PC22_0130": {
+      "event": "PC2202L1_ROV11_132",
+      "host_id": "PC22_0129",
+      "host": "Swiftia exserta",
+      "width_mm": 7.09,
+      "px_per_mm": 15.948
+    },
+    "PC22_0244": {
+      "event": "PC2202L1_ROV24_317",
+      "host_id": "PC22_0242",
+      "host": "Thesea nivea",
+      "width_mm": null
+    },
+    "PC22_0305": {
+      "event": "PC2202L1_ROV28_412",
+      "host_id": "PC22_0304",
+      "host": "Thesea guadalupensis",
+      "width_mm": 1.74,
+      "px_per_mm": 36.305
+    },
+    "PC22_0309": {
+      "event": "PC2202L1_ROV28_414",
+      "host_id": "PC22_0307",
+      "host": "Thesea rubra",
+      "width_mm": 5.75,
+      "px_per_mm": 11.652
+    },
+    "PC22_0353": {
+      "event": "PC2202L1_ROV33_462",
+      "host_id": "PC22_0352",
+      "host": "Muricea pendula",
+      "width_mm": 20.92,
+      "px_per_mm": 5.735
+    }
+  },
+  "min_Muricea_over_max_other": 2.953,
+  "lower_Muricea_mm_at_minus25pct_span_plus5pct_scale": 14.95,
+  "upper_other_mm_at_plus25pct_span_minus5pct_scale": 9.32,
+  "symmetric_proportional_width_error_to_tie": 0.4941
+}

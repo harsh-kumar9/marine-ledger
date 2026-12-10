@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-10",
+  "sources": {
+    "gorgdata": {
+      "url": "https://portal.boldsystems.org/api/documents/eAErSaywSkvMzcyptHLPL0rPz8tPTi3ISMzJTElMtU4rzckBAN1CDQ0=/download?format=json",
+      "lookup": "https://portal.boldsystems.org/api/query?query=tax:family:Gorgonocephalidae&extent=full",
+      "download_sha256": "400d3a1f9f7650285860da3fc6c70ef51051c34b7650279433472549f149dd17",
+      "file": "gorgdata.ndjson.gz",
+      "sha256": "ac01a121a20dcd857fa897790ae57665b949eb08387fc15f6db8df2d05ecb44d"
+    },
+    "astracmedata": {
+      "url": "https://portal.boldsystems.org/api/documents/eAErSaywSk_NKy22ciwuKUpMzk21TivNyQEAa9wJAg==/download?format=json",
+      "lookup": "https://portal.boldsystems.org/api/query?query=tax:genus:Astracme&extent=full",
+      "download_sha256": "e9ce370b68c1bd79346062c2d29cfc15dddfe7faa5ba6af52b2d0e27ef299c7f",
+      "file": "astracmedata.ndjson.gz",
+      "sha256": "63372701a1a652266e69af8dd466fe1bf2c24b5750e3aa8e1d874894d4a9907c"
+    },
+    "astrophytondata": {
+      "url": "https://portal.boldsystems.org/api/documents/eAErSaywSk_NKy22ciwuKcovyKgsyc-zTivNyQEAjA4KfQ==/download?format=json",
+      "lookup": "https://portal.boldsystems.org/api/query?query=tax:genus:Astrophyton&extent=full",
+      "download_sha256": "a1631d7d52899d461be14cb0ab1eafb1e43186b823d16ff94bc529bcc19d452d",
+      "file": "astrophytondata.ndjson.gz",
+      "sha256": "625b87cc7b9d6d4db782ad9fcfa16f8218fe64b2feaae7339cff02894cd4adf7"
+    },
+    "gorg": {
+      "url": "https://portal.boldsystems.org/api/documents/eAErSaywSkvMzcyptHLPL0rPz8tPTi3ISMzJTElMtU4rzckBAN1CDQ0=?format=json",
+      "download_sha256": "f588ef0c29e8dfc0d8d25164d9f398f036f3e454f2d77525ea397f58e673f6e3",
+      "file": "gorg.json.gz",
+      "sha256": "276e46d9b5af0ee154cd705df0fd92bb84dd52309f0fd9c9a11c1b8c1175310b"
+    },
+    "sjp": {
+      "url": "https://portal.boldsystems.org/api/documents/eAHLTCm2KijKT04tLs5MsQr18QnyNzQ21DW0tE4rzckBAKcaCik=?format=json",
+      "lookup": "https://portal.boldsystems.org/api/query?query=ids:processid:ULLRO131-19&extent=full",
+      "download_sha256": "e1afffd7ef0a529fe38c60044a813bf2e89ae86a6d60d98edad888a71dd74337",
+      "file": "sjp.json.gz",
+      "sha256": "7aeb99134bfa2302a64eb3a3c0896d10771b68053e98fdbce11dd9a4531345c6"
+    },
+    "aea": {
+      "url": "https://portal.boldsystems.org/api/documents/eAFLysyzKi3KtHLy93GxcnR1NLQwt7BOK83JAQBpagfm?format=json",
+      "lookup": "https://portal.boldsystems.org/api/query?query=bin:uri:BOLD:AEA1878&extent=full",
+      "download_sha256": "e1afffd7ef0a529fe38c60044a813bf2e89ae86a6d60d98edad888a71dd74337",
+      "file": "aea.json.gz",
+      "sha256": "7aeb99134bfa2302a64eb3a3c0896d10771b68053e98fdbce11dd9a4531345c6"
+    },
+    "astrocyclus": {
+      "url": "https://portal.boldsystems.org/api/documents/eAErSaywSk_NKy22ciwuKcpPrkzOKS22TivNyQEAi2sKbg==?format=json",
+      "lookup": "https://portal.boldsystems.org/api/query?query=tax:genus:Astrocyclus&extent=full",
+      "download_sha256": "e1afffd7ef0a529fe38c60044a813bf2e89ae86a6d60d98edad888a71dd74337",
+      "file": "astrocyclus.json.gz",
+      "sha256": "7aeb99134bfa2302a64eb3a3c0896d10771b68053e98fdbce11dd9a4531345c6"
+    },
+    "genfound": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=Astrophyton%5BOrganism%5D&retmax=400&retmode=json&idtype=acc",
+      "download_sha256": "03b8309ff2095551c0ae61c2897e71a0eccd47e5a8e0bbe0baab85bb227dc7c5",
+      "file": "genfound.json.gz",
+      "sha256": "5ed878b34c38bfd8553bb259f599f238a2356fca2df35c9ee44c916e98f0e279"
+    },
+    "genref": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=Astrocyclus%5BOrganism%5D&retmax=400&retmode=json&idtype=acc",
+      "download_sha256": "61dfa6f7636a323cfef695db55824ece0874b29acd4667c9681a45a228d57a0e",
+      "file": "genref.json.gz",
+      "sha256": "0097a0a06cf2b4f9fb29492b706db75919637936f5939fa6ac5c4b96aa681bf9"
+    },
+    "txref": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=txid3257222%5BOrganism%3Aexp%5D&retmax=400&retmode=json&idtype=acc",
+      "download_sha256": "7af7eca3b57ebce56fe2c07aabe716aa95e6e61ef97364bb19957e7f6cc94f88",
+      "file": "txref.json.gz",
+      "sha256": "97dcd4c72d4699317b2945f2739ba9de58c95059246dc9e93b948b4798f1096f"
+    },
+    "strains": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=txid941151%5BOrganism%3Aexp%5D&retmax=400&retmode=json&idtype=acc",
+      "download_sha256": "f0f901145873f206f6806fa07cf9ecd2c88a0ca762d62181cf303b0850b009d8",
+      "file": "strains.json.gz",
+      "sha256": "b036793faef8c91abfa9ae71ea3a22b3673c5932aaa127b60d71c2453cc88049"
+    },
+    "calds": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=Astracme%5BOrganism%5D&retmax=400&retmode=json&idtype=acc",
+      "download_sha256": "2a78879064f1f66804ad719a05330301a6b8db3d0bbb8a69ea603aae373ecf28",
+      "file": "calds.json.gz",
+      "sha256": "6593ebd6830c15f94c4c29be6d5fae83537353e7c061cbb590df5e46de3457e3"
+    },
+    "txtall": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=nuccore&id=KU895106,KU672462,KU672426,KT936070,KT936069,KT936068,AB758799,AB605160,AB605113,AB605064,AB758774,AB605150&report=genbank&retmode=text",
+      "download_sha256": "421964722f63baa42be72ef58fe544e6dd838c6a3dbc6265241d8ba81d433361",
+      "file": "txtall.gb.gz",
+      "sha256": "f5539024acd7e4a2b55016373643b57cb4e5f18a2444cdf74c38c771a1d8ec9d"
+    },
+    "compareall": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=nuccore&id=KU895096,AB605103,AB605054&report=genbank&retmode=text",
+      "download_sha256": "8e76aefe398b87990d8b58a4d46435d95bd2b799f22ab8a61781dd2fc361c9ef",
+      "file": "compareall.gb.gz",
+      "sha256": "4cc4df743c4cdb3f8818b5c9683da51f4f49a77e3bda3a10a148bc727a4e45ab"
+    },
+    "genrna": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=nuccore&id=AB605053,AB605063,AB605065&report=genbank&retmode=text",
+      "download_sha256": "c3478b0ad68f27177026b3f79d5fcba808bf788f3fa14cb11ee7b559ecffd354",
+      "file": "genrna.gb.gz",
+      "sha256": "f714a67c08edb23d0e2bd0c89c483bc5e1dbbcc1436df19c624fa00bc01ebc2c"
+    },
+    "coi5131": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=UF5131%5BAll%20Fields%5D&retmax=200&retmode=json&idtype=acc",
+      "download_sha256": "c1c234674b6905c44d56f87a48bf0b837226cb81a9eb65260754d8da2ce6e03d",
+      "file": "coi5131.json.gz",
+      "sha256": "6e47b227e02607b78ac730a5d0377a83f8d8288e2de74a2de6f673d779b7d4ee"
+    },
+    "g5131": {
+      "url": "https://api.gbif.org/v1/occurrence/899567931/verbatim",
+      "download_sha256": "09a43a28f8b2bbcf711f53e2095f12fd0e0bfddee653dc6f073cff7f099ae62f",
+      "file": "g5131.json.gz",
+      "sha256": "24f8583b39a84914f12d5fe91dd56cc83052cc8c4dd98a84c9cb1b3389cd06e1"
+    },
+    "g5053": {
+      "url": "https://api.gbif.org/v1/occurrence/899567305/verbatim",
+      "download_sha256": "0dcfccce0dad4b08ac4e2643ab8471242af04d75b0c1b3cb699c88ccb27fcea8",
+      "file": "g5053.json.gz",
+      "sha256": "f29ca8fca1f5794457aa6fa3077f0db4ba0f2d244f4ed58ea47c29fb670e3841"
+    },
+    "gb11067": {
+      "url": "https://api.gbif.org/v1/occurrence/899641207/verbatim",
+      "download_sha256": "589b6a2e2c6ad6f8a3f4e2730e299a4266b450f739636236d56b2ff349e050d5",
+      "file": "gb11067.json.gz",
+      "sha256": "5b3f574ab4eb79bb11b20ed8747aa2f29f0ecb26c2c07d0c6b851d5de54aea58"
+    },
+    "gb12791": {
+      "url": "https://api.gbif.org/v1/occurrence/899661460/verbatim",
+      "download_sha256": "67a0a66b4443a94b31438736cd81fcd2af6231e85189bee7a36dbf3b262fa873",
+      "file": "gb12791.json.gz",
+      "sha256": "22594ef0b10ffcbedd753863e4d544bbf7806e436c5486a2d7a64b7bf1c87d06"
+    },
+    "fsbc138": {
+      "url": "https://api.gbif.org/v1/occurrence/2520661948/verbatim",
+      "download_sha256": "3e96f39ed41c95cf503a9b4f1227d7725deabbb82b0a4b3bce629f473253aa49",
+      "file": "fsbc138.json.gz",
+      "sha256": "a14d77697d7accb12aebc1c38a4a2f614beb9855fd6396354b67d6aa9881fd75"
+    },
+    "fs379": {
+      "url": "https://api.gbif.org/v1/occurrence/2520661812/verbatim",
+      "download_sha256": "e721f1d86c01dd2f93d4ae140ba1d6ee61bd57ae499c8168060d5a48951c9e28",
+      "file": "fs379.json.gz",
+      "sha256": "16c1d3413289b82c6e4b05e0af8b0e9635887f669d15277aaf098803bc86e453"
+    },
+    "fs397v": {
+      "url": "https://api.gbif.org/v1/occurrence/2520659945/verbatim",
+      "download_sha256": "91450c068dede7988793f48286f45d9f96853cd7bbb71594d96d6221b6e0a60f",
+      "file": "fs397v.json.gz",
+      "sha256": "5c5670350380e2d1b6a57e5834eb821625d9694a9078d773672e27b2ec5b3734"
+    },
+    "gbfish": {
+      "url": "https://api.gbif.org/v1/occurrence/624261508/verbatim",
+      "download_sha256": "c916ac7b6d458fca585dbdfd5596ba17e2231a21ae7dc3240ac45e7800b18438",
+      "file": "gbfish.json.gz",
+      "sha256": "3d1fbdec36d60f5b67c517309995f88aadca73de2e4ea4b448dfb94959816430"
+    },
+    "uf13": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=2007-03-13&decimalLatitude=24.48,24.89&decimalLongitude=-83.88,-83.45&limit=300",
+      "download_sha256": "dfede90015d3735ac2279b253ffe3b745171b288380af9bd9e5e4aba37072d9d",
+      "file": "uf13.json.gz",
+      "sha256": "1162fa842f65af9a35bc6ee02caeca3a0e9f8ee61bfec9d3fab2a425b75e6f10"
+    },
+    "uf16": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=2007-03-16&decimalLatitude=25.56,25.60&decimalLongitude=-81.79,-81.75&limit=300",
+      "download_sha256": "ec763ecc587a31462dee3c715047440b092a28e4e87b52ef94578e5993f820bb",
+      "file": "uf16.json.gz",
+      "sha256": "27cb06e070a37da9441192e3fe7a8b5f2ed28a4853b82c28d46b67db0701f778"
+    },
+    "run13": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=2007-03-13&fieldNumber=GHB07-01&limit=300",
+      "download_sha256": "d8729b3a06f569a771150c52138a2ff78a71ddae889a919bae4efee1a5dee264",
+      "file": "run13.json.gz",
+      "sha256": "c3aff1766648d6dcdf551267559ae1b1fa6cfa7e1404d9ce139b84d58d55555c"
+    },
+    "gbcoords": {
+      "url": "https://api.opentopodata.org/v1/gebco2020?locations=24.51345,-83.5004333%7C24.8558,-83.834%7C25.5784833,-81.7717833",
+      "download_sha256": "72e08863f819270537c4060027fbb4b7abdc97ff3a33fe871e925fb2506df374",
+      "file": "gbcoords.json.gz",
+      "sha256": "4233ca70584d44406f3cbfc50e51f126964c8945c21e6cd66478e790a2520625"
+    },
+    "nameA": {
+      "url": "https://api.gbif.org/v1/species/match?name=Astracme%20mucronata",
+      "download_sha256": "4f8c6049070de0d514962354cc70bb599f2ece50f6b569268ae12e606115a292",
+      "file": "nameA.json.gz",
+      "sha256": "07dac6f8a2f5370b07f4f906dc194193ff6b281897fc382e9e666bde59937e7b"
+    },
+    "nameP": {
+      "url": "https://api.gbif.org/v1/species/match?name=Astrophyton%20muricatum",
+      "download_sha256": "fc8369ca0f7ec1a59178795b12f98e224d6518879f250020451de605417f629f",
+      "file": "nameP.json.gz",
+      "sha256": "75473c9415664d6be1c7fe4a99d10835270ac66313cc13c0079c7dc42d9c9b59"
+    },
+    "depthA": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2278389&basisOfRecord=PRESERVED_SPECIMEN&decimalLatitude=-45,40&decimalLongitude=-100,-30&limit=300",
+      "download_sha256": "90b9a6668995b6b8bb96c4412c4447c1e2e139a414ebdb6a7c95d2a6ef3ad97c",
+      "file": "depthA.json.gz",
+      "sha256": "3db14bba709028d2f689481e89b07c1cabe0277fa633bf513d1e843bc76f7682"
+    },
+    "depthP": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5188085&basisOfRecord=PRESERVED_SPECIMEN&decimalLatitude=-45,40&decimalLongitude=-100,-30&limit=300",
+      "download_sha256": "bf75f5f3716a689365f9118a1e04027792e44856421149495e6c4b9bd8887bce",
+      "file": "depthP.json.gz",
+      "sha256": "429e555153c2b5bcfc64a3ec0fd4e83a4cfa4d117d3b3da342d1eca3e49fec8c"
+    },
+    "depthP2": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5188085&basisOfRecord=PRESERVED_SPECIMEN&decimalLatitude=-45,40&decimalLongitude=-100,-30&limit=300&offset=300",
+      "download_sha256": "1eff77526c800d75bfa5d3550988eb498e9aa9b208ae6e6943e39b36ede5ac71",
+      "file": "depthP2.json.gz",
+      "sha256": "051a70dc5f1dd816b479e4b4e5ed976225eb9619e606cc7dd849e62c67706192"
+    },
+    "astro24": {
+      "url": "https://api.gbif.org/v1/occurrence/1455969499/verbatim",
+      "download_sha256": "b49efd35f275235f107dcc0d35768714b18304f8f8d406e689b4d1f42291014b",
+      "file": "astro24.json.gz",
+      "sha256": "76c91821437c43da14386ddbadf4469631ae7e42cdfafc582100307562e9897a"
+    },
+    "astro393": {
+      "url": "https://api.gbif.org/v1/occurrence/4104116241/verbatim",
+      "download_sha256": "00f1f96d6ddb14d7089678ff7c8a22fc65a7264af37d8dd26cd5ef457e0ac9bc",
+      "file": "astro393.json.gz",
+      "sha256": "0904794349e2376243e6ef0d79aa1a64c367f3cbd6ae5bb771061012c4d31ad0"
+    },
+    "astro7422": {
+      "url": "https://api.gbif.org/v1/occurrence/1322517552/verbatim",
+      "download_sha256": "5501e267705f2732864abe67da78461dbff6aebf7cf5e5e375d5a9d547d773e8",
+      "file": "astro7422.json.gz",
+      "sha256": "c5e615de316c66fa1ecc652e830340686663ea78436035307fa8a0186db3d2f2"
+    },
+    "acro": {
+      "url": "https://api.gbif.org/v1/occurrence/1322466193/verbatim",
+      "download_sha256": "26f1b270af8b65f8c407e7426b337ccbb2a626a10351703d84bab4a5597478c6",
+      "file": "acro.json.gz",
+      "sha256": "63ff79b78ee67bb9bab42c707c843804723c609f454cd466b88d2a7dd0e881c8"
+    },
+    "wormsa": {
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Astracme%20mucronata?like=false&marine_only=true",
+      "download_sha256": "44e9fe2ff510a2c102d4a45cddc89ef5a5a5d30b430d187b40e433d568ce40d3",
+      "file": "wormsa.json.gz",
+      "sha256": "8ef59b8fe89309990cc40cf51428c2247f2be7cc4b063afe772ec7f17aee90e9"
+    },
+    "wormsb": {
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Astrophyton%20muricatum?like=false&marine_only=true",
+      "download_sha256": "fb903fae9bc9cfb38a24de1b9826e37f0627891ecd92ef65b496b0586931c9b1",
+      "file": "wormsb.json.gz",
+      "sha256": "5283bb4237bfd8726da388ca3efeab522febca720c5ff1f3c5c490b57d598451"
+    },
+    "unam": {
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/363162.pdf",
+      "pdfPages": [
+        3
+      ],
+      "download_sha256": "c7194f6e424923a65de37be7f31a84244b9c9e58fda47dfc9b0559cfd4db12fd",
+      "file": "unam.pdf",
+      "sha256": "42dd917bdf210173c1be515ea8d96b21ad22ef0ec7755f72b88c02df28f050eb"
+    },
+    "phylo": {
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/389745.pdf",
+      "pdfPages": [
+        5,
+        7,
+        9,
+        11
+      ],
+      "download_sha256": "c3b07fe563b9fe6049495709218294bbd67b06206e2d41143f36776b44696448",
+      "file": "phylo.pdf",
+      "sha256": "f20efe7ea93e724bf823b08304645ff8966223ecce4b47d95a5088efe19af0d5"
+    },
+    "rna0": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=nuccore&id=AB605027,AB605028,AB605029,AB605030,AB605031,AB605032,AB605033,AB605034,AB605035,AB605036,AB605037,AB605038,AB605039,AB605040,AB605041,AB605042,AB605043,AB605044,AB605045,AB605046,AB605047,AB605048,AB605049,AB605050,AB605051,AB605052,AB605053,AB605054,AB605055,AB605056,AB605057,AB605058,AB605059,AB605060,AB605061,AB605062,AB605063,AB605064,AB605065,AB605066,AB605067,AB605068,AB605069,AB605070,AB605071&report=genbank&retmode=text",
+      "file": "rna0.gb.gz",
+      "download_sha256": "d90f072bceede2b06012c9b468deffec975d12f87827228c006cbf0be1290662",
+      "sha256": "ed62deac074f05e97559938600d587c57cbbba57ffd04bcc33707e317a17d591"
+    },
+    "rna1": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=nuccore&id=AB605072,AB605073,AB605074,AB605075,AB605076,AB605077,AB605078,AB605079,AB605080,AB605081,AB605082,AB605083,AB605084,AB605085,AB605086,AB605087,AB605088,AB605089,AB605090,AB605091,AB605092,AB605093,AB605094,AB605095,AB605096,AB605097,AB605098,AB605099,AB605100,AB605101,AB605102,AB605103,AB605104,AB605105,AB605106,AB605107,AB605108,AB605109,AB605110,AB605111,AB605112,AB605113,AB605114,AB605115,AB605116&report=genbank&retmode=text",
+      "file": "rna1.gb.gz",
+      "download_sha256": "e853fdc6686430ec9f1c1b7b7245fe8f14dc652bedea416541734267c804f8e8",
+      "sha256": "f72c2837552ae03ee18aafa09bf5c84d13df0725ab59caaa3b5da16d6c2ca2fc"
+    },
+    "rna2": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=nuccore&id=AB605117,AB605118,AB605119,AB605120,AB605121,AB605122,AB605123,AB605124,AB605125,AB605126,AB605127,AB605128,AB605129,AB605130,AB605131,AB605132,AB605133,AB605134,AB605135,AB605136,AB605137,AB605138,AB605139,AB605140,AB605141,AB605142,AB605143,AB605144,AB605145,AB605146,AB605147,AB605148,AB605149,AB605150,AB605151,AB605152,AB605153,AB605154,AB605155,AB605156,AB605157,AB605158,AB605159,AB605160,AB605161&report=genbank&retmode=text",
+      "file": "rna2.gb.gz",
+      "download_sha256": "c32b84714b3723440f1c9969e97866adec9c1a80d2cdb0127d2dd66fc825cd24",
+      "sha256": "72b78b86c16739b0f2a4f439813ef07217f5e116de39e89c2438966813a5598e"
+    },
+    "rna3": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=nuccore&id=AB605162,AB605163,AB605164,AB605165,AB605166,AB605167,AB605168,AB605169,AB605170,AB605171,AB605172,AB605173,AB605631,AB605632,AB605708,Z80948&report=genbank&retmode=text",
+      "file": "rna3.gb.gz",
+      "download_sha256": "da34b8ddda451e87e1ccafaa6e999cf535a8d925166d64e04aa8cce495ec6ad2",
+      "sha256": "dfedfe45823bb7e07752e3d8657589530ec6b3efbf5bd9de9a224e01e8b0d9b1"
+    },
+    "oaAB758799": {
+      "url": "https://api.openalex.org/works?filter=fulltext.search:AB758799&per_page=25&select=id,title,doi",
+      "file": "oaAB758799.json.gz",
+      "download_sha256": "99512a52106b5f198669b8961b01e0b799dda2c5b127c767884c7ec91d10b88c",
+      "sha256": "873f0922b11f1a558533e8b30fd6f8c8bc5e3b42ac989e59cc8270c4818b32f6"
+    },
+    "oaAB758774": {
+      "url": "https://api.openalex.org/works?filter=fulltext.search:AB758774&per_page=25&select=id,title,doi",
+      "file": "oaAB758774.json.gz",
+      "download_sha256": "791b745f520c67ca1d892e45381fe4004f90f5daf8833da046b66424a8151ec2",
+      "sha256": "1a3a6625cca75d16669fb3c96f4bee373bde282ab80fb0cd229d5a04d4651222"
+    },
+    "oaUF5053": {
+      "url": "https://api.openalex.org/works?filter=fulltext.search:UF5053&per_page=25&select=id,title,doi",
+      "file": "oaUF5053.json.gz",
+      "download_sha256": "48b72b8ce5b7c96de53a25ec5536eaac55908ad0fdccffb3da81926965d1c60d",
+      "sha256": "a07f3313f313a4a5a8d021aed71044c9c84ee13b6bb9b8529a21340b95afbd83"
+    },
+    "oaUF5131": {
+      "url": "https://api.openalex.org/works?filter=fulltext.search:UF5131&per_page=25&select=id,title,doi",
+      "file": "oaUF5131.json.gz",
+      "download_sha256": "900ae801a9561d712171d1f1fe7e6ec565050c8c32c6f69a34cad169a6c9a818",
+      "sha256": "12932937bec0c521704e17795587bec3fcef369f58c1bd185e4610b9156fe553"
+    },
+    "euroAB758799": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AB758799&format=json",
+      "file": "euroAB758799.json.gz",
+      "download_sha256": "c3b80aefee003ba9d300f0d6c9c4b566f77259a667472906cd2b2a632b9759c8",
+      "sha256": "aeaca9c4ef5431416d8bd8b28aa4df74e08012404dead0996c32287788a531dd"
+    },
+    "euroAB758774": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AB758774&format=json&pageSize=25",
+      "file": "euroAB758774.json.gz",
+      "download_sha256": "e1a4ef92e097ed6a838148927eea045bc9822817d4c2126dfa321ea45bab9567",
+      "sha256": "883e026ab4ae3e58e39e7a76ec66dfd7fec8b640e1b55a646f6d206f03c18c8e"
+    },
+    "euroUF5131": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=UF5131&format=json",
+      "file": "euroUF5131.json.gz",
+      "download_sha256": "6feb939e5c591c93a3a922c2929f9ff778ba9e4793323bb050ce49e972d9e2dd",
+      "sha256": "89ac7a7bd693d6469d7e798ca42fbe4d7dd05b283605182317b640437b9cf4f3"
+    },
+    "oaAstracme": {
+      "url": "https://api.openalex.org/works?filter=fulltext.search:Astracme%20mucronata%20AND%20Astrophyton&per_page=25&select=id,title,doi",
+      "file": "oaAstracme.json.gz",
+      "download_sha256": "c57f7ab1e4e723abc84e8a81da1732afbeeb9c36320a3a5a916734e793a75109",
+      "sha256": "b51125b7d0ed673300afb676777775b6d0ac5811bf40f37c34c85863307bd182"
+    },
+    "euroAstracme": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Astracme%20mucronata%20AND%20Astrophyton&format=json",
+      "file": "euroAstracme.json.gz",
+      "download_sha256": "aa96c87123f810a6cfb9fa8f84f014b0ec7dd87ae1531ac8f937a0c46706c2d0",
+      "sha256": "bdd99d6866259b30c8c8ed8aaa7b1318cb2355e8afb953b0f1322c10eba3f456"
+    },
+    "2011-accessions": {
+      "url": "https://www.academia.edu/17313690/Molecular_phylogeny_of_the_order_Euryalida_Echinodermata_Ophiuroidea_based_on_mitochondrial_and_nuclear_ribosomal_genes",
+      "file": "2011-accessions.json",
+      "method": "transcription of selected table fields",
+      "sha256": "d381159175938015308ce7ed33a0ca080fbd4d37f2b13c58a4d2d03aff835b77"
+    },
+    "2011-table": {
+      "url": "https://www.academia.edu/17313690/Molecular_phylogeny_of_the_order_Euryalida_Echinodermata_Ophiuroidea_based_on_mitochondrial_and_nuclear_ribosomal_genes",
+      "file": "2011-table.json",
+      "method": "transcription of selected table fields",
+      "sha256": "07fbb3ff33919d9a1ed9683fb05f28b0c7ed48605f3d7fc9192597ec346b9126"
+    }
+  }
+}

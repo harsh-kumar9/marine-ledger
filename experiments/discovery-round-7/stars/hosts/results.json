@@ -1,0 +1,976 @@
+{
+  "gulf2018": {
+    "records": {
+      "controlhost": {
+        "catalogNumber": "USNM 1484616",
+        "eventDate": "2018-05-06",
+        "geome_label": "Nicella sp. AMQ2013",
+        "geome_note": "",
+        "individualCount": "1",
+        "key": 3745035339,
+        "locationID": "NSF-RHODOLITH-21",
+        "minimumDepthInMeters": "150.0",
+        "occurrenceRemarks": "one ophiuroid removed and cataloged as USNM 1552770 / SJP 236",
+        "order": "Gorgonacea",
+        "recordNumber": "SJP_230",
+        "scientificName": "Nicella sp."
+      },
+      "controlstar": {
+        "catalogNumber": "USNM 1552770",
+        "eventDate": "2018-05-06",
+        "geome_label": "Ophiuroidea",
+        "geome_note": "Removed from soft coral (SJP 230)",
+        "individualCount": "1",
+        "key": 3745086317,
+        "locationID": "NSF-RHODOLITH-21",
+        "minimumDepthInMeters": "150.0",
+        "occurrenceRemarks": "SJP 236; removed from USNM 1484616 / SJP 230",
+        "order": "Phrynophiurida",
+        "recordNumber": "SJP_236",
+        "scientificName": "Asteroschema sp."
+      },
+      "gbalt": {
+        "catalogNumber": "USNM 1503010",
+        "eventDate": "2018-05-08",
+        "geome_label": "Alcyonacea",
+        "geome_note": "Two commensal basket stars removed and catalogged separately",
+        "individualCount": "1",
+        "key": 3745101334,
+        "locationID": "NSF-RHODOLITH-38",
+        "minimumDepthInMeters": "70.0",
+        "occurrenceRemarks": "SJP 052 Two commensal basket stars removed and catalogged separately; Subsampled by Andrea Quattrini on 5/31/2024 for genome skimming",
+        "order": "Alcyonacea",
+        "recordNumber": "SJP_052",
+        "scientificName": null
+      },
+      "gbcoral": {
+        "catalogNumber": "USNM 1503009",
+        "eventDate": "2018-05-06",
+        "geome_label": "Alcyonacea",
+        "geome_note": "With attached ophuroid catalogged as USNM 1503030 ( SJP 135)",
+        "individualCount": "1",
+        "key": 3745098338,
+        "locationID": "NSF-RHODOLITH-24",
+        "minimumDepthInMeters": "100.0",
+        "occurrenceRemarks": "SJP 015 with attached ophiuroid",
+        "order": "Gorgonacea",
+        "recordNumber": "SJP_015",
+        "scientificName": "Ellisella sp."
+      },
+      "gbstar": {
+        "catalogNumber": "USNM 1503130",
+        "eventDate": "2018-05-08",
+        "geome_label": "Astrophyton muricatum",
+        "geome_note": "",
+        "individualCount": "2",
+        "key": 3745039363,
+        "locationID": "NSF-RHODOLITH-38",
+        "minimumDepthInMeters": "70.0",
+        "occurrenceRemarks": "SJP 135 Commensal of Soft coral catalogged as USNM 1503009 (= SJP 015)",
+        "order": "Phrynophiurida",
+        "recordNumber": "SJP_135",
+        "scientificName": "Astrocyclus caecilia"
+      },
+      "gbthird": {
+        "catalogNumber": "USNM 1503030",
+        "eventDate": "2018-05-08",
+        "individualCount": "1",
+        "key": 3745048301,
+        "locationID": "NSF-RHODOLITH-43",
+        "minimumDepthInMeters": "68.0",
+        "occurrenceRemarks": null,
+        "order": "Amphipoda",
+        "recordNumber": null,
+        "scientificName": null
+      }
+    },
+    "stars_at_stations": {
+      "24": {
+        "geome_ophiuroids": [],
+        "museum_ophiuroids": []
+      },
+      "38": {
+        "geome_ophiuroids": [
+          "RHODO_SJP_135"
+        ],
+        "museum_ophiuroids": [
+          "USNM 1503130"
+        ]
+      }
+    },
+    "station_separation_km": 122.29
+  },
+  "gulf2022": {
+    "counts": {
+      "0": 259,
+      "1": 133
+    },
+    "duplicate_codes": {
+      "PC2202L1_20220704_05_ROV13_Spec154B": 2
+    },
+    "exploratory": {
+      "Asteroporpa_on_Muricea": {
+        "dives": {
+          "ROV08": {
+            "linked": 2,
+            "n": 7,
+            "target": 5,
+            "target_linked": 2
+          },
+          "ROV09": {
+            "linked": 1,
+            "n": 11,
+            "target": 11,
+            "target_linked": 1
+          },
+          "ROV19": {
+            "linked": 1,
+            "n": 29,
+            "target": 9,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 8,
+            "target_linked": 0
+          },
+          "ROV26": {
+            "linked": 1,
+            "n": 16,
+            "target": 8,
+            "target_linked": 1
+          },
+          "ROV31": {
+            "linked": 1,
+            "n": 10,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV32": {
+            "linked": 2,
+            "n": 14,
+            "target": 10,
+            "target_linked": 2
+          }
+        },
+        "exact": "139/441",
+        "expected": 5.934154,
+        "linked": 9,
+        "n": 391,
+        "p_ge": 0.31519274,
+        "target": 147,
+        "target_linked": 7
+      },
+      "Muricea": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 1,
+            "target_linked": 1
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 0,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 8,
+            "target_linked": 0
+          },
+          "ROV28": {
+            "linked": 2,
+            "n": 17,
+            "target": 10,
+            "target_linked": 0
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 13,
+            "target": 10,
+            "target_linked": 1
+          }
+        },
+        "exact": "36549/44200",
+        "expected": 2.412368,
+        "linked": 6,
+        "n": 391,
+        "p_ge": 0.82690045,
+        "target": 147,
+        "target_linked": 2
+      },
+      "Swiftia": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 0,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 10,
+            "target_linked": 0
+          },
+          "ROV28": {
+            "linked": 2,
+            "n": 17,
+            "target": 0,
+            "target_linked": 0
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 13,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "13/19",
+        "expected": 0.859649,
+        "linked": 6,
+        "n": 391,
+        "p_ge": 0.68421053,
+        "target": 83,
+        "target_linked": 1
+      },
+      "Thesea": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 1,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 6,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV28": {
+            "linked": 2,
+            "n": 17,
+            "target": 2,
+            "target_linked": 2
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 13,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "2461/38760",
+        "expected": 1.084417,
+        "linked": 6,
+        "n": 391,
+        "p_ge": 0.06349329,
+        "target": 102,
+        "target_linked": 3
+      }
+    },
+    "ophiuroid_host_classes": {
+      "Demospongiae": 1,
+      "Octocorallia": 17
+    },
+    "ophiuroids": 21,
+    "pairs": [
+      {
+        "date": "2022-07-02",
+        "depth_m": 77.35,
+        "event": "PC2202L1_ROV07_081",
+        "event_images": [
+          "PC2202L1_20220702_S02_081_photo_1.jpg"
+        ],
+        "field_size_note": "20-30 cm, white fan, sparse branches secondary branch at 90 degrees to primary, tall main stalk",
+        "host": {
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0093",
+          "id_basis": "field ID confirmed by sequence data and morphological assessment",
+          "mirror": 4870098679,
+          "museum": "USNM 1676138",
+          "name": "Muricea pendula",
+          "no_voucher": false,
+          "record": 4870426878,
+          "sample": "PC22_0093"
+        },
+        "other_associates": {},
+        "specimen_images": [
+          "PC22_0094_photo_1.jpg",
+          "PC22_0094_photo_10.jpg",
+          "PC22_0094_photo_11.jpg",
+          "PC22_0094_photo_2.jpg",
+          "PC22_0094_photo_3.jpg",
+          "PC22_0094_photo_4.jpg",
+          "PC22_0094_photo_5.jpg",
+          "PC22_0094_photo_6.jpg",
+          "PC22_0094_photo_7.jpg",
+          "PC22_0094_photo_9.jpg",
+          "ruler0094.jpg"
+        ],
+        "star": {
+          "alternative": false,
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0094",
+          "id_basis": "ID based on photos and genetic review of COI by Tim O'Hara",
+          "mirror": 4870098986,
+          "museum": "USNM 1676139",
+          "name": "Astrocyclus caecilia",
+          "no_voucher": false,
+          "record": 4870424879,
+          "sample": "PC22_0094"
+        },
+        "time": "09:34 UTC"
+      },
+      {
+        "date": "2022-07-04",
+        "depth_m": 70.2,
+        "event": "PC2202L1_ROV11_132",
+        "event_images": [
+          "PC2202L1_20220703_S07_132_photo_1.jpg"
+        ],
+        "field_size_note": "< 10 cm semi planar. exert polyp. loose branching. red/orange with white polyps",
+        "host": {
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0129",
+          "id_basis": "field ID confirmed by sequence data and morphological assessment",
+          "mirror": 4870098818,
+          "museum": "USNM 1676174",
+          "name": "Swiftia exserta",
+          "no_voucher": false,
+          "record": 4870426112,
+          "sample": "PC22_0129"
+        },
+        "other_associates": {},
+        "specimen_images": [
+          "PC22_0130_photo_1.jpg",
+          "PC22_0130_photo_3.jpg",
+          "img130.jpg"
+        ],
+        "star": {
+          "alternative": false,
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0130",
+          "id_basis": "ID based on photos and genetic review of COI by Tim O'Hara",
+          "mirror": 4870098551,
+          "museum": "USNM 1676175",
+          "name": "Astrocyclus caecilia",
+          "no_voucher": false,
+          "record": 4870426212,
+          "sample": "PC22_0130"
+        },
+        "time": "03:16 UTC"
+      },
+      {
+        "date": "2022-07-08",
+        "depth_m": 70.2,
+        "event": "PC2202L1_ROV24_317",
+        "event_images": [
+          "PC2202L1_20220708_S02_317_photo_1.jpg"
+        ],
+        "field_size_note": "10 cm planar, loosely branched, purple",
+        "host": {
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0242",
+          "id_basis": "ID confirmed by mutS phylogeny and morphological assessment",
+          "mirror": 4870098418,
+          "museum": "USNM 1676287",
+          "name": "Thesea nivea",
+          "no_voucher": false,
+          "record": 4870426195,
+          "sample": "PC22_0242"
+        },
+        "other_associates": {
+          "PC22_0243": "Asteroporpa annulata",
+          "PC22_0245": "Serpulidae"
+        },
+        "specimen_images": [
+          "PC22_0244_photo_1.jpg",
+          "PC22_0244_photo_2.jpg",
+          "PC22_0244_photo_3.jpg",
+          "group0244.jpg",
+          "ruler0244.jpg"
+        ],
+        "star": {
+          "alternative": false,
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0244",
+          "id_basis": "ID based on photos and genetic review of COI by Tim O'Hara",
+          "mirror": 4870098339,
+          "museum": "USNM 1676289",
+          "name": "Astrocyclus caecilia",
+          "no_voucher": false,
+          "record": 4870429415,
+          "sample": "PC22_0244"
+        },
+        "time": "07:34 UTC"
+      },
+      {
+        "date": "2022-07-10",
+        "depth_m": 106.2,
+        "event": "PC2202L1_ROV28_412",
+        "event_images": [
+          "PC2202L1_20220709_S08_412_photo_1.jpg",
+          "PC2202L1_20220709_S08_412_photo_2.jpg"
+        ],
+        "field_size_note": "as \"red octocoral\", 10 cm pink, planar, sparce branching",
+        "host": {
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0304",
+          "id_basis": "ID based on mutS phylogeny",
+          "mirror": 4870098816,
+          "museum": "USNM 1676349",
+          "name": "Thesea guadalupensis",
+          "no_voucher": false,
+          "record": 4870430199,
+          "sample": "PC22_0304"
+        },
+        "other_associates": {},
+        "specimen_images": [
+          "PC22_0305_photo_1.jpg",
+          "PC22_0305_photo_2.jpg",
+          "PC22_0305_photo_3.jpg",
+          "PC22_0305_photo_4.jpg",
+          "PC22_0305_photo_5.jpg",
+          "group0305.jpg",
+          "ruler0305.jpg",
+          "ruler0305b.jpg"
+        ],
+        "star": {
+          "alternative": false,
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0305",
+          "id_basis": "ID based on blast hits (COI), confirmed by genetic review of COI by Tim O'Hara",
+          "mirror": null,
+          "museum": "USNM 1676350",
+          "name": "Astrocyclus caecilia",
+          "no_voucher": true,
+          "record": 4870423256,
+          "sample": "PC22_0305"
+        },
+        "time": "05:59 UTC"
+      },
+      {
+        "date": "2022-07-10",
+        "depth_m": 104.6,
+        "event": "PC2202L1_ROV28_414",
+        "event_images": [
+          "PC2202L1_20220709_S08_414_photo_2.jpg",
+          "PC2202L1_20220709_S08_414_photo_3.jpg"
+        ],
+        "field_size_note": "as \"red octocoral\", 10 cm, planar, sparse branching, salmon color",
+        "host": {
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0307",
+          "id_basis": "ID based on mutS phylogeny",
+          "mirror": 4870098478,
+          "museum": "USNM 1676352",
+          "name": "Thesea rubra",
+          "no_voucher": false,
+          "record": 4870426261,
+          "sample": "PC22_0307"
+        },
+        "other_associates": {
+          "PC22_0308": "Pteria"
+        },
+        "specimen_images": [
+          "PC22_0309_photo_1.jpg",
+          "PC22_0309_photo_2.jpg",
+          "PC22_0309_photo_3.jpg",
+          "PC22_0309_photo_4.jpg",
+          "PC22_0309_photo_5.jpg",
+          "ruler0309.jpg",
+          "side1.jpg",
+          "side3.jpg",
+          "side4.jpg"
+        ],
+        "star": {
+          "alternative": true,
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0309",
+          "id_basis": "ID based on blast hits (COI), compare to Astrophyton murricatum",
+          "mirror": 4870098489,
+          "museum": "USNM 1676354",
+          "name": "Astrocyclus caecilia",
+          "no_voucher": false,
+          "record": 4870425565,
+          "sample": "PC22_0309"
+        },
+        "time": "06:16 UTC"
+      },
+      {
+        "date": "2022-07-12",
+        "depth_m": 102.4,
+        "event": "PC2202L1_ROV33_462",
+        "event_images": [
+          "PC2202L1_20220712_S02_462_photo_1.jpg"
+        ],
+        "field_size_note": "20 cm, white fan. sparse branches secondary branch at 90 degrees to primary | NOAA transcription error lists this as SH12907 instead of SH12906; NOAA field note: with basket star",
+        "host": {
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0352",
+          "id_basis": "field ID confirmed by sequence data and morphological assessment",
+          "mirror": 4870098350,
+          "museum": "USNM 1676397",
+          "name": "Muricea pendula",
+          "no_voucher": false,
+          "record": 4870424824,
+          "sample": "PC22_0352"
+        },
+        "other_associates": {},
+        "specimen_images": [
+          "PC22_0353_photo_1.jpg",
+          "PC22_0353_photo_3.jpg",
+          "PC22_0353_photo_4.jpg",
+          "img353.jpg"
+        ],
+        "star": {
+          "alternative": false,
+          "ark": "https://n2t.net/ark:/21547/FYr2PC22_0353",
+          "id_basis": "ID based on photos and genetic review of COI by Tim O'Hara",
+          "mirror": 4870098913,
+          "museum": "USNM 1676398",
+          "name": "Astrocyclus caecilia",
+          "no_voucher": false,
+          "record": 4870424560,
+          "sample": "PC22_0353"
+        },
+        "time": "08:01 UTC"
+      }
+    ],
+    "raw_coral_rows": 392,
+    "survey_context": {
+      "by_dive": {
+        "ROV07": {
+          "collected": {
+            "Muricea": 1,
+            "Nicella": 1,
+            "Placogorgia": 1,
+            "Scleracis": 1,
+            "Thesea": 1
+          },
+          "collected_lots": 5,
+          "survey": {
+            "": 23,
+            "Bebryce": 5,
+            "Ellisella": 51,
+            "Muricea": 2,
+            "Nicella": 17,
+            "Thesea": 17
+          },
+          "survey_rows": 115
+        },
+        "ROV11": {
+          "collected": {
+            "Caliacis": 1,
+            "Nicella": 1,
+            "Scleracis": 1,
+            "Swiftia": 10,
+            "Thesea": 6
+          },
+          "collected_lots": 19,
+          "survey": {
+            "": 67,
+            "Bebryce": 186,
+            "Ellisella": 282,
+            "Muricea": 1,
+            "Nicella": 93,
+            "Swiftia": 170,
+            "Thesea": 14,
+            "Villogorgia": 1
+          },
+          "survey_rows": 814
+        },
+        "ROV24": {
+          "collected": {
+            "Ellisella": 1,
+            "Hedera": 1,
+            "Muricea": 8,
+            "Swiftia": 10,
+            "Thesea": 10
+          },
+          "collected_lots": 30,
+          "survey": {
+            "": 69,
+            "Ellisella": 320,
+            "Muricea": 8,
+            "Nicella": 5,
+            "Swiftia": 191,
+            "Thesea": 9
+          },
+          "survey_rows": 602
+        },
+        "ROV28": {
+          "collected": {
+            "Chironephthya": 1,
+            "Ellisella": 1,
+            "Muricea": 10,
+            "Nicella": 1,
+            "Placogorgia": 1,
+            "Riisea": 1,
+            "Thesea": 2
+          },
+          "collected_lots": 17,
+          "survey": {},
+          "survey_rows": 0
+        },
+        "ROV33": {
+          "collected": {
+            "Muricea": 10,
+            "Nicella": 2,
+            "Riisea": 1
+          },
+          "collected_lots": 13,
+          "survey": {
+            "": 339,
+            "Chironephthya": 2,
+            "Ellisella": 85,
+            "Muricea": 17,
+            "Nicella": 1660,
+            "Placogorgia": 15,
+            "Thesea": 14
+          },
+          "survey_rows": 2132
+        }
+      },
+      "genus_missing": 6256,
+      "octocorals": 20648,
+      "rows": 60093
+    },
+    "tests": {
+      "all": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 2,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 7,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV28": {
+            "linked": 2,
+            "n": 17,
+            "target": 2,
+            "target_linked": 2
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 13,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "1431/12920",
+        "expected": 1.337049,
+        "linked": 6,
+        "n": 391,
+        "p_ge": 0.11075851,
+        "target": 105,
+        "target_linked": 3
+      },
+      "direct_associate_recorded": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 2,
+            "target": 1,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 1,
+            "target": 0,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 2,
+            "target": 1,
+            "target_linked": 1
+          },
+          "ROV28": {
+            "linked": 2,
+            "n": 4,
+            "target": 2,
+            "target_linked": 2
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 1,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "7/24",
+        "expected": 2.0,
+        "linked": 6,
+        "n": 45,
+        "p_ge": 0.29166667,
+        "target": 20,
+        "target_linked": 3
+      },
+      "exclude_alternative": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 2,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 7,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV28": {
+            "linked": 1,
+            "n": 17,
+            "target": 2,
+            "target_linked": 1
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 13,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "577/1615",
+        "expected": 1.219401,
+        "linked": 5,
+        "n": 391,
+        "p_ge": 0.35727554,
+        "target": 105,
+        "target_linked": 2
+      },
+      "exclude_both": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 2,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 7,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 13,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "71/95",
+        "expected": 1.101754,
+        "linked": 4,
+        "n": 391,
+        "p_ge": 0.74736842,
+        "target": 105,
+        "target_linked": 1
+      },
+      "exclude_no_voucher": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 2,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 7,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 30,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV28": {
+            "linked": 1,
+            "n": 17,
+            "target": 2,
+            "target_linked": 1
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 13,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "577/1615",
+        "expected": 1.219401,
+        "linked": 5,
+        "n": 391,
+        "p_ge": 0.35727554,
+        "target": 105,
+        "target_linked": 2
+      },
+      "positive_count": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 2,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 5,
+            "target": 2,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 7,
+            "target": 1,
+            "target_linked": 1
+          },
+          "ROV28": {
+            "linked": 2,
+            "n": 9,
+            "target": 2,
+            "target_linked": 2
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 5,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "17/140",
+        "expected": 1.387302,
+        "linked": 6,
+        "n": 132,
+        "p_ge": 0.12142857,
+        "target": 39,
+        "target_linked": 3
+      },
+      "primary_B_codes": {
+        "dives": {
+          "ROV07": {
+            "linked": 1,
+            "n": 5,
+            "target": 2,
+            "target_linked": 0
+          },
+          "ROV11": {
+            "linked": 1,
+            "n": 19,
+            "target": 7,
+            "target_linked": 0
+          },
+          "ROV24": {
+            "linked": 1,
+            "n": 28,
+            "target": 10,
+            "target_linked": 1
+          },
+          "ROV28": {
+            "linked": 2,
+            "n": 17,
+            "target": 2,
+            "target_linked": 2
+          },
+          "ROV33": {
+            "linked": 1,
+            "n": 11,
+            "target": 0,
+            "target_linked": 0
+          }
+        },
+        "exact": "1499/12920",
+        "expected": 1.360858,
+        "linked": 6,
+        "n": 382,
+        "p_ge": 0.11602167,
+        "target": 105,
+        "target_linked": 3
+      }
+    }
+  },
+  "scope": {
+    "accepted": {
+      "Astrocyclus caecilia": 243182,
+      "Ophiocreas lumbricus": 243599
+    },
+    "gbif": {
+      "lumbricus": {
+        "associated_taxa": [],
+        "names": {
+          "Ophiocreas lumbricus Lyman, 1869": 37
+        },
+        "types": {
+          "OPH-2831": "Holotype",
+          "OPH-2880": "Paratype",
+          "OPH-4070": "Paratype",
+          "YPM IZ 008900.EC": "Hypotype",
+          "YPM IZ 008901.EC": "Hypotype"
+        }
+      },
+      "starsgenus": {
+        "associated_taxa": [],
+        "names": {
+          "Astrocyclus caecilia (Lütken, 1856)": 170,
+          "Astrophyton caecilia Lütken, 1856": 2,
+          "Astrophyton krebsii Lütken, 1856": 2
+        },
+        "types": {}
+      }
+    },
+    "other_expedition_sizes": {
+      "LCOM": 309,
+      "LGOM": 446,
+      "MT18": 7,
+      "NF2206": 15,
+      "PE1925": 36
+    },
+    "other_focal_records": [
+      {
+        "associatedTaxa": "",
+        "eventID": "PE1925_GE02_029",
+        "identificationRemarks": "ID based on blast hits (COI) and general morphology; specimen needs review, compare to Astrophyton muricatum [photo ID] [genetic ID]",
+        "materialSampleID": "SH11764",
+        "scientificName": "Astrocyclus caecilia"
+      }
+    ]
+  }
+}

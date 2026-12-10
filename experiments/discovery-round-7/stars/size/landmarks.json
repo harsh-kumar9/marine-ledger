@@ -1,0 +1,11 @@
+{
+  "coordinates": "Original pixels, origin at top left. Width is a projected chord across the central body. Each pair of points is the reviewer's manual reading. Ruler reference marks are in the same image.",
+  "records": {
+    "PC22_0094": {"image":"ruler0094.jpg", "ruler":[[940,194],[662,184]], "marks":"0–10 cm", "mm":100, "disc":[[458,410],[548,410]], "note":"Oral view. The left edge is partially covered by a curled arm."},
+    "PC22_0130": {"image":"img130.jpg", "ruler":[[206,279],[231,1076]], "marks":"0–5 cm", "mm":50, "disc":[[907,778],[1020,778]], "note":"Oblique on orange branch. The right edge meets a narrow arm."},
+    "PC22_0244": {"image":"ruler0244.jpg", "disc":null, "note":"Coiled around branch. Both margins of the central body cannot be located."},
+    "PC22_0305": {"image":"ruler0305.jpg", "ruler":[[451,388],[814,382]], "marks":"1–2 cm", "mm":10, "disc":[[552,278],[615,278]], "note":"Pale detached individual with indistinct margins. The file is linked by photo ID. A second tagged view shows the animal on the branch."},
+    "PC22_0309": {"image":"ruler0309.jpg", "ruler":[[121,174],[125,407]], "marks":"0–2 cm", "mm":20, "disc":[[571,319],[638,319]], "note":"Banded animal on branch. The arms narrow at the central body. Alternative identification in the record."},
+    "PC22_0353": {"image":"img353.jpg", "ruler":[[1513,261],[1520,1135]], "marks":"0–6 inches", "mm":152.4, "disc":[[871,744],[991,744]], "note":"Opposite the left arm base, the interradial margin curves inward. The visible right-hand ruler is in inches."}
+  }
+}

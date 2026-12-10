@@ -1,0 +1,805 @@
+{
+  "accessions": {
+    "specimen_rows": 52,
+    "by_marker": {
+      "28S": {
+        "match": 31,
+        "conflict": 15,
+        "unresolved": [
+          "AB605029",
+          "AB605030"
+        ],
+        "blank": 4
+      },
+      "18S": {
+        "match": 49,
+        "conflict": 0,
+        "unresolved": [
+          "Z80948"
+        ],
+        "blank": 2
+      },
+      "16S": {
+        "match": 52,
+        "conflict": 0,
+        "unresolved": [],
+        "blank": 0
+      }
+    },
+    "crosswalk": [
+      {
+        "voucher": "NSMT:E-5619-B",
+        "reported": "AB605050",
+        "reported_voucher": "MV:F92996",
+        "voucher_matched": "AB605051"
+      },
+      {
+        "voucher": "NSMT:E-6718",
+        "reported": "AB605051",
+        "reported_voucher": "NSMT:E-5619-B",
+        "voucher_matched": "AB605052"
+      },
+      {
+        "voucher": "NSMT:E-6258",
+        "reported": "AB605052",
+        "reported_voucher": "NSMT:E-6718",
+        "voucher_matched": "AB605053"
+      },
+      {
+        "voucher": "FMNH:UF5053",
+        "reported": "AB605053",
+        "reported_voucher": "NSMT:E-6258",
+        "voucher_matched": "AB605054"
+      },
+      {
+        "voucher": "NSMT:E-6270",
+        "reported": "AB605054",
+        "reported_voucher": "FMNH:UF5053",
+        "voucher_matched": "AB605055"
+      },
+      {
+        "voucher": "NSMT:E-5480",
+        "reported": "AB605055",
+        "reported_voucher": "NSMT:E-6270",
+        "voucher_matched": "AB605056"
+      },
+      {
+        "voucher": "NSMT:E-6265",
+        "reported": "AB605056",
+        "reported_voucher": "NSMT:E-5480",
+        "voucher_matched": "AB605057"
+      },
+      {
+        "voucher": "NSMT:E-6272",
+        "reported": "AB605057",
+        "reported_voucher": "NSMT:E-6265",
+        "voucher_matched": "AB605058"
+      },
+      {
+        "voucher": "NSMT:E-6274",
+        "reported": "AB605058",
+        "reported_voucher": "NSMT:E-6272",
+        "voucher_matched": "AB605059"
+      },
+      {
+        "voucher": "NSMT:E-5645",
+        "reported": "AB605059",
+        "reported_voucher": "NSMT:E-6274",
+        "voucher_matched": "AB605060"
+      },
+      {
+        "voucher": "NSMT:E-6273",
+        "reported": "AB605060",
+        "reported_voucher": "NSMT:E-5645",
+        "voucher_matched": "AB605061"
+      },
+      {
+        "voucher": "NSMT:E-6370",
+        "reported": "AB605061",
+        "reported_voucher": "NSMT:E-6273",
+        "voucher_matched": "AB605062"
+      },
+      {
+        "voucher": "AU:120 2C01",
+        "reported": "AB605062",
+        "reported_voucher": "NSMT:E-6370",
+        "voucher_matched": "AB605063"
+      },
+      {
+        "voucher": "FMNH:UF5131",
+        "reported": "AB605063",
+        "reported_voucher": "AU:120 2C01",
+        "voucher_matched": "AB605064"
+      },
+      {
+        "voucher": "MV:F92996",
+        "reported": "AB605064",
+        "reported_voucher": "FMNH:UF5131",
+        "voucher_matched": "AB605050"
+      }
+    ]
+  },
+  "archive": {
+    "samples": 505,
+    "CO1_entries": 337
+  },
+  "pairs": [
+    {
+      "query": "AB758799",
+      "reference": "FLBAR1667-20",
+      "sites": 658,
+      "differences": 1,
+      "strand": "+",
+      "offset": 8
+    },
+    {
+      "query": "AB758799",
+      "reference": "FLBAR735-18",
+      "sites": 658,
+      "differences": 120,
+      "strand": "+",
+      "offset": 8
+    },
+    {
+      "query": "AB758799",
+      "reference": "KU895096",
+      "sites": 1392,
+      "differences": 3,
+      "strand": "+",
+      "offset": -39,
+      "differences_in_BOLD_window": 2,
+      "differences_outside_BOLD_window": 1
+    },
+    {
+      "query": "AB758799",
+      "reference": "KU895106",
+      "sites": 1392,
+      "differences": 253,
+      "strand": "+",
+      "offset": -39,
+      "differences_in_BOLD_window": 115,
+      "differences_outside_BOLD_window": 138
+    },
+    {
+      "query": "AB758799",
+      "reference": "SJP135",
+      "sites": 658,
+      "differences": 110,
+      "strand": "+",
+      "offset": 8
+    },
+    {
+      "query": "AB758774",
+      "reference": "FLBAR1667-20",
+      "sites": 658,
+      "differences": 119,
+      "strand": "+",
+      "offset": 8
+    },
+    {
+      "query": "AB758774",
+      "reference": "FLBAR735-18",
+      "sites": 658,
+      "differences": 11,
+      "strand": "+",
+      "offset": 8
+    },
+    {
+      "query": "AB758774",
+      "reference": "KU895096",
+      "sites": 1392,
+      "differences": 253,
+      "strand": "+",
+      "offset": -39,
+      "differences_in_BOLD_window": 119,
+      "differences_outside_BOLD_window": 134
+    },
+    {
+      "query": "AB758774",
+      "reference": "KU895106",
+      "sites": 1392,
+      "differences": 32,
+      "strand": "+",
+      "offset": -39,
+      "differences_in_BOLD_window": 17,
+      "differences_outside_BOLD_window": 15
+    },
+    {
+      "query": "AB758774",
+      "reference": "SJP135",
+      "sites": 658,
+      "differences": 111,
+      "strand": "+",
+      "offset": 8
+    },
+    {
+      "query": "SJP135",
+      "reference": "FLBAR1667-20",
+      "sites": 658,
+      "differences": 109,
+      "strand": "+",
+      "offset": 0
+    },
+    {
+      "query": "SJP135",
+      "reference": "FLBAR735-18",
+      "sites": 658,
+      "differences": 112,
+      "strand": "+",
+      "offset": 0
+    },
+    {
+      "query": "SJP135",
+      "reference": "KU895096",
+      "sites": 658,
+      "differences": 109,
+      "strand": "+",
+      "offset": -47
+    },
+    {
+      "query": "SJP135",
+      "reference": "KU895106",
+      "sites": 658,
+      "differences": 112,
+      "strand": "+",
+      "offset": -47
+    }
+  ],
+  "labels": [
+    {
+      "lot": "FMNH:UF5053",
+      "catalogue": "Astrophyton muricatum",
+      "paper": "Astroboa sp.",
+      "28S_table": "AB605053",
+      "28S_by_voucher": "AB605054",
+      "28S_table_points_to": "NSMT:E-6258"
+    },
+    {
+      "lot": "FMNH:UF5131",
+      "catalogue": "Astracme mucronata",
+      "paper": "Astrophyton muricatum",
+      "28S_table": "AB605063",
+      "28S_by_voucher": "AB605064",
+      "28S_table_points_to": "AU:120 2C01"
+    }
+  ],
+  "family": {
+    "records": 613,
+    "processes": 599,
+    "COI_records": 486,
+    "by_query": {
+      "AB758799": {
+        "mirrors_removed": [
+          "GBEH4961-14"
+        ],
+        "comparable_records": 479,
+        "nearest_three": [
+          {
+            "process": "FLBAR1667-20",
+            "name": "Astracme mucronata",
+            "sites": 658,
+            "differences": 1,
+            "strand": "+",
+            "offset": 8
+          },
+          {
+            "process": "GBABA34367-26",
+            "name": "Astrospartus mediterraneus",
+            "sites": 666,
+            "differences": 81,
+            "strand": "+",
+            "offset": 8
+          },
+          {
+            "process": "GBMNA12617-19",
+            "name": "Astrospartus mediterraneus",
+            "sites": 1511,
+            "differences": 192,
+            "strand": "+",
+            "offset": -60
+          }
+        ]
+      },
+      "AB758774": {
+        "mirrors_removed": [
+          "GBEH4962-14"
+        ],
+        "comparable_records": 479,
+        "nearest_three": [
+          {
+            "process": "FLBAR735-18",
+            "name": "Astrophyton muricatum",
+            "sites": 658,
+            "differences": 11,
+            "strand": "+",
+            "offset": 8
+          },
+          {
+            "process": "ECHOZ301-10",
+            "name": "Conocladus australis",
+            "sites": 658,
+            "differences": 99,
+            "strand": "+",
+            "offset": 8
+          },
+          {
+            "process": "CHARE080-20",
+            "name": "Astroboa nuda",
+            "sites": 658,
+            "differences": 102,
+            "strand": "+",
+            "offset": 8
+          }
+        ]
+      },
+      "SJP135": {
+        "mirrors_removed": [],
+        "comparable_records": 480,
+        "nearest_three": [
+          {
+            "process": "GBEH4934-14",
+            "name": "Asteroporpa hadracantha",
+            "sites": 658,
+            "differences": 99,
+            "strand": "+",
+            "offset": -8
+          },
+          {
+            "process": "GBEH4907-14",
+            "name": "Astrosierra amblyconus",
+            "sites": 658,
+            "differences": 102,
+            "strand": "+",
+            "offset": -8
+          },
+          {
+            "process": "ECHOZ010-09",
+            "name": "Astrothorax waitei",
+            "sites": 658,
+            "differences": 103,
+            "strand": "+",
+            "offset": 0
+          }
+        ]
+      }
+    }
+  },
+  "geography": {
+    "UF5131_vs_AB758799_km": 50.84,
+    "GHB07-01_fish_lots": 8,
+    "GHB07-01_depth_m": [
+      240,
+      280
+    ],
+    "GEBCO2020_depth_m_UF5131_AB758799_UF5053": [
+      239.0,
+      84.0,
+      10.0
+    ]
+  },
+  "depth": {
+    "A": {
+      "downloaded": 43,
+      "with_depth": 35,
+      "with_depth_and_day": 28,
+      "after_discovery_date_exclusion": 27
+    },
+    "P": {
+      "downloaded": 549,
+      "with_depth": 417,
+      "with_depth_and_day": 402,
+      "after_discovery_date_exclusion": 400
+    },
+    "three_decimals": {
+      "events_A_P": [
+        23,
+        348
+      ],
+      "median_m_A_P": [
+        320.04,
+        27.0
+      ],
+      "pairs": 8004,
+      "A_deeper": 7855,
+      "A_entire_interval_deeper": 7834
+    },
+    "one_decimal": {
+      "events_A_P": [
+        23,
+        300
+      ],
+      "median_m_A_P": [
+        320.04,
+        24.0
+      ],
+      "pairs": 6900,
+      "A_deeper": 6771,
+      "A_entire_interval_deeper": 6750
+    },
+    "explicit_intervals": {
+      "events_A_P": [
+        20,
+        323
+      ],
+      "median_m_A_P": [
+        297.02,
+        27.0
+      ],
+      "pairs": 6460,
+      "A_deeper": 6407,
+      "A_entire_interval_deeper": 6387
+    },
+    "same_collection": {
+      "FSBC I": {
+        "events_A_P": [
+          1,
+          154
+        ],
+        "median_m_A_P": [
+          251.8,
+          19.843
+        ],
+        "pairs": 154,
+        "A_deeper": 154,
+        "A_entire_interval_deeper": 154
+      },
+      "MCZ": {
+        "events_A_P": [
+          5,
+          2
+        ],
+        "median_m_A_P": [
+          320.04,
+          29.538
+        ],
+        "pairs": 10,
+        "A_deeper": 10,
+        "A_entire_interval_deeper": 10
+      },
+      "NCSM": {
+        "events_A_P": [
+          1,
+          5
+        ],
+        "median_m_A_P": [
+          542.0,
+          31.1
+        ],
+        "pairs": 5,
+        "A_deeper": 5,
+        "A_entire_interval_deeper": 5
+      },
+      "TCWC": {
+        "events_A_P": [
+          1,
+          5
+        ],
+        "median_m_A_P": [
+          85.5,
+          78.0
+        ],
+        "pairs": 5,
+        "A_deeper": 5,
+        "A_entire_interval_deeper": 1
+      },
+      "UM-RSMAS": {
+        "events_A_P": [
+          1,
+          1
+        ],
+        "median_m_A_P": [
+          498.0,
+          393.5
+        ],
+        "pairs": 1,
+        "A_deeper": 1,
+        "A_entire_interval_deeper": 1
+      },
+      "USNM": {
+        "events_A_P": [
+          12,
+          136
+        ],
+        "median_m_A_P": [
+          368.0,
+          31.5
+        ],
+        "pairs": 1632,
+        "A_deeper": 1565,
+        "A_entire_interval_deeper": 1560
+      }
+    },
+    "nearest_100km": {
+      "matched": 15,
+      "distinct_comparators": 11,
+      "deeper": 13,
+      "separated": 12,
+      "examples": [
+        {
+          "A_keys": [
+            2520660936
+          ],
+          "P_keys": [
+            1320036415
+          ],
+          "km": 40.2,
+          "median_depth_m": [
+            251.8,
+            127.0
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            4601183528
+          ],
+          "P_keys": [
+            1317976769,
+            1319524416
+          ],
+          "km": 86.59,
+          "median_depth_m": [
+            542.0,
+            59.0
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1234579104
+          ],
+          "P_keys": [
+            1234579037
+          ],
+          "km": 38.83,
+          "median_depth_m": [
+            85.5,
+            78.0
+          ],
+          "A_deeper": true,
+          "separated": false
+        },
+        {
+          "A_keys": [
+            1320967441
+          ],
+          "P_keys": [
+            4104116241
+          ],
+          "km": 68.84,
+          "median_depth_m": [
+            370.0,
+            393.5
+          ],
+          "A_deeper": false,
+          "separated": false
+        },
+        {
+          "A_keys": [
+            1319078995
+          ],
+          "P_keys": [
+            1318416268
+          ],
+          "km": 32.3,
+          "median_depth_m": [
+            183.0,
+            62.5
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1318434422,
+            1320829617
+          ],
+          "P_keys": [
+            1322266789
+          ],
+          "km": 49.98,
+          "median_depth_m": [
+            274.0,
+            28.0
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1318918050
+          ],
+          "P_keys": [
+            4104116241
+          ],
+          "km": 75.99,
+          "median_depth_m": [
+            439.0,
+            393.5
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1455969499
+          ],
+          "P_keys": [
+            1322466193
+          ],
+          "km": 49.54,
+          "median_depth_m": [
+            35.0,
+            375.0
+          ],
+          "A_deeper": false,
+          "separated": false
+        },
+        {
+          "A_keys": [
+            1317684300
+          ],
+          "P_keys": [
+            3855754331
+          ],
+          "km": 44.63,
+          "median_depth_m": [
+            539.5,
+            7.62
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1319595397
+          ],
+          "P_keys": [
+            3855754331
+          ],
+          "km": 46.3,
+          "median_depth_m": [
+            503.0,
+            7.62
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1039251322
+          ],
+          "P_keys": [
+            2520627204
+          ],
+          "km": 22.53,
+          "median_depth_m": [
+            146.0,
+            4.11
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1039267731
+          ],
+          "P_keys": [
+            2520627204
+          ],
+          "km": 22.53,
+          "median_depth_m": [
+            212.0,
+            4.11
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1317378310,
+            1320089011
+          ],
+          "P_keys": [
+            1321319630
+          ],
+          "km": 97.42,
+          "median_depth_m": [
+            196.0,
+            20.0
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1320455960
+          ],
+          "P_keys": [
+            3855719330
+          ],
+          "km": 74.79,
+          "median_depth_m": [
+            399.0,
+            15.24
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1037795955,
+            1037795956
+          ],
+          "P_keys": [
+            2520627204
+          ],
+          "km": 46.66,
+          "median_depth_m": [
+            228.6,
+            4.11
+          ],
+          "A_deeper": true,
+          "separated": true
+        }
+      ]
+    },
+    "same_museum_within_decade_100km": {
+      "matched": 3,
+      "distinct_comparators": 3,
+      "deeper": 2,
+      "separated": 1,
+      "examples": [
+        {
+          "A_keys": [
+            1234579104
+          ],
+          "P_keys": [
+            1234579037
+          ],
+          "km": 38.83,
+          "median_depth_m": [
+            85.5,
+            78.0
+          ],
+          "A_deeper": true,
+          "separated": false
+        },
+        {
+          "A_keys": [
+            1319078995
+          ],
+          "P_keys": [
+            1321665202
+          ],
+          "km": 52.14,
+          "median_depth_m": [
+            183.0,
+            15.0
+          ],
+          "A_deeper": true,
+          "separated": true
+        },
+        {
+          "A_keys": [
+            1455969499
+          ],
+          "P_keys": [
+            1322466193
+          ],
+          "km": 49.54,
+          "median_depth_m": [
+            35.0,
+            375.0
+          ],
+          "A_deeper": false,
+          "separated": false
+        }
+      ]
+    },
+    "shallowest_A": 1455969499,
+    "deepest_P": 4104116241
+  }
+}

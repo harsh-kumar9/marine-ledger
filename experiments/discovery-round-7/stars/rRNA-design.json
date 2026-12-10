@@ -1,0 +1,5 @@
+{
+  "trigger": "Of the two targeted Florida rows in the 2011 study, the specimen-linked 28S accession is one higher than the online table in both. Both 18S and both 16S accession-voucher pairs agree. AB605065 has already been seen in a neighbouring accession query, and the three Florida UF5131 accessions were inspected. The BOLD family file includes some 18S data. A dash in the table denotes a missing value.",
+  "prospective_test": "Check the complete 52-row specimen-numbered part of Table 1 against GenBank's independent per-record voucher identifiers. Audit every 28S accession as supplied, and test whether discrepancies form a consistent +1 block. Search the full 28S accession interval to identify skipped or duplicated specimens. Use 16S and 18S as controls. Treat any missing identifier separately and do not infer that the inference tree used the table's IDs.",
+  "edition": "Okanishi et al. 2011, Table 1, online author's copy pp.394–395, available as extracted text. Omit the final outgroup with no printed specimen number. Only accession and voucher identifiers are transcribed in the associated file."
+}

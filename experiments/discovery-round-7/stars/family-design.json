@@ -1,0 +1,4 @@
+{
+  "trigger": "The directly recovered USNM 1503130 barcode differs at 110–112 of its 658 bases from the three geographically documented reference animals catalogued under its original Astrophyton muricatum identification. No public Astrocyclus genus record was returned.",
+  "test": "Search all public BOLD Gorgonocephalidae COI sequences in both orientations for independent records that are closer to the focal barcode or one of the discrepant reference barcodes. Require >=300 overlapping unambiguous bases. Exclude the same process, voucher and any GenBank mirror. Treat a close, differently catalogued reference as a taxonomic lead; a sequence match cannot determine the coral, whether the sample is a mixed lot, or an accepted species identity."
+}

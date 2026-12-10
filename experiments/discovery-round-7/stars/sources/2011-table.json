@@ -1,0 +1,10 @@
+{
+  "article": "Okanishi, O'Hara and Fujita (2011), Molecular Phylogenetics and Evolution 61, 392–399",
+  "doi": "10.1016/j.ympev.2011.07.003",
+  "source": "https://www.academia.edu/17313690/Molecular_phylogeny_of_the_order_Euryalida_Echinodermata_Ophiuroidea_based_on_mitochondrial_and_nuclear_ribosomal_genes",
+  "source_note": "Selected facts transcribed from the online text layer of the author's copy, Table 1 (Florida Straits rows), accessed 10 December 2026. Final superscript minute marks in the extracted text appear as a trailing zero. Confirm against a page image before treating typography as settled.",
+  "rows": [
+    {"voucher":"FMNH:UF5053","label":"Astroboa sp.","latitude_deg":25,"latitude_min":57.85,"longitude_deg_w":81,"longitude_min":77.18,"depth_m":10,"28S":"AB605053","18S":"AB605150","16S":"AB605103"},
+    {"voucher":"FMNH:UF5131","label":"Astrophyton muricatum","latitude_deg":24,"latitude_min":51.35,"longitude_deg_w":83,"longitude_min":50.04,"depth_m":85.3,"28S":"AB605063","18S":"AB605160","16S":"AB605113"}
+  ]
+}

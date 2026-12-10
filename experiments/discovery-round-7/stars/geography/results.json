@@ -1,0 +1,893 @@
+{
+  "Crossref_updates": 0,
+  "Low_Island": {
+    "AUM_candidate": 2447262187,
+    "AUM_position": [
+      -63.166533,
+      -62.407983
+    ],
+    "between_zero_and_90E": [
+      144777421,
+      3346162095,
+      4918502867
+    ],
+    "genes": [
+      "AB605063",
+      "AB605112",
+      "AB605159"
+    ],
+    "georeferenced": 141,
+    "km_to_AUM_paper_E_then_W": [
+      5254.0,
+      11.1
+    ],
+    "km_to_AUM_rounded": 5250.0,
+    "near_reflected_printed_position": 7,
+    "occurrences": 158,
+    "same_date_192m": 44,
+    "same_date_AUM": 36,
+    "same_date_region": 46
+  },
+  "Ob": {
+    "IORAS": {
+      "479": {
+        "4399690529": [
+          -45.2669304,
+          -54.8997295
+        ],
+        "5186608762": [
+          -45.2669304,
+          -54.8997295
+        ],
+        "5186609839": [
+          -45.2669304,
+          -54.8997295
+        ]
+      },
+      "480": {
+        "4521041438": [
+          -43.6674593,
+          59.565741
+        ],
+        "4849451976": [
+          -43.6674593,
+          59.565741
+        ],
+        "5186607464": [
+          -43.6674623,
+          59.565744
+        ],
+        "5186607588": [
+          -43.6674623,
+          59.565744
+        ],
+        "5186607878": [
+          -43.6674623,
+          59.565744
+        ]
+      }
+    },
+    "Ob_ZIN_counts": [
+      107,
+      102
+    ],
+    "events": {
+      "330": {
+        "NIWA": null,
+        "NIWA_keys": [],
+        "ZIN_museum": [
+          -65.883333,
+          114.016667
+        ],
+        "ZIN_observations": [
+          -65.883333,
+          114.01667
+        ],
+        "counts": [
+          4,
+          4,
+          0
+        ],
+        "date": "1958-01-15",
+        "km_between_hemispheres": 4873.6,
+        "museum_keys": [
+          1065325914,
+          1065325933,
+          1065325940,
+          1065325956
+        ],
+        "n_shared_species": 4,
+        "observation_keys": [
+          144777287,
+          144778026,
+          144778077,
+          144778644
+        ],
+        "same_species": [
+          "Amphiura joubini",
+          "Ophiacantha antarctica",
+          "Ophiocten megaloplax",
+          "Ophiolimna antarctica"
+        ]
+      },
+      "336": {
+        "NIWA": [
+          -69.6,
+          161.8333
+        ],
+        "NIWA_keys": [
+          1449928842,
+          1449928853,
+          1449928884,
+          1449928966,
+          1449929082,
+          1449929362,
+          1449929489,
+          1449929626,
+          1449930003,
+          1449930031,
+          1449930330,
+          1449930334,
+          1449930704,
+          1449931103
+        ],
+        "ZIN_museum": [
+          -69.6,
+          161.833333
+        ],
+        "ZIN_observations": [
+          -69.6,
+          161.83333
+        ],
+        "counts": [
+          10,
+          11,
+          14
+        ],
+        "date": "1958-02-09",
+        "km_between_hemispheres": 1387.5,
+        "museum_keys": [
+          1065325938,
+          1065325953,
+          1065325959,
+          1065325963,
+          1065325965,
+          1065325972,
+          1065325973,
+          1065325976,
+          1065325979,
+          1065325981,
+          1065325994
+        ],
+        "n_shared_species": 10,
+        "observation_keys": [
+          144778008,
+          144778119,
+          144778250,
+          144778301,
+          144778401,
+          144778422,
+          144778649,
+          144778925,
+          144779001,
+          144779035
+        ],
+        "same_species": [
+          "Glaciacantha dubium",
+          "Ophiacantha antarctica",
+          "Ophiomastus bispinosus",
+          "Ophionotus victoriae",
+          "Ophioperla koehleri",
+          "Ophioplinthus gelida",
+          "Ophioplinthus mordax",
+          "Ophioplinthus relegata",
+          "Ophiosparte gigas",
+          "Ophiosteira debitor"
+        ]
+      },
+      "341": {
+        "NIWA": null,
+        "NIWA_keys": [],
+        "ZIN_museum": [
+          -67.6,
+          165.8
+        ],
+        "ZIN_observations": [
+          -67.6,
+          165.8
+        ],
+        "counts": [
+          2,
+          2,
+          0
+        ],
+        "date": "1958-02-12",
+        "km_between_hemispheres": 1192.9,
+        "museum_keys": [
+          1065325942,
+          1065325967
+        ],
+        "n_shared_species": 2,
+        "observation_keys": [
+          144777290,
+          144778040
+        ],
+        "same_species": [
+          "Amphiura joubini",
+          "Ophiogona doederleini"
+        ]
+      },
+      "370": {
+        "NIWA": [
+          -67.6333,
+          165.75
+        ],
+        "NIWA_keys": [
+          1449928978,
+          1449929005,
+          1449929286
+        ],
+        "ZIN_museum": [
+          -67.633333,
+          165.75
+        ],
+        "ZIN_observations": [
+          -67.633333,
+          165.75
+        ],
+        "counts": [
+          5,
+          5,
+          3
+        ],
+        "date": "1958-03-27",
+        "km_between_hemispheres": 1195.3,
+        "museum_keys": [
+          1065325947,
+          1065325961,
+          1065325978,
+          1065325982,
+          1065325990
+        ],
+        "n_shared_species": 5,
+        "observation_keys": [
+          144777291,
+          144778041,
+          144778251,
+          144778650,
+          144778926
+        ],
+        "same_species": [
+          "Amphiura joubini",
+          "Ophiacantha antarctica",
+          "Ophiogona doederleini",
+          "Ophionotus victoriae",
+          "Ophioplinthus gelida"
+        ]
+      },
+      "377": {
+        "NIWA": [
+          -67.35,
+          179.8833
+        ],
+        "NIWA_keys": [
+          1449928802,
+          1449928835,
+          1449928856,
+          1449928903,
+          1449928982,
+          1449929078,
+          1449930451,
+          1449930501,
+          1449930988,
+          1449931076
+        ],
+        "ZIN_museum": [
+          -67.383333,
+          179.883333
+        ],
+        "ZIN_observations": [
+          -67.383333,
+          179.88333
+        ],
+        "counts": [
+          4,
+          5,
+          10
+        ],
+        "date": "1958-04-01",
+        "km_between_hemispheres": 10.0,
+        "museum_keys": [
+          1065325987,
+          1065325998,
+          1065326001,
+          1065326002,
+          1065326007
+        ],
+        "n_shared_species": 4,
+        "observation_keys": [
+          144777240,
+          144777546,
+          144778651,
+          144778984
+        ],
+        "same_species": [
+          "Amphiura atlantica",
+          "Gorgonocephalus chilensis",
+          "Ophiacantha antarctica",
+          "Ophioplinthus martensi"
+        ]
+      },
+      "451": {
+        "NIWA": [
+          -55.75,
+          -70.1833
+        ],
+        "NIWA_keys": [
+          1449928887,
+          1449928918,
+          1449929045,
+          1449929092,
+          1449929114,
+          1449929117,
+          1449929126,
+          1449929158,
+          1449929209,
+          1449929352,
+          1449929677,
+          1449930349,
+          1449930359,
+          1449930360,
+          1449930962,
+          1449930996,
+          1449931011,
+          1449931013,
+          1449931052,
+          1449931083,
+          1449931098,
+          1449931129
+        ],
+        "ZIN_museum": [
+          -55.75,
+          70.183333
+        ],
+        "ZIN_observations": [
+          -55.75,
+          70.183334
+        ],
+        "counts": [
+          7,
+          7,
+          22
+        ],
+        "date": "1958-06-06",
+        "km_between_hemispheres": 7109.8,
+        "museum_keys": [
+          1065325960,
+          1065325964,
+          1065325984,
+          1065325989,
+          1065325997,
+          1065325999,
+          1065326000
+        ],
+        "n_shared_species": 7,
+        "observation_keys": [
+          144777332,
+          144777468,
+          144777723,
+          144777786,
+          144778153,
+          144778164,
+          144778382
+        ],
+        "same_species": [
+          "Amphiura magellanica",
+          "Astrotoma agassizii",
+          "Ophiactis asperula",
+          "Ophiomyxa vivipara",
+          "Ophioplocus incipiens",
+          "Ophiosabine vivipara",
+          "Ophiosemnotes conferta"
+        ]
+      },
+      "460": {
+        "NIWA": [
+          -61.25,
+          -56.3833
+        ],
+        "NIWA_keys": [
+          1449928838,
+          1449928846,
+          1449928876,
+          1449928954,
+          1449928989,
+          1449930025,
+          1449930028,
+          1449930304,
+          1449930370,
+          1449930394
+        ],
+        "ZIN_museum": [
+          -61.25,
+          -56.383333
+        ],
+        "ZIN_observations": [
+          -61.25,
+          56.383335
+        ],
+        "counts": [
+          14,
+          11,
+          10
+        ],
+        "date": "1958-06-10",
+        "km_between_hemispheres": 5251.2,
+        "museum_keys": [
+          1065325969,
+          1065325974,
+          1065325980,
+          1065325986,
+          1065325991,
+          1065325992,
+          1065325993,
+          1065326004,
+          1065326005,
+          1065326012,
+          1065326019
+        ],
+        "n_shared_species": 11,
+        "observation_keys": [
+          144776662,
+          144776729,
+          144777038,
+          144777411,
+          144777421,
+          144777662,
+          144777724,
+          144778079,
+          144778302,
+          144778383,
+          144778451,
+          144778455,
+          144778652,
+          144778927
+        ],
+        "same_species": [
+          "Amphiura angularis",
+          "Astrochlamys sol",
+          "Astrohamma tuberculatum",
+          "Ophiacantha antarctica",
+          "Ophiolimna antarctica",
+          "Ophioperla koehleri",
+          "Ophioplinthus gelida",
+          "Ophioplocus incipiens",
+          "Ophiosabine pentactis",
+          "Ophiosabine vivipara",
+          "Ophiura flexibilis"
+        ]
+      },
+      "471": {
+        "NIWA": [
+          -53.8667,
+          -64.1667
+        ],
+        "NIWA_keys": [
+          1449928862,
+          1449928943,
+          1449929089,
+          1449929106,
+          1449929112,
+          1449929121,
+          1449929161,
+          1449929181,
+          1449929355,
+          1449929689,
+          1449931071,
+          1449931116,
+          1449931117
+        ],
+        "ZIN_museum": [
+          -53.866667,
+          -64.166667
+        ],
+        "ZIN_observations": [
+          -53.866667,
+          -64.166664
+        ],
+        "counts": [
+          4,
+          3,
+          13
+        ],
+        "date": "1958-06-14",
+        "km_between_hemispheres": 7128.8,
+        "museum_keys": [
+          1065325509,
+          1065325514,
+          1065325540
+        ],
+        "n_shared_species": 3,
+        "observation_keys": [
+          144776835,
+          144777333,
+          144777787,
+          144778154
+        ],
+        "same_species": [
+          "Amphiura magellanica",
+          "Ophiactis asperula",
+          "Ophiosemnotes conferta"
+        ]
+      },
+      "477": {
+        "NIWA": [
+          -48.2333,
+          -60.8167
+        ],
+        "NIWA_keys": [
+          1449930479
+        ],
+        "ZIN_museum": [
+          -48.233333,
+          -60.816667
+        ],
+        "ZIN_observations": [
+          -48.233333,
+          60.816666
+        ],
+        "counts": [
+          2,
+          1,
+          1
+        ],
+        "date": "1958-06-15",
+        "km_between_hemispheres": 7908.1,
+        "museum_keys": [
+          1065326026
+        ],
+        "n_shared_species": 1,
+        "observation_keys": [
+          144777835,
+          144777919
+        ],
+        "same_species": [
+          "Ophiocten amitinum"
+        ]
+      },
+      "479": {
+        "NIWA": [
+          -45.2667,
+          -54.9
+        ],
+        "NIWA_keys": [
+          1449930292,
+          1449930329,
+          1449930339,
+          1449930438,
+          1449930469,
+          1449931034
+        ],
+        "ZIN_museum": [
+          -45.266667,
+          54.9
+        ],
+        "ZIN_observations": [
+          -45.266667,
+          54.9
+        ],
+        "counts": [
+          8,
+          6,
+          6
+        ],
+        "date": "1958-06-16",
+        "km_between_hemispheres": 7818.6,
+        "museum_keys": [
+          1065325983,
+          1065325985,
+          1065326013,
+          1065326020,
+          1065326024,
+          1065326027
+        ],
+        "n_shared_species": 5,
+        "observation_keys": [
+          144777129,
+          144777180,
+          144777209,
+          144777725,
+          144777830,
+          144778050,
+          144778056,
+          144778155
+        ],
+        "same_species": [
+          "Amphiura belgicae",
+          "Amphiura eugeniae",
+          "Ophiochondrus stelliger",
+          "Ophiosabine vivipara",
+          "Ophiosemnotes conferta"
+        ]
+      },
+      "480": {
+        "NIWA": [
+          -43.6667,
+          -59.5667
+        ],
+        "NIWA_keys": [
+          1449928899,
+          1449928987,
+          1449929385,
+          1449929388,
+          1449929682,
+          1449930294,
+          1449930306,
+          1449930320,
+          1449930323,
+          1449930333,
+          1449930347,
+          1449930367,
+          1449930390,
+          1449930406,
+          1449930413,
+          1449930415,
+          1449930425,
+          1449930463,
+          1449930496
+        ],
+        "ZIN_museum": [
+          -43.666667,
+          -59.566667
+        ],
+        "ZIN_observations": [
+          -43.666667,
+          59.566666
+        ],
+        "counts": [
+          14,
+          13,
+          19
+        ],
+        "date": "1958-06-16",
+        "km_between_hemispheres": 8581.4,
+        "museum_keys": [
+          1065325988,
+          1065325996,
+          1065326003,
+          1065326006,
+          1065326008,
+          1065326010,
+          1065326015,
+          1065326016,
+          1065326017,
+          1065326021,
+          1065326022,
+          1065326025,
+          1065326032
+        ],
+        "n_shared_species": 12,
+        "observation_keys": [
+          144777130,
+          144777470,
+          144777547,
+          144777726,
+          144777788,
+          144777831,
+          144778051,
+          144778057,
+          144778156,
+          144778160,
+          144778165,
+          144778394,
+          144778440,
+          144778766
+        ],
+        "same_species": [
+          "Amphiura belgicae",
+          "Astrotoma agassizii",
+          "Gorgonocephalus chilensis",
+          "Ophiactis asperula",
+          "Ophiochondrus stelliger",
+          "Ophiolycus nutrix",
+          "Ophiomusa constricta",
+          "Ophiomyxa vivipara",
+          "Ophiosabine vivipara",
+          "Ophiosemnotes conferta",
+          "Ophiosteira rotundata",
+          "Ophiuroglypha lymani"
+        ]
+      },
+      "481": {
+        "NIWA": [
+          -41.6,
+          -58.6333
+        ],
+        "NIWA_keys": [
+          1449928945,
+          1449928963,
+          1449929346,
+          1449929394,
+          1449930274,
+          1449930331,
+          1449931107,
+          1449931131
+        ],
+        "ZIN_museum": [
+          -41.6,
+          58.633333
+        ],
+        "ZIN_observations": [
+          -41.6,
+          58.633335
+        ],
+        "counts": [
+          1,
+          1,
+          8
+        ],
+        "date": "1958-06-17",
+        "km_between_hemispheres": 8824.6,
+        "museum_keys": [
+          1065326035
+        ],
+        "n_shared_species": 1,
+        "observation_keys": [
+          144777789
+        ],
+        "same_species": [
+          "Ophiactis asperula"
+        ]
+      },
+      "482": {
+        "NIWA": [
+          -40.7,
+          -58.15
+        ],
+        "NIWA_keys": [
+          1449928906,
+          1449928924,
+          1449928928,
+          1449928952,
+          1449929382,
+          1449930012,
+          1449930298,
+          1449930355,
+          1449931095
+        ],
+        "ZIN_museum": [
+          -40.7,
+          58.15
+        ],
+        "ZIN_observations": [
+          -40.7,
+          58.15
+        ],
+        "counts": [
+          2,
+          2,
+          9
+        ],
+        "date": "1958-06-17",
+        "km_between_hemispheres": 8915.5,
+        "museum_keys": [
+          1065326036,
+          1065326044
+        ],
+        "n_shared_species": 2,
+        "observation_keys": [
+          144777548,
+          144777790
+        ],
+        "same_species": [
+          "Gorgonocephalus chilensis",
+          "Ophiactis asperula"
+        ]
+      },
+      "483": {
+        "NIWA": [
+          -39.2833,
+          -57.3667
+        ],
+        "NIWA_keys": [
+          1449928900,
+          1449928940,
+          1449929033,
+          1449929384,
+          1449929404,
+          1449929651,
+          1449930380,
+          1449931099,
+          1449931113
+        ],
+        "ZIN_museum": [
+          -39.283333,
+          57.366667
+        ],
+        "ZIN_observations": [
+          -39.283333,
+          57.366665
+        ],
+        "counts": [
+          1,
+          1,
+          9
+        ],
+        "date": "1958-06-17",
+        "km_between_hemispheres": 9046.9,
+        "museum_keys": [
+          1065326028
+        ],
+        "n_shared_species": 1,
+        "observation_keys": [
+          144777791
+        ],
+        "same_species": [
+          "Ophiactis asperula"
+        ]
+      }
+    },
+    "june_NIWA_west": 33,
+    "june_ZIN_museum_conflicts": 17,
+    "june_ZIN_obs_conflicts": 49,
+    "june_numbered_NIWA": 33,
+    "june_obs_conflict_species": 25,
+    "june_obs_missing_species": [
+      144778050,
+      144778051,
+      144778056,
+      144778057
+    ],
+    "matched_rows_before_species_filter": [
+      78,
+      72
+    ],
+    "original_counts": [
+      124,
+      147,
+      639,
+      265
+    ],
+    "same_day_km_as_entered_then_west": [
+      8201.7,
+      410.7
+    ]
+  },
+  "station460": {
+    "coverage": {
+      "date1": 49,
+      "date2": 0,
+      "e1958": 15,
+      "sponge": 6,
+      "st460": 5,
+      "w1958": 26
+    },
+    "date1_stations": {
+      "458": 1,
+      "460": 11,
+      "Ob 459": 3,
+      "Ob 460": 10,
+      "Ob 461": 8,
+      "Vessel: Ob' / SAE 3; Voyage: ; Station: 460": 14,
+      "unknown": 2
+    },
+    "sponge_positions": {
+      "239006939": [
+        -61.25,
+        -56.3833
+      ],
+      "1056978192": [
+        -61.25,
+        56.383333
+      ],
+      "2549125798": [
+        -61.25,
+        -56.383301
+      ],
+      "4055770799": [
+        -61.0,
+        -52.0
+      ]
+    }
+  }
+}

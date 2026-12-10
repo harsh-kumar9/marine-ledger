@@ -1,0 +1,5 @@
+{
+  "discovery": "AU:120 2C01, one of the shifted rows, says Off Low Island at 62 E. A species-wide search located a candidate Auburn record at 62 W, with the same integer field series 120 and depth, and two public sequence mirrors with the eastern longitude. The only other georeferenced row for the species between 0 and 90 E says Mordvinova: pr Dreyka, Ob station 460. Both anomalies were seen before the tests below.",
+  "test": "Check independent station 460 metadata in GBIF. Test the printed date and its day-month transpose in 1958 at the observed latitude, irrespective of longitude, then use all 1958 records near either candidate point. Look for an explicit same-vessel same-number match. A western cluster would support the locality, an eastern one would contradict it. Preserve conflicts in dates, depths or precision. Distinguish failed place tests from confirmed replacement coordinates.",
+  "scope": "Only assess the representation of this taxon in this GBIF extract. Do not infer regional absence, transplant a date onto an undated sequence, or identify a field series as an individual."
+}

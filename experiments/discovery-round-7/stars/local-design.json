@@ -1,0 +1,4 @@
+{
+  "timing": "The pooled and within-museum ordering are already known. Spatially close pairs have not been counted.",
+  "test": "Use the same dated, depth-resolved events. For each Astracme event find the geographically closest Astrophyton event within 100 km. Repeat after requiring the same museum and a collection year within ten years. Choose by geographic distance, then date, without using depth. Keep repeated comparators visible. Score conservative endpoint ordering and list failures. These comparisons test whether regions sampled explain the pattern, not the source of a species difference."
+}
