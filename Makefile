@@ -43,3 +43,10 @@ verify: test
 	@set -eu; tmp=$$(mktemp); trap 'rm -f "$$tmp"' EXIT; \
 	$(PYTHON) experiments/discovery-round-6/teeth/verify.py > "$$tmp"; \
 	diff experiments/discovery-round-6/teeth/results.json "$$tmp"
+	$(PYTHON) experiments/discovery-round-7/burdwood/verify.py --check
+	$(PYTHON) experiments/discovery-round-7/coral/verify.py --check
+	$(PYTHON) experiments/discovery-round-7/snails/verify.py --check
+	$(PYTHON) experiments/discovery-round-7/stars/hosts/verify.py --check
+	$(PYTHON) experiments/discovery-round-7/stars/size/verify.py --check
+	$(PYTHON) experiments/discovery-round-7/stars/verify.py --check
+	$(PYTHON) experiments/discovery-round-7/stars/geography/verify.py --check

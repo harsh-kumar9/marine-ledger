@@ -1,0 +1,163 @@
+{
+  "source_2001": "https://www.researchgate.net/publication/288997301_Food_and_environmental_cues_trigger_an_inducible_offence",
+  "source_1998": "https://www.biodiversitylibrary.org/part/241842",
+  "source_1996": "https://doi.org/10.1093/mollus/62.3.275",
+  "cell_order": [
+    "kelp habitat, kelp diet",
+    "kelp habitat, epiphyte diet",
+    "eelgrass habitat, kelp diet",
+    "eelgrass habitat, epiphyte diet"
+  ],
+  "data_2001": [
+    {
+      "species": "vincta",
+      "days": 14,
+      "n": [
+        25,
+        27,
+        22,
+        25
+      ],
+      "g_ab_c": 39.0,
+      "g_ac": 8.47,
+      "g_bc": 27.78,
+      "g_ab": 0.02,
+      "eight_models": [
+        39.0,
+        39.0,
+        30.6,
+        11.2,
+        30.5,
+        11.2,
+        2.8,
+        0.0
+      ]
+    },
+    {
+      "species": "vincta",
+      "days": 35,
+      "n": [
+        37,
+        26,
+        74,
+        77
+      ],
+      "g_ab_c": 179.0,
+      "g_ac": 8.21,
+      "g_bc": 165.0,
+      "g_ab": 1.05,
+      "eight_models": [
+        180.1,
+        179.0,
+        171.8,
+        15.1,
+        170.8,
+        14.0,
+        6.8,
+        0.6
+      ]
+    },
+    {
+      "species": "variegata",
+      "days": 14,
+      "n": [
+        35,
+        29,
+        23,
+        31
+      ],
+      "g_ab_c": 111.2,
+      "g_ac": 41.18,
+      "g_bc": 60.56,
+      "g_ab": 1.72,
+      "eight_models": [
+        112.9,
+        111.2,
+        71.7,
+        52.3,
+        70.0,
+        50.6,
+        11.1,
+        0.0
+      ]
+    },
+    {
+      "species": "variegata",
+      "days": 35,
+      "n": [
+        77,
+        62,
+        95,
+        75
+      ],
+      "g_ab_c": 224.0,
+      "g_ac": 111.78,
+      "g_bc": 70.63,
+      "g_ab": 0.01,
+      "eight_models": [
+        224.1,
+        224.0,
+        112.3,
+        153.4,
+        112.3,
+        153.4,
+        41.6,
+        4.2
+      ]
+    }
+  ],
+  "notes_2001": "The n are print Fig. 1 caption. g_ab_c is Table 1 model 2, environment and diet interact with each other but neither interacts with tooth form. g_ac and g_bc are the table's model 1 minus model 3 or model 4 respectively, the ordinary 2\u00d72 likelihood-ratio statistics of environment or diet versus tooth shape after marginalizing the third variable. Input polarity is determined independently from the text: the kelp-diet/kelp-environment cell is mostly pointed.",
+  "data_1998": {
+    "days": 56,
+    "species": [
+      "vincta",
+      "variegata"
+    ],
+    "n_per_species_and_cell": 8,
+    "pointed_kelp_diet_kelp_habitat": 8,
+    "pointed_epiphyte_diet_eelgrass_habitat": 0,
+    "sample": "One specimen of each species from each of eight cages in each condition."
+  },
+  "marking_1996": {
+    "vincta": {
+      "N": 125,
+      "r_min": 2.26,
+      "r_max": 3.46,
+      "T_min": 14.96,
+      "T_max": 35.44,
+      "L_min": 47
+    },
+    "variegata": {
+      "N": 134,
+      "r_min": 1.99,
+      "r_max": 3.7,
+      "T_min": 17.43,
+      "T_max": 39.69,
+      "L_min": 53
+    }
+  },
+  "setup_2001": {
+    "cages_per_species_treatment": 8,
+    "snails_per_cage": 20,
+    "oldest_rows_excluded": [
+      5,
+      6
+    ]
+  },
+  "mixed_treatment_published_transitions": {
+    "vincta_epiphytes_in_kelp": {
+      "older_blunt_newer_pointed": 7,
+      "older_pointed_newer_blunt": 9,
+      "combined_across_durations": true
+    },
+    "variegata_kelp_in_eelgrass": {
+      "older_blunt_newer_pointed": 3,
+      "approximate_switch_days": [
+        3,
+        3,
+        28
+      ],
+      "first_two_within_three_days": true
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "accessed": "2026-11-26",
+  "page_convention": "One-based page ordinal in the original PDF",
+  "sources": {
+    "op1pdf": {
+      "url": "https://archive.org/download/discoveryreports11929inst/discoveryreports11929inst.pdf",
+      "pdf_pages": [
+        25,
+        86,
+        87,
+        168,
+        177
+      ],
+      "input_sha256": "2844e2dd5a30d733586e5fe813c521fe7a3c71c59a1c7d96d28959ad167df17f",
+      "file": "op1pdf.pdf",
+      "sha256": "027b7e23173b028d8016faf8b2578e684cdc1a781463667a55b0063781d67956"
+    },
+    "vol24pdf": {
+      "url": "https://archive.org/download/discoveryreports24inst/discoveryreports24inst.pdf",
+      "pdf_pages": [
+        36,
+        38,
+        39,
+        40,
+        41,
+        42,
+        44,
+        46
+      ],
+      "input_sha256": "bb451d601cf4f2c4808b35d5f1eaa679d7fc80b36f915d5f8cc4b2aff439b88b",
+      "file": "vol24pdf.pdf",
+      "sha256": "8f3fc60ac8622fdf118748d3e5fb21ed06fd5ba7a9eb0547a8ebf407f626f7f1"
+    },
+    "john": {
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/273296.pdf",
+      "pdf_pages": [
+        6,
+        7,
+        11,
+        12,
+        13
+      ],
+      "input_sha256": "6a4f41fb05033e84fabd1bee261c0b3b7c910a97ecd783a85d4ba1beb23d0f97",
+      "file": "john.pdf",
+      "sha256": "073b94c2da80ae364164f0411c8f5aa36633cfd4adc5864165df41e006aab9ac"
+    },
+    "fisher": {
+      "url": "https://archive.org/download/discoveryreports20inst/discoveryreports20inst.pdf",
+      "pdf_pages": [
+        111,
+        162,
+        168
+      ],
+      "input_sha256": "a46b584465ffb91a58c501e9b3e2918d4f6af0eab34aef79d4bfc3fdf9e7cb00",
+      "file": "fisher.pdf",
+      "sha256": "75b64fa2c7169ec9e2c5d05af07aa69628a4217975ba8688a0f11866720d1ab7"
+    },
+    "austral": {
+      "url": "https://www.antarctica.gov.au/site/assets/files/65106/c_03_02.pdf",
+      "pdf_pages": [
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        22
+      ],
+      "input_sha256": "f5b1736d5379e37c390cf17a541de305d85fe74bd68f6389fdbee3909ddb4a85",
+      "file": "austral.pdf",
+      "sha256": "9157e117da6fa978207fa7bbcb6ae59e2fcc2aa3e5ef32de4b0ea23ee5f6f746"
+    },
+    "terrapdf": {
+      "url": "https://archive.org/download/naturalhistoryre4191scot/naturalhistoryre4191scot.pdf",
+      "pdf_pages": [
+        36,
+        37,
+        56,
+        57,
+        72,
+        73,
+        74,
+        84,
+        85,
+        86,
+        87,
+        89
+      ],
+      "input_sha256": "789aca43fccc773e49f999e7fc287bc07300cd5ad142c09ef2340e08e9e774c9",
+      "file": "terrapdf.pdf",
+      "sha256": "be70c464ef624c471ba25df564001944310c4e5c9f7ebce5efc963b4e89baf85"
+    },
+    "scot4pdf": {
+      "url": "https://archive.org/download/reportonscientif040220scot/reportonscientif040220scot.pdf",
+      "pdf_pages": [
+        522,
+        524,
+        531,
+        532,
+        533,
+        534
+      ],
+      "input_sha256": "2def9660f2fadfc16f913e505e1f96ac6ee8e0389f8d816e27cbc0eb616e018e",
+      "file": "scot4pdf.pdf",
+      "sha256": "38dea7653cccb30afaaa990ba18ded0c9f987e48c069571ae262ca4c0cf00f28"
+    },
+    "scot6pdf": {
+      "url": "https://archive.org/download/reportonscientif060111scot/reportonscientif060111scot.pdf",
+      "pdf_pages": [
+        150,
+        175,
+        179,
+        180,
+        183,
+        191,
+        192,
+        195
+      ],
+      "input_sha256": "8e49db2547ae627b4cf4c7f6aea6a4c0e318fd491e61c2998e16fd89cccea5ae",
+      "file": "scot6pdf.pdf",
+      "sha256": "af6f78f36dc26690f3de5136c968087e9d894cc3a239943a5d9f17a13825b52d"
+    },
+    "scot7pdf": {
+      "url": "https://archive.org/download/reportonscientif070113scot/reportonscientif070113scot.pdf",
+      "pdf_pages": [
+        172
+      ],
+      "input_sha256": "9ef480cc9e7b97dffa133ab964cbee8c69f56a0363b4bec670555996ec5abed3",
+      "file": "scot7pdf.pdf",
+      "sha256": "94805ecd885c7f0352203a1567b836e2289c22aea6d16bec9d69c56671768402"
+    },
+    "typecat": {
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/307567.pdf",
+      "pdf_pages": [
+        96
+      ],
+      "input_sha256": "ba726d4e334c020fcca1800ba792bd65d70b74528b025649017160bde13216c2",
+      "file": "typecat.pdf",
+      "sha256": "9a11afa737ff0284c1555d8b83a0ce0fe6cc1f84ad795f71a7a1021cdba82423"
+    },
+    "qmfalk": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=a79c2b50-6c8a-11de-8226-b8a03c50a862&recordedBy=Discovery%20Expedition&limit=300",
+      "input_sha256": "50406cf36e5ed64a8cf193fc746ab0bcaeccf000115469c63e17eb3c01e72cc6",
+      "file": "qmfalk.json.gz",
+      "sha256": "b0c02a4f574002b63a1b9c4d59f7d35c14a99e093be555bae157f254209e26a7"
+    },
+    "qm190": {
+      "url": "https://api.gbif.org/v1/occurrence/1066751691/verbatim",
+      "input_sha256": "6a01c80389aad592846ccfa2a3e248fdc98c094d0b0f0a816e9634b60227510d",
+      "file": "qm190.json.gz",
+      "sha256": "33f801b1cd2e01c043002817994d5be4f945c0df001ef5206d5b0ab81c51a216"
+    },
+    "qm1652": {
+      "url": "https://api.gbif.org/v1/occurrence/1066751719/verbatim",
+      "input_sha256": "1e8e698872e4e02d9b40c72137eda7b56b6be7ab18b6c523b576647a568ff201",
+      "file": "qm1652.json.gz",
+      "sha256": "5787b5fdfed9117c449c9e425af1704b881bcfa987c9867cde44a10140d34d80"
+    },
+    "worldb": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2254434&decimalLatitude=-56,-52&decimalLongitude=-63,-55&limit=300",
+      "input_sha256": "3121e20dea4b1d3ffa373bb85a6afb0d27e1732f13d7c9d41672c1e535b0cb18",
+      "file": "worldb.json.gz",
+      "sha256": "5d633a0f8d669c79b7a520bc01063a70fc34b974e03186ec1240a3a2811d2cc6"
+    },
+    "qmbr": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=a79c2b50-6c8a-11de-8226-b8a03c50a862&country=BR&limit=300",
+      "input_sha256": "dbee513cde9f28a353d72282524f0f3df9c38f0123497c382133e033b1fa6c08",
+      "file": "qmbr.json.gz",
+      "sha256": "5b3d52b6ffd53e0d6a64a84a4909138e4c10a19946f4b2df099eb8220f626e9a"
+    },
+    "qmbr2": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=a79c2b50-6c8a-11de-8226-b8a03c50a862&country=BR&limit=300&offset=300",
+      "input_sha256": "8a1a055febe366dcf3548294bdc431986a43804ee757bb4afa14021a579c5edc",
+      "file": "qmbr2.json.gz",
+      "sha256": "b7f94536afe110cfbc50f982727ed923aa5b34af4a18bba89398672da5eda81a"
+    },
+    "station1652others": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1936-01-23&decimalLatitude=-90,-60&limit=300",
+      "input_sha256": "7cf038bb09788be4b09d2cc7bb90f9e47f5f7353fcfa9b91f5137622bbbdee72",
+      "file": "station1652others.json.gz",
+      "sha256": "370ae0b110452d118c038aa6a7c5cfb75b78f4014293cc11fc93a88d05ceff72"
+    },
+    "station190others": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1927-03-24&decimalLatitude=-70,-60&limit=300",
+      "input_sha256": "0ccadcc5cc37d1e5373295128cf4de03a1653fdfc86f5087d5f209136f73c24f",
+      "file": "station190others.json.gz",
+      "sha256": "cca81ae9065c3e4ba9ed7614a4ee6670a3637e4e820a32b08316ffc1f764e86e"
+    },
+    "station190page2": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1927-03-24&decimalLatitude=-70,-60&limit=300&offset=300",
+      "input_sha256": "a46f786a6b3dd51bf02a62c421604219353de7fee3e316d3a9ab3de38ff4cba8",
+      "file": "station190page2.json.gz",
+      "sha256": "ddd4d8c98a4863c5a4c091ee6b8b7d4c309f46d61d3e9c8b1857252fa2e90845"
+    },
+    "january": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=96385e98-93b5-4e4a-8081-6e30b738816a&eventDate=1936-01-01,1936-01-31&limit=300",
+      "input_sha256": "d99f0846e3a5c785b64331427e992085674441ce3609dbc40f48bd16ad833911",
+      "file": "january.json.gz",
+      "sha256": "bd4119ac56d39fd5ac50b14e749d463ed8e09228fab93430a6601af150cf2796"
+    },
+    "rosscheck": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=96385e98-93b5-4e4a-8081-6e30b738816a&eventDate=1936-01-17,1936-01-25&limit=300",
+      "input_sha256": "16f734b5ec7539d3fd33b740f0c38f65e567b4353c5602ffccee16d204f0c8f7",
+      "file": "rosscheck.json.gz",
+      "sha256": "619e75206a6bf10df1b1aaeb76e6e7eba1ae6ab9a20600ba645c8b8f53588ee2"
+    },
+    "geom190": {
+      "url": "https://api.opentopodata.org/v1/gebco2020?locations=-64.93333,-63.58333%7C-64.93333,-65.58333%7C-64.93333,-66.58333%7C-64.25,-62.83333%7C-75.93667,-178.59167%7C-75.93667,178.59167%7C-75.93667,-78.59167",
+      "input_sha256": "3faa799b7bdbfc1f85cf74c8de63f3cb789641c900d1534a14b28ea34d1cd452",
+      "file": "geom190.json.gz",
+      "sha256": "c330624251bcbdaeb4d0814e84f11866ded7bf8c4a9beb5ae943694f3236b10f"
+    },
+    "qm-dataset": {
+      "url": "https://api.gbif.org/v1/dataset/a79c2b50-6c8a-11de-8226-b8a03c50a862",
+      "input_sha256": "47506d89b4e2f69fb4d2df5f3f66c21347befe14ea67d1d54fb0dcde0e2d608c",
+      "file": "qm-dataset.json.gz",
+      "sha256": "3c88fa176d4cb52133aad6f6e6701b1f4b6f1045ad701db0388b42b9c5443747"
+    },
+    "niwa-dataset": {
+      "url": "https://api.gbif.org/v1/dataset/96385e98-93b5-4e4a-8081-6e30b738816a",
+      "input_sha256": "ad8e02ee91a0b75acd466722550de848a05692f43ea28a39bc944954c33f70ec",
+      "file": "niwa-dataset.json.gz",
+      "sha256": "907713adb05ce68438bbcc62a622820359fafbe58837f84c370b285e10b57ef4"
+    }
+  }
+}

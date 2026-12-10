@@ -1,0 +1,154 @@
+{
+  "accessed": "2026-12-10",
+  "page_convention": "One-based page ordinal in the original PDF",
+  "sources": {
+    "p129": {
+      "url": "https://data.nhm.ac.uk/media/7f4a1d5c-102d-4d51-8d20-f4d75618c347",
+      "file_timestamp_utc": "2026-12-10T18:29:55.264037+00:00",
+      "input_sha256": "ad2bf556571a871fe755c95d1b676eb260516b5d21f372434e13bef48351a931",
+      "file": "p129.jpg",
+      "sha256": "ad2bf556571a871fe755c95d1b676eb260516b5d21f372434e13bef48351a931"
+    },
+    "p129a": {
+      "url": "https://data.nhm.ac.uk/media/f047e81f-d014-4bf0-8e90-eaf2ff0347da",
+      "file_timestamp_utc": "2026-12-10T18:29:55.133607+00:00",
+      "input_sha256": "f08dc07636d2f2dc9912cab08cde1b63ecb35c8b149c0bfe9a95be7af87f565a",
+      "file": "p129a.jpg",
+      "sha256": "f08dc07636d2f2dc9912cab08cde1b63ecb35c8b149c0bfe9a95be7af87f565a"
+    },
+    "buf": {
+      "url": "https://api.gbif.org/v1/occurrence/1056722194/verbatim",
+      "file_timestamp_utc": "2026-12-10T18:29:55.586685+00:00",
+      "input_sha256": "c226e510625d154d9ed5321180d964e1efc539736a51a4a6fbe4ab513fae690e",
+      "file": "buf.json.gz",
+      "sha256": "865399a7ce26aa87821a4d815c3d0e9aa293ff0d0ff3f262db40a59b224ca664"
+    },
+    "crypt": {
+      "url": "https://api.gbif.org/v1/occurrence/1057045002/verbatim",
+      "file_timestamp_utc": "2026-12-10T18:29:55.650094+00:00",
+      "input_sha256": "6cf886e6e6048a62456ef040343ac0cdd16c513cae0ba6128d3b2184b00cd0fd",
+      "file": "crypt.json.gz",
+      "sha256": "53ac8c3292645aa0c446f9b3d86adb04fb9662e391db39d6acb22ca6fee0112a"
+    },
+    "batch": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=7e380070-f762-11e1-a439-00145eb45e9a&limit=100&catalogNumber=1993.9.1.1&catalogNumber=1993.9.1.2&catalogNumber=1993.9.1.3&catalogNumber=1993.9.1.4&catalogNumber=1993.9.1.5&catalogNumber=1993.9.1.6&catalogNumber=1993.9.1.7&catalogNumber=1993.9.1.8&catalogNumber=1993.9.1.9&catalogNumber=1993.9.1.10&catalogNumber=1993.9.1.11&catalogNumber=1993.9.1.12&catalogNumber=1993.9.1.13&catalogNumber=1993.9.1.14&catalogNumber=1993.9.1.15&catalogNumber=1993.9.1.16&catalogNumber=1993.9.1.17&catalogNumber=1993.9.1.18&catalogNumber=1993.9.1.19&catalogNumber=1993.9.1.20&catalogNumber=1993.9.1.21&catalogNumber=1993.9.1.22",
+      "file_timestamp_utc": "2026-12-10T18:30:18.086001+00:00",
+      "input_sha256": "656a8566c97cfce0f565383e369ec3d7f2974cb5a052a38d6996a285352b5d9c",
+      "file": "batch.json.gz",
+      "sha256": "9aa9e638e73262ea177b2b15240d0188b55bb4d7b627d27a151bad13563e10e4"
+    },
+    "brange": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=7e380070-f762-11e1-a439-00145eb45e9a&limit=100&catalogNumber=1993.9.1.17-19",
+      "file_timestamp_utc": "2026-12-10T18:30:17.524259+00:00",
+      "input_sha256": "a936d1c14e18727b0f7c44b40b48ec913e75327c8afb54196f6ee6ed71eb8391",
+      "file": "brange.json.gz",
+      "sha256": "79c05168396c41d0599175645cb095ad1f5da2ae7ee7c5d7603da86bfe3a143d"
+    },
+    "blot": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=7e380070-f762-11e1-a439-00145eb45e9a&limit=100&catalogNumber=1993.9.1.12-13",
+      "file_timestamp_utc": "2026-12-10T18:30:17.527249+00:00",
+      "input_sha256": "05a3a06170f8a77fe3fcdf7caa1f687168c992a1868b1a4375fb75f69eb11ef8",
+      "file": "blot.json.gz",
+      "sha256": "09efb1c62b07206cb9e8807713797fe2d7bbf7b45c7c09d797dd41cf9c22ed4b"
+    },
+    "vern": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=7e380070-f762-11e1-a439-00145eb45e9a&limit=100&q=Fridtjof%20Nansen",
+      "file_timestamp_utc": "2026-12-10T18:30:18.319086+00:00",
+      "input_sha256": "7489a0c77e13ba3a8080c0ffc9e7bb86a362127ac8990ddf4de5d3f9a7029282",
+      "file": "vern.json.gz",
+      "sha256": "8bfc448df624e58e3876e952ae4c6292a704612e2199eb93c2da2b5e1f820f66"
+    },
+    "fishes": {
+      "url": "https://www.fishbase.se/map/Cryptopsaras_couesii",
+      "file_timestamp_utc": "2026-12-10T18:30:17.591355+00:00",
+      "input_sha256": "2206c753e3a71d572b96a9905c629942e44b806df916f650580dc90fdb1c2d92",
+      "file": "fishes.html.gz",
+      "sha256": "64801b24f122eb7f453df964738bd0919dff9491aea0745de9c5ed62dc47da44"
+    },
+    "polar16": {
+      "url": "https://api.gbif.org/v1/occurrence/search?limit=300&decimalLatitude=-90,-45&taxonKey=2414389",
+      "file_timestamp_utc": "2026-12-10T18:31:15.752142+00:00",
+      "input_sha256": "b09eab5bd859664afebc627f8eb2bb63356b2c28bc401373fc0a0661cde9c4e4",
+      "file": "polar16.json.gz",
+      "sha256": "c049dbc044d3f7f2a5bf7e9f5e96f96dd714323ea9c70e8715c341c3145bea41"
+    },
+    "polar20": {
+      "url": "https://api.gbif.org/v1/occurrence/search?limit=300&decimalLatitude=-90,-45&taxonKey=2414397",
+      "file_timestamp_utc": "2026-12-10T18:31:15.755408+00:00",
+      "input_sha256": "64a673a065c2dfd2ffc06be06374b9158220dbf89da406aa15c172d07f0e6cc9",
+      "file": "polar20.json.gz",
+      "sha256": "89ed2fa66f63d3d62fc2962d5f2dcaace53836fdb2b0942ff08913098720ccba"
+    },
+    "polar21": {
+      "url": "https://api.gbif.org/v1/occurrence/search?limit=300&decimalLatitude=-90,-45&taxonKey=2415154",
+      "file_timestamp_utc": "2026-12-10T18:31:16.187649+00:00",
+      "input_sha256": "d9e7cf2a3cae88d39d8dd2592d51a074f8a53e3af785e4c546db031a2b734ad8",
+      "file": "polar21.json.gz",
+      "sha256": "cad9de61dd0bbf827be36a49c371d258346cef69d151dedbe49fac0383688b3a"
+    },
+    "d1934": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1934-08-14&decimalLatitude=-60,-45&limit=300",
+      "file_timestamp_utc": "2026-12-10T18:31:16.252722+00:00",
+      "input_sha256": "e8f8bc961e0d44638a8e7d5de31fb4a34fc7a8824553d0359b627a5221424524",
+      "file": "d1934.json.gz",
+      "sha256": "64c025df3ce160f62a87c03066e01ef439f79af87dcd57facfcdc582320bfb4e"
+    },
+    "vol18": {
+      "url": "https://archive.org/download/discoveryreports18inst/discoveryreports18inst.pdf",
+      "file_timestamp_utc": "2026-12-10T18:33:21.302715+00:00",
+      "input_sha256": "7a1043bb1fed4ca4b17363282aa8bd2030ee8249861f037652fee958cf1783da",
+      "pdf_pages": [
+        51,
+        74,
+        97
+      ],
+      "file": "vol18.pdf",
+      "sha256": "70296c696483e218468c997024b0eb9ef42d7e80633a33db6bb797a6c25a40b8"
+    },
+    "vol22": {
+      "url": "https://archive.org/download/discoveryreports22inst/discoveryreports22inst.pdf",
+      "file_timestamp_utc": "2026-12-10T18:34:07.827091+00:00",
+      "input_sha256": "cceddbcd1ef5d43e0ed068c3864b9cee6a10f4d890a67bdd0d3e2c6fc07d28ee",
+      "pdf_pages": [
+        112,
+        113
+      ],
+      "file": "vol22.pdf",
+      "sha256": "cd4390a7ff33ed2f5c652bfc31f341f777431fb305b27bfcd2872b8cefb795d9"
+    },
+    "vol29": {
+      "url": "https://archive.org/download/discoveryreports29inst/discoveryreports29inst.pdf",
+      "file_timestamp_utc": "2026-12-10T18:33:23.216047+00:00",
+      "input_sha256": "27438afbfeed0b685480b89d373fcb9a6915ae38b722bb2e030d732f5ae78709",
+      "pdf_pages": [
+        207,
+        315,
+        319,
+        324
+      ],
+      "file": "vol29.pdf",
+      "sha256": "28ac77b4debf6f04d459d1acb8255b2b8cb733000d1f698bb5bfff24eecd5833"
+    },
+    "fishg": {
+      "url": "https://www.fishbase.se/map/Diceratias_pileatus",
+      "file_timestamp_utc": "2026-12-10T18:32:22.857195+00:00",
+      "input_sha256": "0dc7f95285d1980dfdaefe3524eab163cbae3d381381607a62fe868a4ce2e3be",
+      "file": "fishg.html.gz",
+      "sha256": "289f49341dcc6c3e606d807fa1721559b64137fa1ec60c978a08299cf05fdeb1"
+    },
+    "janrefresh": {
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=96385e98-93b5-4e4a-8081-6e30b738816a&eventDate=1936-01-01,1936-01-31&limit=300",
+      "file_timestamp_utc": "2026-12-10T18:35:00.374131+00:00",
+      "input_sha256": "d1dbcdee9ecdbe4d660556c4d004ff439cb6b25e4e9f7b527374015a02f2c81e",
+      "file": "janrefresh.json.gz",
+      "sha256": "5d0592495c8861e6d666f99d238076c5fb0263e6086f344928477d995af8187b"
+    },
+    "preserved": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1936-01-01,1936-01-31&decimalLatitude=-90,-70&basisOfRecord=PRESERVED_SPECIMEN&limit=300",
+      "file_timestamp_utc": "2026-12-10T18:28:10.401660+00:00",
+      "input_sha256": "42775c841364423e36f98d1bbf15d6cb7bf962afee6f6952bc7d5b7e2a885960",
+      "file": "preserved.json.gz",
+      "sha256": "9c9c0ab116b1fa0df8695bd2d4a5069adfef957bc46a4a96063b35c1b2e2e556"
+    }
+  }
+}

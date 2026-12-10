@@ -1,0 +1,211 @@
+{
+  "2001_panels": {
+    "vincta_14": {
+      "printed_n": [
+        25,
+        27,
+        22,
+        25
+      ],
+      "n": [
+        25,
+        27,
+        22,
+        25
+      ],
+      "pointed": [
+        24,
+        16,
+        18,
+        5
+      ],
+      "blunt": [
+        1,
+        11,
+        4,
+        20
+      ],
+      "candidate_one_cell_repair": false,
+      "g_ab_from_printed_n": 0.015928939040662726,
+      "g_ab_from_analysis_n": 0.015928939040662726,
+      "independent_eight_model_check": [
+        39.02321,
+        39.00728,
+        30.5536,
+        11.24526,
+        30.53767,
+        11.22933,
+        2.77566,
+        0.00429
+      ]
+    },
+    "vincta_35": {
+      "printed_n": [
+        37,
+        26,
+        74,
+        77
+      ],
+      "n": [
+        37,
+        26,
+        74,
+        71
+      ],
+      "pointed": [
+        36,
+        7,
+        66,
+        2
+      ],
+      "blunt": [
+        1,
+        19,
+        8,
+        69
+      ],
+      "candidate_one_cell_repair": true,
+      "g_ab_from_printed_n": 1.69098619174315,
+      "g_ab_from_analysis_n": 1.0495676543277455,
+      "independent_eight_model_check": [
+        180.05422,
+        179.00465,
+        171.84419,
+        15.05183,
+        170.79462,
+        14.00226,
+        6.8418,
+        0.55244
+      ]
+    },
+    "variegata_14": {
+      "printed_n": [
+        35,
+        29,
+        23,
+        31
+      ],
+      "n": [
+        35,
+        29,
+        23,
+        31
+      ],
+      "pointed": [
+        32,
+        0,
+        1,
+        0
+      ],
+      "blunt": [
+        3,
+        29,
+        22,
+        31
+      ],
+      "candidate_one_cell_repair": false,
+      "g_ab_from_printed_n": 1.718986039174922,
+      "g_ab_from_analysis_n": 1.718986039174922,
+      "independent_eight_model_check": [
+        112.87789,
+        111.1589,
+        71.6987,
+        52.31463,
+        69.97971,
+        50.59564,
+        11.13544,
+        0.0
+      ]
+    },
+    "variegata_35": {
+      "printed_n": [
+        77,
+        62,
+        95,
+        75
+      ],
+      "n": [
+        77,
+        62,
+        95,
+        75
+      ],
+      "pointed": [
+        70,
+        5,
+        5,
+        1
+      ],
+      "blunt": [
+        7,
+        57,
+        90,
+        74
+      ],
+      "candidate_one_cell_repair": false,
+      "g_ab_from_printed_n": 0.00733856025925661,
+      "g_ab_from_analysis_n": 0.00733856025925661,
+      "independent_eight_model_check": [
+        224.05541,
+        224.04807,
+        112.27053,
+        153.42578,
+        112.2632,
+        153.41844,
+        41.64091,
+        4.19983
+      ]
+    }
+  },
+  "kelp_food_species_comparison": {
+    "14": {
+      "kelp_habitat_difference_pp": 4.571428571428571,
+      "eelgrass_habitat_difference_pp": 77.47035573122531,
+      "between_habitat_change_in_species_gap_pp": 72.89892715979673,
+      "minimum_initial_shape_difference_pp_for_shared_transitions_to_match_observed_eelgrass_proportions": 77.47035573122531,
+      "unscored_vincta": 138,
+      "unscored_variegata": 137,
+      "min_difference_in_missing_pointed_counts_variegata_minus_vincta_for_tie": 17,
+      "min_unscored_pointed_variegata_for_tie_or_reverse": 17,
+      "max_unscored_pointed_vincta_for_tie_or_reverse": 120,
+      "number_of_possible_missing_count_pairs_for_tie_or_reverse": 7381
+    },
+    "35": {
+      "kelp_habitat_difference_pp": 6.388206388206397,
+      "eelgrass_habitat_difference_pp": 83.92603129445236,
+      "between_habitat_change_in_species_gap_pp": 77.53782490624596,
+      "minimum_initial_shape_difference_pp_for_shared_transitions_to_match_observed_eelgrass_proportions": 83.92603129445236,
+      "unscored_vincta": 86,
+      "unscored_variegata": 65,
+      "min_difference_in_missing_pointed_counts_variegata_minus_vincta_for_tie": 61,
+      "min_unscored_pointed_variegata_for_tie_or_reverse": 61,
+      "max_unscored_pointed_vincta_for_tie_or_reverse": 4,
+      "number_of_possible_missing_count_pairs_for_tie_or_reverse": 15
+    }
+  },
+  "signed_scoreable_pretrial_rows": {
+    "day14_upper_signed_remaining_vincta_fastest": -1.6783999999999972,
+    "day14_lower_signed_remaining_variegata_all": 4.429718875502008,
+    "day35_upper_signed_remaining_vincta_all": -3.477600000000008,
+    "day35_lower_signed_remaining_variegata_slowest": 3.3330999999999946,
+    "day10_lower_signed_remaining_both_species": 9.582887700534759
+  },
+  "rounded_extrema_conservative_bounds": {
+    "day14_upper_signed_remaining_vincta_fastest": -1.6562749999999946,
+    "day14_lower_signed_remaining_variegata_all": 4.4175035868005725,
+    "day35_upper_signed_remaining_vincta_all": -3.458074999999999,
+    "day35_lower_signed_remaining_variegata_slowest": 3.2997249999999916,
+    "day10_lower_signed_remaining_both_species": 9.572383818121027
+  },
+  "1998_independent_endpoint_controls": {
+    "days": 56,
+    "species": [
+      "vincta",
+      "variegata"
+    ],
+    "n_per_species_and_cell": 8,
+    "pointed_kelp_diet_kelp_habitat": 8,
+    "pointed_epiphyte_diet_eelgrass_habitat": 0,
+    "sample": "One specimen of each species from each of eight cages in each condition."
+  }
+}

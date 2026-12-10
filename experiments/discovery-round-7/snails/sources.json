@@ -1,0 +1,40 @@
+[
+  {
+    "path": "sources/1996-marking.pdf",
+    "file_sha256": "92de27a69e899615ae79f374927629f9ee9068fa420ef4af19db36146109b13a",
+    "original_url": "https://web.archive.org/web/20100713043505id_/http://life.bio.sunysb.edu/ee/padillalab/pdfs/Padilla,%20Dittman%20et%20al%20(J%20Moll%20Stud)%201996.pdf",
+    "original_sha256": "f15a0e81140efe047a4c50f5d2390a369da4380db764ddfc7e60e43204a5e774",
+    "original_physical_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "path": "sources/1998-feeding.pdf",
+    "file_sha256": "4f63e4e331f69550f491f76bba1b4e1f09352e2a0caba3ecc91bcfd823161933",
+    "original_url": "https://archive.org/download/biostor-232953/biostor-232953.pdf",
+    "original_sha256": "b1eda5536a4e08e886a1ab1f916dc75ab9476aa2c9831be600edc41e58f3ec73",
+    "original_physical_pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "path": "sources/2001-feeding.pdf",
+    "file_sha256": "ec7b4fc4ef6ca970af4f3ed5e32318e635118e130e185a3792f49ffa5f16dbb5",
+    "original_url": "https://web.archive.org/web/20200712221041id_/http://www.evolutionary-ecology.com/issues/v03n01/ddar1142.pdf",
+    "original_sha256": "b077e57829e27333d2b14408370e510d53fac4fd77e91e36084b490dc10be537",
+    "original_physical_pages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+]

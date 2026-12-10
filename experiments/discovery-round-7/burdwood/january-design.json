@@ -1,0 +1,4 @@
+{
+  "decision": "After finding three new west-to-east sign errors at 1647, 1648 and 1651, extend the test to every available NIWA numbered Discovery II event in January 1936. The same-date 1653 east longitude and the already seen 1645 are excluded from the new transfer evidence.",
+  "prediction": "Other January 1936 events printed west in the station list will appear east at the same absolute coordinate. Printed east positions are the comparison. Include coordinate disagreements of other kinds, dates without results and counts of individual records versus distinct station events. Count each sampling station once."
+}

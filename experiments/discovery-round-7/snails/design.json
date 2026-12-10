@@ -1,0 +1,8 @@
+{
+ "frozen_before_round7_extraction":true,
+ "known_prior_information":"Yee and Padilla 2013 (previous round) reported 18-day feeding; reanalysis matched initial state and species. Padilla 2001 is an independently collected two-duration factorial field experiment with diet, setting and tooth shape previously published; both projects share an investigator. The 1996 marking study calibrated tooth formation rates and was published first. Literature search in Round 6 already identified 2001's qualitative species difference, differently directed transitions in the mixed treatments and endpoint percentages. These are priors.",
+ "primary_test":"In independent experiments, among animals initially blunt, is the fraction switching to pointed higher for L. vincta than L. variegata in a common kelp exposure? Prefer repeated individuals or paired pre/post observations tied to date, size, diet, treatment and species; prevent endpoint-only totals from masquerading as conditional counts.",
+ "fallback":"If exact counts by initial state are unavailable, recover partial-identification bounds; test fixed diet and setting differences across assigned durations or the crossed diet-by-environment manipulation. Calibrated timing, cage/tank replication and source-population mixture are required limitations. No claims of independent causality from a single treatment tank.",
+ "independence":"No animals from 2013 are eligible. One animal, not one tooth or one row, is the counting unit. Where exposure is assigned above the individual level, also record the allocation unit. Prefer numerically reconstructable original plots, with rounding uncertainty documented.",
+ "date":"2026-11-26"
+}

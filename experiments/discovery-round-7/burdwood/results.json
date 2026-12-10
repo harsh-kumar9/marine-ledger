@@ -1,0 +1,611 @@
+{
+  "catalogue": {
+    "1652": {
+      "all": 65,
+      "longitude_counts": {
+        "-178.592": 28,
+        "-78.592": 1,
+        "178.592": 32
+      },
+      "matched": 61
+    },
+    "190": {
+      "all": 327,
+      "longitude_counts": {
+        "-62.833": 2,
+        "-63.583": 86,
+        "-65.583": 196,
+        "-65.600": 1,
+        "-66.583": 5
+      },
+      "matched": 290
+    },
+    "Brazil_query": 412,
+    "Burdwood_box": {
+      "1318301541": "Cephalodiscus M'Intosh, 1882",
+      "1427440724": "Cephalodiscus densus Andersson, 1907",
+      "1427440767": "Cephalodiscus kempi John, 1931",
+      "1427440788": "Cephalodiscus kempi John, 1931",
+      "2442737693": "Cephalodiscus dodecalophus M'Intosh, 1882",
+      "2442737702": "Cephalodiscus dodecalophus M'Intosh, 1882",
+      "2442739608": "Cephalodiscus agglutinans Harmer & Ridewood, 1913"
+    },
+    "Queensland": {
+      "GH4780.1": {
+        "key": 1066751696,
+        "km_to_Fisher": 83.99,
+        "km_to_station_list": 151.6,
+        "station": 190
+      },
+      "GH4780.2": {
+        "key": 1066751691,
+        "km_to_Fisher": 83.99,
+        "km_to_station_list": 151.6,
+        "station": 190
+      },
+      "GH4781.1": {
+        "key": 1066751729,
+        "km_to_station_list": 5917.79,
+        "station": 652
+      },
+      "GH4781.2": {
+        "key": 1066751685,
+        "km_to_station_list": 5917.79,
+        "station": 652
+      },
+      "GH4783": {
+        "key": 1066751719,
+        "km_to_station_list": 2385.77,
+        "station": 1652
+      },
+      "GH4784": null
+    }
+  },
+  "register": {
+    "dated_pre_1940": {
+      "1993.9.1.16": {
+        "date": "1934-08-14",
+        "indexed_position": [
+          -52.85,
+          -13.185
+        ],
+        "key": 1057334408,
+        "next_southern_latitude": null,
+        "rows_south_of_45S_inclusive": 1,
+        "same_number_in_Nansen_search": [
+          1055307266,
+          1055849291,
+          1056093005,
+          1056319122,
+          1056590237,
+          1056861301,
+          1057156818,
+          1057491251,
+          1057538058
+        ],
+        "species": "Diceratias pileatus",
+        "station": 1385
+      },
+      "1993.9.1.20": {
+        "date": "1936-01-18",
+        "indexed_position": [
+          -77.73,
+          -171.518333
+        ],
+        "key": 1056722194,
+        "next_southern_latitude": null,
+        "rows_south_of_45S_inclusive": 1,
+        "same_number_in_Nansen_search": [
+          1056074384
+        ],
+        "species": "Bufoceratias wedli",
+        "station": 1647
+      },
+      "1993.9.1.21": {
+        "date": "1936-01-18",
+        "indexed_position": [
+          -77.73,
+          -171.518333
+        ],
+        "key": 1057045002,
+        "next_southern_latitude": -61.1667,
+        "rows_south_of_45S_inclusive": 23,
+        "same_number_in_Nansen_search": [
+          1056074384
+        ],
+        "species": "Cryptopsaras couesii",
+        "station": 1647
+      }
+    },
+    "lots": 19,
+    "missing_dates": 1,
+    "nansen_search": 89,
+    "numbers": 22
+  },
+  "ross": {
+    "accepted_species": 77,
+    "affected_rows": 42,
+    "affected_species": 33,
+    "appeared": [
+      "Ascidia challengeri",
+      "Camptoplites angustus",
+      "Camptoplites bicornis",
+      "Camptoplites lewaldi",
+      "Camptoplites retiformis",
+      "Camptoplites tricornis",
+      "Cornucopina polymorpha",
+      "Florometra mawsoni",
+      "Glabraster antarctica",
+      "Golfingia anderssoni",
+      "Golfingia margaritacea",
+      "Himantozoum antarcticum",
+      "Klugeflustra antarctica",
+      "Mysidetes posthon",
+      "Notoplites drygalskii",
+      "Notoplites tenuis",
+      "Toledonia globosa",
+      "Trochaclis antarctica"
+    ],
+    "both_sides_logged": [
+      "Antarctomysis maxima",
+      "Ascidia challengeri",
+      "Camptoplites angustus",
+      "Camptoplites bicornis",
+      "Camptoplites lewaldi",
+      "Camptoplites retiformis",
+      "Camptoplites tricornis",
+      "Cornucopina polymorpha",
+      "Florometra mawsoni",
+      "Glabraster antarctica",
+      "Golfingia anderssoni",
+      "Golfingia margaritacea",
+      "Himantozoum antarcticum",
+      "Klugeflustra antarctica",
+      "Mysidetes posthon",
+      "Notoplites drygalskii",
+      "Notoplites tenuis",
+      "Promachocrinus kerguelensis",
+      "Toledonia globosa",
+      "Trochaclis antarctica"
+    ],
+    "both_sides_published": [
+      "Antarctomysis maxima",
+      "Promachocrinus kerguelensis",
+      "Umbellula lindahli"
+    ],
+    "by_station": {
+      "1644": {
+        "as_indexed": [
+          -78.4142,
+          -164.1717
+        ],
+        "date": "1936-01-16",
+        "flagged_keys": [],
+        "km": 0.1,
+        "n": 6,
+        "reversed": false,
+        "station": [
+          -78.413333,
+          -164.171667
+        ]
+      },
+      "1645": {
+        "as_indexed": [
+          -77.7217,
+          166.3033
+        ],
+        "date": "1936-01-17",
+        "flagged_keys": [
+          1427469536,
+          1427469546,
+          1427474246
+        ],
+        "km": 641.88,
+        "n": 3,
+        "reversed": true,
+        "station": [
+          -77.721667,
+          -166.303333
+        ]
+      },
+      "1647": {
+        "as_indexed": [
+          -77.73,
+          171.5183
+        ],
+        "date": "1936-01-18",
+        "flagged_keys": [
+          1427469587
+        ],
+        "km": 399.46,
+        "n": 1,
+        "reversed": true,
+        "station": [
+          -77.73,
+          -171.518333
+        ]
+      },
+      "1648": {
+        "as_indexed": [
+          -78.3,
+          174.4
+        ],
+        "date": "1936-01-18",
+        "flagged_keys": [
+          1427469822
+        ],
+        "km": 252.16,
+        "n": 1,
+        "reversed": true,
+        "station": [
+          -78.3,
+          -174.4
+        ]
+      },
+      "1651": {
+        "as_indexed": [
+          -77.0717,
+          176.435
+        ],
+        "date": "1936-01-22",
+        "flagged_keys": [
+          1427469555,
+          1427469570,
+          1427469796,
+          1427469826,
+          1427469840
+        ],
+        "km": 177.27,
+        "n": 5,
+        "reversed": true,
+        "station": [
+          -77.071667,
+          -176.435
+        ]
+      },
+      "1652": {
+        "as_indexed": [
+          -75.9367,
+          178.5917
+        ],
+        "date": "1936-01-23",
+        "flagged_keys": [
+          1427468595,
+          1427468682,
+          1427468696,
+          1427468726,
+          1427468766,
+          1427469164,
+          1427469179,
+          1427469801,
+          1427469802,
+          1427469810,
+          1427469821,
+          1427469824,
+          1427469831,
+          1427469834,
+          1427469835,
+          1427469838,
+          1427469842,
+          1427469843,
+          1427469848,
+          1427469859,
+          1427470174,
+          1427470240,
+          1427470305,
+          1427470372,
+          1427470717,
+          1427472833,
+          1427472853,
+          1427472875,
+          1427474063,
+          1427474263,
+          1427474531,
+          1427474566
+        ],
+        "km": 76.1,
+        "n": 32,
+        "reversed": true,
+        "station": [
+          -75.936667,
+          -178.591667
+        ]
+      },
+      "1653": {
+        "as_indexed": [
+          -74.9167,
+          179.8183
+        ],
+        "date": "1936-01-23",
+        "flagged_keys": [],
+        "km": 0.0,
+        "n": 2,
+        "reversed": false,
+        "station": [
+          -74.916667,
+          179.818333
+        ]
+      },
+      "1658": {
+        "as_indexed": [
+          -76.16,
+          168.6667
+        ],
+        "date": "1936-01-26",
+        "flagged_keys": [],
+        "km": 0.0,
+        "n": 10,
+        "reversed": false,
+        "station": [
+          -76.16,
+          168.666667
+        ]
+      },
+      "1659": {
+        "as_indexed": [
+          -75.7317,
+          173.1767
+        ],
+        "date": "1936-01-26",
+        "flagged_keys": [],
+        "km": 0.0,
+        "n": 1,
+        "reversed": false,
+        "station": [
+          -75.731667,
+          173.176667
+        ]
+      },
+      "1660": {
+        "as_indexed": [
+          -74.7733,
+          178.39
+        ],
+        "date": "1936-01-27",
+        "flagged_keys": [],
+        "km": 0.0,
+        "n": 54,
+        "reversed": false,
+        "station": [
+          -74.773333,
+          178.39
+        ]
+      }
+    },
+    "date_mismatches": [
+      1056500394,
+      4986889473
+    ],
+    "disappeared": [
+      "Umbellula lindahli"
+    ],
+    "missing_stations": [
+      1646,
+      1649,
+      1650,
+      1654,
+      1655,
+      1656,
+      1657,
+      1661,
+      1662,
+      1663,
+      1664,
+      1665,
+      1666,
+      1667
+    ],
+    "omit_station_published_then_log": {
+      "1644": [
+        0,
+        20
+      ],
+      "1645": [
+        3,
+        20
+      ],
+      "1647": [
+        3,
+        20
+      ],
+      "1648": [
+        3,
+        20
+      ],
+      "1651": [
+        3,
+        20
+      ],
+      "1652": [
+        3,
+        6
+      ],
+      "1653": [
+        3,
+        20
+      ],
+      "1658": [
+        3,
+        16
+      ],
+      "1659": [
+        3,
+        20
+      ],
+      "1660": [
+        3,
+        7
+      ]
+    },
+    "preserved_query": 132,
+    "rows": 134,
+    "same_station_date_species": {
+      "1652 Racovitzia harrissoni": {
+        "literature": [
+          1427468595
+        ],
+        "museum": [
+          1056771804
+        ],
+        "opposite_sign": true
+      },
+      "1658 Bathydraco marri": {
+        "literature": [
+          1427468618
+        ],
+        "museum": [
+          1056848988
+        ],
+        "opposite_sign": false
+      },
+      "1658 Chionodraco hamatus": {
+        "literature": [
+          1427468695
+        ],
+        "museum": [
+          1056903796
+        ],
+        "opposite_sign": false
+      },
+      "1660 Bugula longissima": {
+        "literature": [
+          1427469851
+        ],
+        "museum": [
+          1057150741
+        ],
+        "opposite_sign": false
+      },
+      "1660 Camptoplites bicornis": {
+        "literature": [
+          1427469845,
+          1427469847
+        ],
+        "museum": [
+          1055414597
+        ],
+        "opposite_sign": false
+      },
+      "1660 Camptoplites lewaldi": {
+        "literature": [
+          1427469858
+        ],
+        "museum": [
+          1057309313
+        ],
+        "opposite_sign": false
+      },
+      "1660 Camptoplites rectilinearis": {
+        "literature": [
+          1427469872
+        ],
+        "museum": [
+          1055464751
+        ],
+        "opposite_sign": false
+      },
+      "1660 Frontoserolis acuminata": {
+        "literature": [
+          1427474139
+        ],
+        "museum": [
+          1057109025
+        ],
+        "opposite_sign": false
+      },
+      "1660 Muraenolepis microps": {
+        "literature": [
+          1427468479
+        ],
+        "museum": [
+          1055434747
+        ],
+        "opposite_sign": false
+      },
+      "1660 Pagetopsis macropterus": {
+        "literature": [
+          1427468647
+        ],
+        "museum": [
+          1055882725
+        ],
+        "opposite_sign": false
+      },
+      "1660 Pogonophryne scotti": {
+        "literature": [
+          1427468600
+        ],
+        "museum": [
+          1056161732
+        ],
+        "opposite_sign": false
+      },
+      "1660 Trematomus eulepidotus": {
+        "literature": [
+          1427468603
+        ],
+        "museum": [
+          1056605111
+        ],
+        "opposite_sign": false
+      },
+      "1660 Trematomus lepidorhinus": {
+        "literature": [
+          1427468621
+        ],
+        "museum": [
+          1055394543
+        ],
+        "opposite_sign": false
+      },
+      "1660 Trematomus scotti": {
+        "literature": [
+          1427468561
+        ],
+        "museum": [
+          1057340714
+        ],
+        "opposite_sign": false
+      }
+    },
+    "shared_species_events": 14,
+    "species_rank_only": [
+      3,
+      18
+    ],
+    "station_date_linked": 115,
+    "unique_station_species": 111,
+    "unresolved_rank": [
+      1427470696
+    ]
+  },
+  "tissue": {
+    "Terra_Nova_bottles": 27,
+    "both_tissue": 5,
+    "by_condition": {
+      "empty": 4,
+      "tissue": 7,
+      "unknown": 3
+    },
+    "direct_contact": {
+      "314": "B",
+      "316": "A",
+      "348": "B"
+    },
+    "max_m_all_then_tissue": {
+      "Australasian": [
+        647.395,
+        201.168
+      ],
+      "Discovery Investigations": [
+        344,
+        126
+      ],
+      "Terra Nova": [
+        549,
+        549
+      ]
+    },
+    "shared_stations": 6
+  }
+}

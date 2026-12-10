@@ -1,0 +1,5 @@
+{
+  "trigger": "All 32 NIWA Station 1652 records on January 23 are placed east of 180 while the station book uses the west longitude. The same-date two records at station 1653 agree with the book on an east longitude and are calibration only.",
+  "hypothesis": "The same catalogue loses west-longitude signs in more than one named Ross Sea event near the date line.",
+  "transfer": "Take numbered stations 1646 through 1656 inclusive from the consecutive pages of vol. 24. Query all NIWA records for January 17–25 inclusive 1936 without a coordinate restriction. Score previously uninspected stations separately. Require exact field number and station date. Preserve missing stations and disagreements other than sign changes. Opposite signs at similar absolutes do not mean half a world of displacement near 180. A matching east longitude alone does not validate the western stations."
+}

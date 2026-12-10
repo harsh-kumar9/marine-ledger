@@ -2,6 +2,8 @@
 
 This is an experiment in iteratively building pipelines for open-world discovery with frontier language models. Agents read historical expedition reports, trace observations to the printed pages, and test whether catalogs already represent them. When a reading task repeatedly fails, we benchmark a specialist model against OCR on a different expedition before using it to generate new records.
 
+**Fifteen basket-star references point to the wrong museum specimens.** In one online table, moving fourteen identifiers forward one place and wrapping the last back to the first restores agreement with both other genes. A separate Gulf photo study finds two large stars on the same coral species and three smaller stars on other hosts. [Round seven evidence, limitations and follow-up tests](experiments/discovery-round-7/README.md)
+
 **A feeding experiment and two missing points on the map.** In four diets, all 18 marine snails of one species that began with blunt feeding teeth switched to producing pointed teeth. All 60 that started pointed stayed pointed. In Brazil, two expeditions reported pterobranchs hundreds of metres deep, while both museum entries mapped to Brazil lead to a 1931 station near the Falklands. [Round six findings, prior work and parallel tests](experiments/discovery-round-6/README.md)
 
 **Two published accounts disagree about six snails.** Each animal carried serrated and smooth teeth on its own feeding ribbon. A Brazilian cup coral can also be traced back to the octocoral colony from which it was removed. Parallel source checks correct positions, depths and specimen dates. [Biological evidence and independent checks](experiments/discovery-round-5/README.md)
