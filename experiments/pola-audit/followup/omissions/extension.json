@@ -1,0 +1,24 @@
+{
+  "status": "Exploratory adjacent-page test triggered by an archival pattern. Excluded from the frozen five-page yield.",
+  "order": [
+    "Reconciled the frozen five-page batch and saw that the published rows at 36, 194 and 213 all end on the nineteenth listed name, Arca koreni.",
+    "Read the complete species columns at four 19-row stations. The 194 tail contains an explicit live mark at Anomia ephippium.",
+    "Before inspecting the adjacent species account, sent the coordinating investigator the prediction that station 194 would also bear a live mark in the Anomia species account and that station 210 would be a represented control.",
+    "Read p. 21. Account 76 prints *194 und *210. Queried the frozen archive for all occurrences of the name and its indexed concept. This file records the sequence retrospectively."
+  ],
+  "station_list_tails": [
+    {"station": 1, "page": 4, "printed_count": 19, "provider_count": 19, "after_19": []},
+    {"station": 36, "page": 5, "printed_count": 22, "provider_count": 19, "after_19": ["Arca pectunculoides", "Pecten hoskynsi", "Lima sarsii"]},
+    {"station": 194, "page": 6, "printed_count": 26, "provider_count": 19, "after_19": ["Arca pectunculoides", "Modiola phaseolina", "Dacrydium vitreum", "Pecten opercularis", "Pecten similis", "Lima sarsii", "*Anomia ephippium"]},
+    {"station": 213, "page": 7, "printed_count": 24, "provider_count": 19, "after_19": ["Arca pectunculoides", "Pecten abyssorum", "Pecten hoskynsi", "Lima sarsii", "Lima subauriculata"]}
+  ],
+  "account_page": 21,
+  "account_id": 76,
+  "printed_name": "Anomia ephippium L.",
+  "account_station_tokens": ["*194", "*210"],
+  "station_table_tokens": ["*194", "*210"],
+  "account_description": "Several specimens overall. The account includes the form A. squamula on echinoderm spines but gives no station allocation for those specimens.",
+  "aphia_id": 138748,
+  "retained_species_control_occurrence_id": "Pola_Mollusca_134",
+  "provider_species_stations": [210, 239, 292]
+}

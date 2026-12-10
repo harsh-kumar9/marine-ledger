@@ -1,0 +1,77 @@
+{
+  "scope_date": "2026-11-26",
+  "primary_sources": {
+    "utrilla": {
+      "download": "https://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/download/1868/2719?inline=1",
+      "doi": "https://doi.org/10.3989/scimar.05027.17A",
+      "tables": "1 and 2. 0610 denotes the June 2010 cruise. Sampling gear, animal counts and sample frequencies are parsed from the original HTML table."
+    },
+    "shell_photo": {
+      "url": "https://www.marinespecies.org/aphia.php?p=image&pic=141145&tid=139753",
+      "taxon_gallery": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=139753",
+      "image": "https://images.marinespecies.org/thumbs/141145_opaliopsis-atlantis-clench-and-turner-1952-shell-from-gulf-of-cadiz-indemares-chica-0610-cruise-dredge-da7-495-m-8-8-mm.jpg?w=700",
+      "credit": "© Olga Utrilla 2020, CC BY-NC-SA 4.0. Unaltered image."
+    },
+    "ship_log": {
+      "url": "https://www.indemares.es/sites/default/files/campanas_oceanograficas_volcanes_fango_golfo_de_cadiz.pdf",
+      "locator": "Annex I, entry dated 24/06/2010, pp. 65–66. DA7 at deep pockmark, shell gravel and fauna; detailed species lists were held separately. Primary web-rendered text; the PDF endpoint returned 403 for the local fetch."
+    },
+    "ramalho": {
+      "url": "https://www.cbd.int/doc/c/e337/15b8/14415a8786d1fbbc74b4e762/gulf-cadiz-2018-ramalho-et-al-zootaxa-en.pdf",
+      "extract": "PDF page 9, printed p. 98, specimen MNCN 25.03/3996",
+      "download_sha256": "e44e8b84267bdbc99ecac544e99aef2d8fa542cae54a8fdde70faf8c39a3fe2f"
+    },
+    "ices": {
+      "focus": "https://vme.ices.dk/API/GetPublicRecordsVMEDataSet?AphiaID=100930",
+      "control": "https://vme.ices.dk/API/GetPublicRecordsVMEDataSet?Year=2016",
+      "filter": "Retain all 18 of 735 publicly returned annual records with placeName=GAZUL. VME indicator register covers selected organisms. DIVE02 and DIVE01 contain six and twelve records.",
+      "annual_download_sha256": "9e39ce48d1a10572b06cb30f586a4274a00dffd0a7fc158afac2f8e3a0240e87"
+    },
+    "gbif": {
+      "host_verbatim": "https://api.gbif.org/v1/occurrence/4990130650/verbatim",
+      "host_card": "https://www.gbif.org/occurrence/4990130650",
+      "queries": [
+        "https://api.gbif.org/v1/occurrence/search?scientificName=Actinauge%20richardi&decimalLatitude=36.53,36.61&decimalLongitude=-6.99,-6.90&limit=300",
+        "https://api.gbif.org/v1/occurrence/search?scientificName=Opaliopsis%20atlantis&decimalLatitude=36.53,36.61&decimalLongitude=-6.99,-6.90&limit=300"
+      ]
+    },
+    "baxter": {
+      "url": "https://doi.org/10.5281/zenodo.3548298",
+      "figure": "2019 thesis, Fig. 14A on printed page 31 and 2016 methodology. Annex uses Actinauge richardii spelling. The list is of conspicuous taxa identified from footage.",
+      "download_sha256": "5c0794f91ed6968ea5f53231626136c85970e24a4a660798bab28d6a803e6504"
+    },
+    "urra": {
+      "url": "https://doi.org/10.1016/j.dsr.2020.103458",
+      "repository": "https://zenodo.org/records/4676989",
+      "authors_manuscript": "https://www.academia.edu/100888081/Deep_sea_habitat_characterization_using_acoustic_data_and_underwater_imagery_in_Gazul_mud_volcano_Gulf_of_C%C3%A1diz_NE_Atlantic_",
+      "result": "The western adjacent sandy-ripple zone comprised an anemone-dominated assemblage in 85 video samples. Its occurrence is spatially patchy. This analysis includes 2016 MEDWAVES footage and overlaps Baxter."
+    },
+    "intemares": {
+      "url": "https://intemares.es/wp-content/uploads/2023/11/10.-Habitats-Volcanes-fango-Cadiz_ene24-1.pdf",
+      "extract": "PDF pp. 1, 96, 97. The regional study names the snail as a possible member of the habitat that feeds on the anemone. Figure 47 labels anemones. The passage gives no snail-host voucher, paired field record or specimen observation for a particular Gazul haul.",
+      "download_sha256": "fce1e30963368506648525ebace5bf7eb7ca6c4e9116abbd6efca13aa7a54547"
+    },
+    "msc": {
+      "url": "https://www.uma.es/diversidadbiologica/info/122368/tfm-2016-2017/",
+      "coverage": "University lists the 2017 Gazul thesis, but the title on its index has no link to a thesis file. Record-level contents were not verified."
+    }
+  },
+  "snapshot_sha256": {
+    "baxter-methods-photo-list.pdf": "666256daba471694818662b942f7b817432e2848424f8d416a4e8ee945cfcf85",
+    "baxter-repository.json.gz": "ab01d6a6903efcc7f410e0d20ab8c9baa111d1ea82f0fbfe4095f226b22c4e26",
+    "gbif-host-search.json.gz": "3fe5dedccf538be10fd5806b587d67fa3e6ed29c30248c959cb6ad3fac4d1949",
+    "gbif-host-verbatim.json.gz": "45af7ac31ba84b7775af11735fd4c2521d313ee3f43e8ccc5519371533c903bb",
+    "gbif-snail-search.json.gz": "3d20257b00db87d5415351baaf1502b614836ebdeb5180413ff14c0c5298006f",
+    "ices-focus.json.gz": "d6bae279eb540b242c3e6902b4ce309a844464ea189063126cc868f7d25e8ec3",
+    "ices-gazul-2016.json.gz": "c14aedda85dae0ea3ffcd6a7855ec2fc7487d5e51e7cfcf4e24e8c728ff6ba02",
+    "intemares-fig47.pdf": "f10932bb0925362a310140c82296ba42706c56203e6b114c1a7c91fdf244c24f",
+    "ramalho-holotype.pdf": "b6c486b65a67c831880fe76cca41d75249e3cc64cb5993ec591c0bae5faf30b3",
+    "uma-2017-index.html.gz": "9075f738ba2f2d6bbbad37eacb69a9231f0f86d174c14cfc8b521aa44b4f1241",
+    "urra-repository.json.gz": "3befb477320e57514007b163eadddbdc930468c0fe5da24046ab75d526b3ae23",
+    "utrilla-2020.html.gz": "b7309aac1a6d6babbf471c6e9e377e249bb5d98b7599bfa76079251f6100f007",
+    "utrilla-da7-photo.html.gz": "1f1a9c8a91f04f7f179d1236420517fec9536b907bfd37ba34df69fd4327916c",
+    "utrilla-da7.jpg": "1c958af6aef3cffafa2929bdb7a90bc8638053865df6e8922fba6f59620fb3b2",
+    "worms-taxon.html.gz": "967be869755b0b7b46737beca1580550e054f3562d5d25ed1ad8adaa0f53a772",
+    "ship-diary-transcription.json": "3e42d73c6bea6549fc2f244d046e706ed61d0915aafbade507f51b7fd9da35cf"
+  }
+}

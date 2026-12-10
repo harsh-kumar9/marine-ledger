@@ -1,0 +1,5 @@
+{
+  "trigger": "At the prospectively screened station 50, MNRJ 6435's verbatim note says that the Madrepora fragments lacked tissue and were with Primnoella. A specimen-lot annotation can identify biological remains even where a survey reports only one species.",
+  "test": "Across the Brazilian MNRJ 2002 observation-programme records, seek a second independent date or deployment with explicit named same-lot associations between octocoral and stony coral remains. Separate explicit attachment or growth from 'with', generic encrustation and ordinary same-station occurrence. Tabulate statement wording and whether any host/substrate is explicitly dead or lacks tissue. Treat duplicate lots from one vessel/date/position as one event. Examine recovered labels for contradictory notes.",
+  "policy_for_inference": "The catalogue was assembled for taxonomy and uses optional notes. No prevalence or preference can be inferred from missing associations. Compare the reported relation with primary natural-history publications to distinguish previous observation from a new reconstruction."
+}

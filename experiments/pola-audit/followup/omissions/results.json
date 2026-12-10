@@ -1,0 +1,2663 @@
+{
+  "exploratory_extension": {
+    "status": "Exploratory adjacent-page test triggered by an archival pattern. Excluded from the frozen five-page yield.",
+    "order": [
+      "Reconciled the frozen five-page batch and saw that the published rows at 36, 194 and 213 all end on the nineteenth listed name, Arca koreni.",
+      "Read the complete species columns at four 19-row stations. The 194 tail contains an explicit live mark at Anomia ephippium.",
+      "Before inspecting the adjacent species account, sent the coordinating investigator the prediction that station 194 would also bear a live mark in the Anomia species account and that station 210 would be a represented control.",
+      "Read p. 21. Account 76 prints *194 und *210. Queried the frozen archive for all occurrences of the name and its indexed concept. This file records the sequence retrospectively."
+    ],
+    "station_list_tails": [
+      {
+        "station": 1,
+        "page": 4,
+        "printed_count": 19,
+        "provider_count": 19,
+        "after_19": []
+      },
+      {
+        "station": 36,
+        "page": 5,
+        "printed_count": 22,
+        "provider_count": 19,
+        "after_19": [
+          "Arca pectunculoides",
+          "Pecten hoskynsi",
+          "Lima sarsii"
+        ]
+      },
+      {
+        "station": 194,
+        "page": 6,
+        "printed_count": 26,
+        "provider_count": 19,
+        "after_19": [
+          "Arca pectunculoides",
+          "Modiola phaseolina",
+          "Dacrydium vitreum",
+          "Pecten opercularis",
+          "Pecten similis",
+          "Lima sarsii",
+          "*Anomia ephippium"
+        ]
+      },
+      {
+        "station": 213,
+        "page": 7,
+        "printed_count": 24,
+        "provider_count": 19,
+        "after_19": [
+          "Arca pectunculoides",
+          "Pecten abyssorum",
+          "Pecten hoskynsi",
+          "Lima sarsii",
+          "Lima subauriculata"
+        ]
+      }
+    ],
+    "account_page": 21,
+    "account_id": 76,
+    "printed_name": "Anomia ephippium L.",
+    "account_station_tokens": [
+      "*194",
+      "*210"
+    ],
+    "station_table_tokens": [
+      "*194",
+      "*210"
+    ],
+    "account_description": "Several specimens overall. The account includes the form A. squamula on echinoderm spines but gives no station allocation for those specimens.",
+    "aphia_id": 138748,
+    "retained_species_control_occurrence_id": "Pola_Mollusca_134",
+    "provider_species_stations": [
+      210,
+      239,
+      292
+    ]
+  },
+  "provider_events": 54,
+  "provider_occurrences": 292,
+  "per_page": {
+    "16": {
+      "accounts": 7,
+      "pairs": 17,
+      "historical_name_matches": 15,
+      "unmatched_unmarked": 2,
+      "marked": 0,
+      "unmatched_marked": 0
+    },
+    "17": {
+      "accounts": 4,
+      "pairs": 11,
+      "historical_name_matches": 11,
+      "unmatched_unmarked": 0,
+      "marked": 0,
+      "unmatched_marked": 0
+    },
+    "18": {
+      "accounts": 9,
+      "pairs": 19,
+      "historical_name_matches": 18,
+      "unmatched_unmarked": 1,
+      "marked": 4,
+      "unmatched_marked": 0
+    },
+    "19": {
+      "accounts": 1,
+      "pairs": 10,
+      "historical_name_matches": 10,
+      "unmatched_unmarked": 0,
+      "marked": 0,
+      "unmatched_marked": 0
+    },
+    "20": {
+      "accounts": 9,
+      "pairs": 19,
+      "historical_name_matches": 8,
+      "unmatched_unmarked": 11,
+      "marked": 2,
+      "unmatched_marked": 0
+    }
+  },
+  "ledger": [
+    {
+      "account_page": 16,
+      "account_number": 43,
+      "printed_name": "Corbula gibba Oliv.",
+      "token": "227",
+      "station": 227,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-22_station227",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_157",
+        "scientificName": "Corbula gibba",
+        "verbatimIdentification": "Corbula gibba Oliv.",
+        "indexed_name": "Varicorbula gibba",
+        "indexed_aphia_id": 378492
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 44,
+      "printed_name": "Neaera abbreviata Forbes",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_149",
+        "scientificName": "Neaera abbreviata",
+        "verbatimIdentification": "Neaera abbreviata Forb.",
+        "indexed_name": "Tropidomya abbreviata",
+        "indexed_aphia_id": 139470
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 45,
+      "printed_name": "Neaera costellata Desh.",
+      "token": "1",
+      "station": 1,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-14_station1",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_12",
+        "scientificName": "Neaera costellata",
+        "verbatimIdentification": "Neaera costellata Desh.",
+        "indexed_name": "Cardiomya costellata",
+        "indexed_aphia_id": 139433
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 45,
+      "printed_name": "Neaera costellata Desh.",
+      "token": "9",
+      "station": 9,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-24_station9",
+      "publisher_event_row_count": 6,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_23",
+        "scientificName": "Neaera costellata",
+        "verbatimIdentification": "Neaera costellata Desh",
+        "indexed_name": "Cardiomya costellata",
+        "indexed_aphia_id": 139433
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 45,
+      "printed_name": "Neaera costellata Desh.",
+      "token": "36",
+      "station": 36,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_43",
+        "scientificName": "Neaera costellata",
+        "verbatimIdentification": "Neaera costellata Desh",
+        "indexed_name": "Cardiomya costellata",
+        "indexed_aphia_id": 139433
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "1",
+      "station": 1,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-14_station1",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_13",
+        "scientificName": "Neaera rostrata",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "9",
+      "station": 9,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-24_station9",
+      "publisher_event_row_count": 6,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_24",
+        "scientificName": "Neaera rostrata",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "36",
+      "station": 36,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_44",
+        "scientificName": "Neaera rostrata",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "208",
+      "station": 208,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-31_station208",
+      "publisher_event_row_count": 3,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_124",
+        "scientificName": "Neaera rostrata",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "209",
+      "station": 209,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-31_station209",
+      "publisher_event_row_count": 5,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_127",
+        "scientificName": "Neaera rostrata",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "210",
+      "station": 210,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-01_station210",
+      "publisher_event_row_count": 4,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_132",
+        "scientificName": "Neaera rostrata",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_150",
+        "scientificName": "Neaera rostrata",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "214",
+      "station": 214,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": null,
+      "publisher_event_row_count": 0,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        139453
+      ],
+      "same_concept_provider_ids": []
+    },
+    {
+      "account_page": 16,
+      "account_number": 46,
+      "printed_name": "Neaera rostrata Spengler",
+      "token": "237",
+      "station": 237,
+      "account_mark": false,
+      "table_page": 8,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-31_station237",
+      "publisher_event_row_count": 2,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        139453
+      ],
+      "same_concept_provider_ids": []
+    },
+    {
+      "account_page": 16,
+      "account_number": 47,
+      "printed_name": "Venus ovata Penn.",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_88",
+        "scientificName": "Venus ovata",
+        "verbatimIdentification": "Venus ovata Penn.",
+        "indexed_name": "Timoclea ovata",
+        "indexed_aphia_id": 141929
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 48,
+      "printed_name": "Cardium minimum Phil.",
+      "token": "227",
+      "station": 227,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-22_station227",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_158",
+        "scientificName": "Cardium minimum",
+        "verbatimIdentification": "Cardium minimum Phil.",
+        "indexed_name": "Papillicardium minimum",
+        "indexed_aphia_id": 1417307
+      }
+    },
+    {
+      "account_page": 16,
+      "account_number": 49,
+      "printed_name": "Lucina amorpha n. sp.",
+      "token": "82",
+      "station": 82,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Levant_1891-08-17_station82",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_82",
+        "scientificName": "Lucina amorpha",
+        "verbatimIdentification": "Lucina amorpha n.sp",
+        "indexed_name": "Myrtea amorpha",
+        "indexed_aphia_id": 140286
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 50,
+      "printed_name": "Axinus flexuosus Montagu nov. var. striatus m.",
+      "token": "82",
+      "station": 82,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Levant_1891-08-17_station82",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_83",
+        "scientificName": "Axinus flexuosus",
+        "verbatimIdentification": "Axinus flexuosus Mont.",
+        "indexed_name": "Thyasira flexuosa",
+        "indexed_aphia_id": 141662
+      },
+      "link_note": "Species and haul agree. The provider drops the printed variety striatus."
+    },
+    {
+      "account_page": 17,
+      "account_number": 51,
+      "printed_name": "Kelliella miliaris Phil.",
+      "token": "1",
+      "station": 1,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-14_station1",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_14",
+        "scientificName": "Kelliella miliaris",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 51,
+      "printed_name": "Kelliella miliaris Phil.",
+      "token": "36",
+      "station": 36,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_45",
+        "scientificName": "Kelliella miliaris",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 51,
+      "printed_name": "Kelliella miliaris Phil.",
+      "token": "37",
+      "station": 37,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-06_station37",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_51",
+        "scientificName": "Kelliella miliaris",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 51,
+      "printed_name": "Kelliella miliaris Phil.",
+      "token": "64",
+      "station": 64,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1891-07-31_station64",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_71",
+        "scientificName": "Kelliella miliaris",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 51,
+      "printed_name": "Kelliella miliaris Phil.",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_89",
+        "scientificName": "Kelliella miliaris",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 51,
+      "printed_name": "Kelliella miliaris Phil.",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_110",
+        "scientificName": "Kelliella miliaris",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 51,
+      "printed_name": "Kelliella miliaris Phil.",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_151",
+        "scientificName": "Kelliella miliaris",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 52,
+      "printed_name": "Cardita aculeata Poli",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_90",
+        "scientificName": "Cardita aculeata",
+        "verbatimIdentification": "Cardita aculeata Poli.",
+        "indexed_name": "Centrocardita aculeata",
+        "indexed_aphia_id": 582718
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 52,
+      "printed_name": "Cardita aculeata Poli",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_111",
+        "scientificName": "Cardita aculeata",
+        "verbatimIdentification": "Cardita aculeata Poli",
+        "indexed_name": "Centrocardita aculeata",
+        "indexed_aphia_id": 582718
+      }
+    },
+    {
+      "account_page": 17,
+      "account_number": 53,
+      "printed_name": "Isorropodon (n. gen.) perplexum n. sp.",
+      "token": "82",
+      "station": 82,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Levant_1891-08-17_station82",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_84",
+        "scientificName": "Isorropodon",
+        "verbatimIdentification": "Isorropodon (n.g) perplexum n.sp",
+        "indexed_name": "Isorropodon",
+        "indexed_aphia_id": 138561
+      },
+      "link_note": "Verbatim field includes (n.g) perplexum, indexed only to genus."
+    },
+    {
+      "account_page": 18,
+      "account_number": 54,
+      "printed_name": "Chama circinata Monter.",
+      "token": "*194",
+      "station": 194,
+      "account_mark": true,
+      "table_page": 6,
+      "table_mark": true,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_112",
+        "scientificName": "Chama circinata",
+        "verbatimIdentification": "Chama circinata Monter.",
+        "indexed_name": "Chama circinata",
+        "indexed_aphia_id": 181326
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 55,
+      "printed_name": "Astarte triangularis Montagu",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_91",
+        "scientificName": "Astarte triangularis",
+        "verbatimIdentification": "Astarte triangularis Mont.",
+        "indexed_name": "Goodallia triangularis",
+        "indexed_aphia_id": 138831
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 55,
+      "printed_name": "Astarte triangularis Montagu",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_113",
+        "scientificName": "Astarte triangularis",
+        "verbatimIdentification": "Astarte triangularis Mont.",
+        "indexed_name": "Goodallia triangularis",
+        "indexed_aphia_id": 138831
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 56,
+      "printed_name": "Circe minima Montagu",
+      "token": "1",
+      "station": 1,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-14_station1",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_15",
+        "scientificName": "Circe minima",
+        "verbatimIdentification": "Circe minima Mont.",
+        "indexed_name": "Gouldia minima",
+        "indexed_aphia_id": 141916
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 57,
+      "printed_name": "Nucula sulcata Born",
+      "token": "210",
+      "station": 210,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-01_station210",
+      "publisher_event_row_count": 4,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_133",
+        "scientificName": "Nucula sulcata",
+        "verbatimIdentification": "Nucula sulcata Bronn.",
+        "indexed_name": "Nucula sulcata",
+        "indexed_aphia_id": 140592
+      },
+      "link_note": "Account reads Born. The station table and provider give Bronn."
+    },
+    {
+      "account_page": 18,
+      "account_number": 57,
+      "printed_name": "Nucula sulcata Born",
+      "token": "*227",
+      "station": 227,
+      "account_mark": true,
+      "table_page": 7,
+      "table_mark": true,
+      "station_event": "Pola_Aegean Sea_1893-08-22_station227",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_159",
+        "scientificName": "Nucula sulcata",
+        "verbatimIdentification": "Nucula sulcata Bronn.",
+        "indexed_name": "Nucula sulcata",
+        "indexed_aphia_id": 140592
+      },
+      "link_note": "Account reads Born. The station table and provider give Bronn."
+    },
+    {
+      "account_page": 18,
+      "account_number": 58,
+      "printed_name": "Nucula aegeensis Forbes",
+      "token": "209",
+      "station": 209,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-31_station209",
+      "publisher_event_row_count": 5,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_128",
+        "scientificName": "Nucula aegeensis",
+        "verbatimIdentification": "Nucula aegeensis Forb.",
+        "indexed_name": "Ennucula aegeensis",
+        "indexed_aphia_id": 140581
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 59,
+      "printed_name": "Leda commutata Phil.",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_92",
+        "scientificName": "Leda commutata",
+        "verbatimIdentification": "Leda commutata Phil.",
+        "indexed_name": "Saccella commutata",
+        "indexed_aphia_id": 236688
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 60,
+      "printed_name": "Leda messanensis Seg.",
+      "token": "36",
+      "station": 36,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_46",
+        "scientificName": "Leda messanensis",
+        "verbatimIdentification": "Leda messanensis Seg.",
+        "indexed_name": "Ledella messanensis",
+        "indexed_aphia_id": 182797
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 60,
+      "printed_name": "Leda messanensis Seg.",
+      "token": "37",
+      "station": 37,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-06_station37",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_52",
+        "scientificName": "Leda messanensis",
+        "verbatimIdentification": "Leda messanensis Seg.",
+        "indexed_name": "Ledella messanensis",
+        "indexed_aphia_id": 182797
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 61,
+      "printed_name": "Leda (Portlandia) tenuis Phil.",
+      "token": "82",
+      "station": 82,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Levant_1891-08-17_station82",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_85",
+        "scientificName": "Leda",
+        "verbatimIdentification": "Leda (Portlandia) lennis Phil.",
+        "indexed_name": "Nuculana",
+        "indexed_aphia_id": 138259
+      },
+      "link_note": "Leda (Portlandia) lennis Phil. in verbatim field, genus-only index. Same subgenus, authority, station, and position between Isorropodon and Myrina. The printed station table reads tenuis."
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "1",
+      "station": 1,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-14_station1",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_16",
+        "scientificName": "Arca scabra",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "*36",
+      "station": 36,
+      "account_mark": true,
+      "table_page": 5,
+      "table_mark": true,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_47",
+        "scientificName": "Arca scabra",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "37",
+      "station": 37,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-06_station37",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_53",
+        "scientificName": "Arca scabra",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "62",
+      "station": 62,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1891-07-30_station62",
+      "publisher_event_row_count": 10,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_65",
+        "scientificName": "Arca scabra",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "64",
+      "station": 64,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1891-07-31_station64",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_72",
+        "scientificName": "Arca scabra",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "197",
+      "station": 197,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-26_station197",
+      "publisher_event_row_count": 1,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        138791
+      ],
+      "same_concept_provider_ids": []
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "*204",
+      "station": 204,
+      "account_mark": true,
+      "table_page": 7,
+      "table_mark": true,
+      "station_event": "Pola_Aegean Sea_1893-07-28_station204",
+      "publisher_event_row_count": 3,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_122",
+        "scientificName": "Arca scabra",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    },
+    {
+      "account_page": 18,
+      "account_number": 62,
+      "printed_name": "Arca scabra Poli",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_152",
+        "scientificName": "Arca scabra",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "1",
+      "station": 1,
+      "account_mark": false,
+      "table_page": 4,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1890-08-14_station1",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_17",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "36",
+      "station": 36,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_48",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "37",
+      "station": 37,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-06_station37",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_54",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "62",
+      "station": 62,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1891-07-30_station62",
+      "publisher_event_row_count": 10,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_66",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "64",
+      "station": 64,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1891-07-31_station64",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_73",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_93",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_114",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "208",
+      "station": 208,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-31_station208",
+      "publisher_event_row_count": 3,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_125",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "209",
+      "station": 209,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-31_station209",
+      "publisher_event_row_count": 5,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_129",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 19,
+      "account_number": 63,
+      "printed_name": "Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_153",
+        "scientificName": "Arca koreni",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 64,
+      "printed_name": "Arca (Bathyarca) pectunculoides Scacchi",
+      "token": "36",
+      "station": 36,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        138799
+      ],
+      "same_concept_provider_ids": [
+        "Pola_Mollusca_48"
+      ]
+    },
+    {
+      "account_page": 20,
+      "account_number": 64,
+      "printed_name": "Arca (Bathyarca) pectunculoides Scacchi",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_94",
+        "scientificName": "Arca pectunculoides",
+        "verbatimIdentification": "Arca (Bathyarca) pectunuculoides Scacchi.",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 64,
+      "printed_name": "Arca (Bathyarca) pectunculoides Scacchi",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        138799
+      ],
+      "same_concept_provider_ids": [
+        "Pola_Mollusca_114"
+      ]
+    },
+    {
+      "account_page": 20,
+      "account_number": 64,
+      "printed_name": "Arca (Bathyarca) pectunculoides Scacchi",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        138799
+      ],
+      "same_concept_provider_ids": [
+        "Pola_Mollusca_153"
+      ]
+    },
+    {
+      "account_page": 20,
+      "account_number": 65,
+      "printed_name": "Modiola phaseolina Phil.",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        140461
+      ],
+      "same_concept_provider_ids": []
+    },
+    {
+      "account_page": 20,
+      "account_number": 66,
+      "printed_name": "Myrina modiolaeformis n. sp.",
+      "token": "82",
+      "station": 82,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Levant_1891-08-17_station82",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_86",
+        "scientificName": "Myrina modiolaeformis",
+        "verbatimIdentification": "Myrina modiolaeformis n.sp",
+        "indexed_name": "Idas modiolaeformis",
+        "indexed_aphia_id": 140456
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 67,
+      "printed_name": "Dacrydium vitreum Holböll",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        140449
+      ],
+      "same_concept_provider_ids": [],
+      "concept_note": "Printed Holböll. The present registry attributes the name to Møller. Candidate accepted concept."
+    },
+    {
+      "account_page": 20,
+      "account_number": 68,
+      "printed_name": "Pecten abyssorum Lovén",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        140702
+      ],
+      "same_concept_provider_ids": [],
+      "concept_note": "Printed Lovén. The present registry attributes the name to G. O. Sars. Candidate accepted concept."
+    },
+    {
+      "account_page": 20,
+      "account_number": 69,
+      "printed_name": "Pecten opercularis L.",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        140687
+      ],
+      "same_concept_provider_ids": []
+    },
+    {
+      "account_page": 20,
+      "account_number": 69,
+      "printed_name": "Pecten opercularis L.",
+      "token": "*227",
+      "station": 227,
+      "account_mark": true,
+      "table_page": 7,
+      "table_mark": true,
+      "station_event": "Pola_Aegean Sea_1893-08-22_station227",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_160",
+        "scientificName": "Pecten opercularis",
+        "verbatimIdentification": "Pecten opercularis L.",
+        "indexed_name": "Aequipecten opercularis",
+        "indexed_aphia_id": 140687
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 70,
+      "printed_name": "Pecten similis Laskey",
+      "token": "103",
+      "station": 103,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Ionian Sea_1892-08-19_station103",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_95",
+        "scientificName": "Pecten similis",
+        "verbatimIdentification": "Pecten similis Laskey.",
+        "indexed_name": "Similipecten similis",
+        "indexed_aphia_id": 147154
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 70,
+      "printed_name": "Pecten similis Laskey",
+      "token": "194",
+      "station": 194,
+      "account_mark": false,
+      "table_page": 6,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-22_station194",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        147154
+      ],
+      "same_concept_provider_ids": []
+    },
+    {
+      "account_page": 20,
+      "account_number": 71,
+      "printed_name": "Pecten testae Bivona",
+      "token": "227",
+      "station": 227,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-22_station227",
+      "publisher_event_row_count": 8,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_161",
+        "scientificName": "Pecten",
+        "verbatimIdentification": "Pecten leslae Biv.",
+        "indexed_name": "Pecten",
+        "indexed_aphia_id": 138323
+      },
+      "link_note": "Pecten leslae Biv. in verbatim field, genus-only index. Last Pecten in both lists, matching authority, after P. opercularis. Printed station table reads testae."
+    },
+    {
+      "account_page": 20,
+      "account_number": 72,
+      "printed_name": "Pecten (Amussium) hoskynsi Forbes",
+      "token": "*9",
+      "station": 9,
+      "account_mark": true,
+      "table_page": 4,
+      "table_mark": true,
+      "station_event": "Pola_Ionian Sea_1890-08-24_station9",
+      "publisher_event_row_count": 6,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_25",
+        "scientificName": "Pecten hoskynsi",
+        "verbatimIdentification": "Pecten (Amussium) hoskynsi Forb.",
+        "indexed_name": "Cyclopecten hoskynsi",
+        "indexed_aphia_id": 140700
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 72,
+      "printed_name": "Pecten (Amussium) hoskynsi Forbes",
+      "token": "36?",
+      "station": 36,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-02_station36",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        140700
+      ],
+      "same_concept_provider_ids": [],
+      "reading_note": "The station table confirms the damaged account digit as 36."
+    },
+    {
+      "account_page": 20,
+      "account_number": 72,
+      "printed_name": "Pecten (Amussium) hoskynsi Forbes",
+      "token": "37",
+      "station": 37,
+      "account_mark": false,
+      "table_page": 5,
+      "table_mark": false,
+      "station_event": "Pola_Surt, Khalīj_1890-09-06_station37",
+      "publisher_event_row_count": 9,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_55",
+        "scientificName": "Pecten hoskynsi",
+        "verbatimIdentification": "Pecten (Amussium) hoskynsi Forb.",
+        "indexed_name": "Cyclopecten hoskynsi",
+        "indexed_aphia_id": 140700
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 72,
+      "printed_name": "Pecten (Amussium) hoskynsi Forbes",
+      "token": "209",
+      "station": 209,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-07-31_station209",
+      "publisher_event_row_count": 5,
+      "historical_provider_match": {
+        "occurrenceID": "Pola_Mollusca_130",
+        "scientificName": "Pecten hoskynsi",
+        "verbatimIdentification": "Pecten (Amussium) hoskynsi Forb.",
+        "indexed_name": "Cyclopecten hoskynsi",
+        "indexed_aphia_id": 140700
+      }
+    },
+    {
+      "account_page": 20,
+      "account_number": 72,
+      "printed_name": "Pecten (Amussium) hoskynsi Forbes",
+      "token": "213",
+      "station": 213,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": "Pola_Aegean Sea_1893-08-12_station213",
+      "publisher_event_row_count": 19,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        140700
+      ],
+      "same_concept_provider_ids": []
+    },
+    {
+      "account_page": 20,
+      "account_number": 72,
+      "printed_name": "Pecten (Amussium) hoskynsi Forbes",
+      "token": "214",
+      "station": 214,
+      "account_mark": false,
+      "table_page": 7,
+      "table_mark": false,
+      "station_event": null,
+      "publisher_event_row_count": 0,
+      "historical_provider_match": null,
+      "candidate_accepted_aphia_ids": [
+        140700
+      ],
+      "same_concept_provider_ids": []
+    }
+  ],
+  "every_publisher_row_at_reviewed_stations": {
+    "1": [
+      {
+        "occurrenceID": "Pola_Mollusca_1",
+        "verbatimIdentification": "Trophon vaginatus Jan.",
+        "scientificName": "Trophon vaginatus",
+        "indexed_name": "Pagodula echinata",
+        "indexed_aphia_id": 181040
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_2",
+        "verbatimIdentification": "Fusus rostratus Oliv.",
+        "scientificName": "Fusus rostratus",
+        "indexed_name": "Pseudofusus rostratus",
+        "indexed_aphia_id": 448958
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_3",
+        "verbatimIdentification": "Nassa limata Chemn.",
+        "scientificName": "Nassa limata",
+        "indexed_name": "Tritia lima",
+        "indexed_aphia_id": 1115499
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_4",
+        "verbatimIdentification": "Raphitoma nuperrima Tib.",
+        "scientificName": "Raphitoma nuperrima",
+        "indexed_name": "Vexiguraleus hispidulus",
+        "indexed_aphia_id": 1744730
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_5",
+        "verbatimIdentification": "Rissoa cimicoides Forb.",
+        "scientificName": "Rissoa cimicoides",
+        "indexed_name": "Alvania cimicoides",
+        "indexed_aphia_id": 141168
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_6",
+        "verbatimIdentification": "Rissoa subsoluta Aradas.",
+        "scientificName": "Rissoa subsoluta",
+        "indexed_name": "Alvania subsoluta",
+        "indexed_aphia_id": 141247
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_7",
+        "verbatimIdentification": "Bulla utriculus Brocchi",
+        "scientificName": "Bulla utriculus",
+        "indexed_name": "Roxania utriculus",
+        "indexed_aphia_id": 139486
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_8",
+        "verbatimIdentification": "Actaeon pusillus Forb.",
+        "scientificName": "Actaeon",
+        "indexed_name": "Elysia",
+        "indexed_aphia_id": 137928
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_9",
+        "verbatimIdentification": "Dentalium (Antalis) agile Sars.",
+        "scientificName": "Dentalium agile",
+        "indexed_name": "Antalis agilis",
+        "indexed_aphia_id": 196374
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_10",
+        "verbatimIdentification": "Siphonodentalium quinquangulare Forb.",
+        "scientificName": "Siphonodentalium",
+        "indexed_name": "Siphonodentalium",
+        "indexed_aphia_id": 138027
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_11",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_12",
+        "verbatimIdentification": "Neaera costellata Desh.",
+        "scientificName": "Neaera costellata",
+        "indexed_name": "Cardiomya costellata",
+        "indexed_aphia_id": 139433
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_13",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "scientificName": "Neaera rostrata",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_14",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "scientificName": "Kelliella miliaris",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_15",
+        "verbatimIdentification": "Circe minima Mont.",
+        "scientificName": "Circe minima",
+        "indexed_name": "Gouldia minima",
+        "indexed_aphia_id": 141916
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_16",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "scientificName": "Arca scabra",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_17",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_18",
+        "verbatimIdentification": "Lima (limatula) sarsii Loven.",
+        "scientificName": "Lima",
+        "indexed_name": "Lima",
+        "indexed_aphia_id": 138125
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_19",
+        "verbatimIdentification": "Lima (Limatula) subauriculata Mont.",
+        "scientificName": "Lima subauriculata",
+        "indexed_name": "Limatula subauriculata",
+        "indexed_aphia_id": 140242
+      }
+    ],
+    "9": [
+      {
+        "occurrenceID": "Pola_Mollusca_20",
+        "verbatimIdentification": "Dentalium (Antalis) agile Sars.",
+        "scientificName": "Dentalium agile",
+        "indexed_name": "Antalis agilis",
+        "indexed_aphia_id": 196374
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_21",
+        "verbatimIdentification": "Siphonodentalium quinquagulare Forb.",
+        "scientificName": "Siphonodentalium",
+        "indexed_name": "Siphonodentalium",
+        "indexed_aphia_id": 138027
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_22",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_23",
+        "verbatimIdentification": "Neaera costellata Desh",
+        "scientificName": "Neaera costellata",
+        "indexed_name": "Cardiomya costellata",
+        "indexed_aphia_id": 139433
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_24",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "scientificName": "Neaera rostrata",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_25",
+        "verbatimIdentification": "Pecten (Amussium) hoskynsi Forb.",
+        "scientificName": "Pecten hoskynsi",
+        "indexed_name": "Cyclopecten hoskynsi",
+        "indexed_aphia_id": 140700
+      }
+    ],
+    "36": [
+      {
+        "occurrenceID": "Pola_Mollusca_30",
+        "verbatimIdentification": "Fusus bengasiensis n. sp.",
+        "scientificName": "Fusus bengasiensis",
+        "indexed_name": "Pseudofusus rostratus",
+        "indexed_aphia_id": 448958
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_31",
+        "verbatimIdentification": "Marginella oculta Monter.",
+        "scientificName": "Marginella occulta",
+        "indexed_name": "Granulina occulta",
+        "indexed_aphia_id": 140317
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_32",
+        "verbatimIdentification": "Natica millepunctata Lam.",
+        "scientificName": "Natica millepunctata",
+        "indexed_name": "Naticarius stercusmuscarum",
+        "indexed_aphia_id": 720574
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_33",
+        "verbatimIdentification": "Pleurotoma modiola Jan.",
+        "scientificName": "Pleurotoma modica",
+        "indexed_name": "Anacithara modica",
+        "indexed_aphia_id": 432954
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_34",
+        "verbatimIdentification": "Pleurotoma loprestianum Calcara.",
+        "scientificName": "Pleurotoma loprestiana",
+        "indexed_name": "Drilliola loprestiana",
+        "indexed_aphia_id": 183133
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_35",
+        "verbatimIdentification": "Raphitoma nuperrima Tib.",
+        "scientificName": "Raphitoma nuperrima",
+        "indexed_name": "Vexiguraleus hispidulus",
+        "indexed_aphia_id": 1744730
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_36",
+        "verbatimIdentification": "Rissoa cimicoides Forb.",
+        "scientificName": "Rissoa cimicoides",
+        "indexed_name": "Alvania cimicoides",
+        "indexed_aphia_id": 141168
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_37",
+        "verbatimIdentification": "Rissoa subsoluta Aradas.",
+        "scientificName": "Rissoa subsoluta",
+        "indexed_name": "Alvania subsoluta",
+        "indexed_aphia_id": 141247
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_38",
+        "verbatimIdentification": "Janthina nitens Mke",
+        "scientificName": "Janthina nitens",
+        "indexed_name": "Janthina globosa",
+        "indexed_aphia_id": 214493
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_39",
+        "verbatimIdentification": "Janthina communis Lam.",
+        "scientificName": "Janthina communis",
+        "indexed_name": "Janthina janthina",
+        "indexed_aphia_id": 140155
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_40",
+        "verbatimIdentification": "Trochus (Zizyphinus) profugus De Greg.",
+        "scientificName": "Trochus profugus",
+        "indexed_name": "Danilia tinei",
+        "indexed_aphia_id": 146885
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_41",
+        "verbatimIdentification": "Tectura unicolor Forb",
+        "scientificName": "Tectura unicolor",
+        "indexed_name": "Tectura virginea",
+        "indexed_aphia_id": 153552
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_42",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_43",
+        "verbatimIdentification": "Neaera costellata Desh",
+        "scientificName": "Neaera costellata",
+        "indexed_name": "Cardiomya costellata",
+        "indexed_aphia_id": 139433
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_44",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "scientificName": "Neaera rostrata",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_45",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "scientificName": "Kelliella miliaris",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_46",
+        "verbatimIdentification": "Leda messanensis Seg.",
+        "scientificName": "Leda messanensis",
+        "indexed_name": "Ledella messanensis",
+        "indexed_aphia_id": 182797
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_47",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "scientificName": "Arca scabra",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_48",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    ],
+    "37": [
+      {
+        "occurrenceID": "Pola_Mollusca_49",
+        "verbatimIdentification": "Trochus (Zizyphinus) profugus Greg.",
+        "scientificName": "Trochus profugus",
+        "indexed_name": "Danilia tinei",
+        "indexed_aphia_id": 146885
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_50",
+        "verbatimIdentification": "Pecchiolia berenicensis n.sp.",
+        "scientificName": "Pecchiolia berenicensis",
+        "indexed_name": "Haliris berenicensis",
+        "indexed_aphia_id": 405194
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_51",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "scientificName": "Kelliella miliaris",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_52",
+        "verbatimIdentification": "Leda messanensis Seg.",
+        "scientificName": "Leda messanensis",
+        "indexed_name": "Ledella messanensis",
+        "indexed_aphia_id": 182797
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_53",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "scientificName": "Arca scabra",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_54",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_55",
+        "verbatimIdentification": "Pecten (Amussium) hoskynsi Forb.",
+        "scientificName": "Pecten hoskynsi",
+        "indexed_name": "Cyclopecten hoskynsi",
+        "indexed_aphia_id": 140700
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_56",
+        "verbatimIdentification": "Lima (Limatula) sarsii Loven.",
+        "scientificName": "Lima sarsii",
+        "indexed_name": "Limea crassa",
+        "indexed_aphia_id": 156214
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_57",
+        "verbatimIdentification": "Lima (Limatula) subauriculata Mont.",
+        "scientificName": "Lima subauriculata",
+        "indexed_name": "Limatula subauriculata",
+        "indexed_aphia_id": 140242
+      }
+    ],
+    "62": [
+      {
+        "occurrenceID": "Pola_Mollusca_58",
+        "verbatimIdentification": "Fusus rostratus Oliv.",
+        "scientificName": "Fusus rostratus",
+        "indexed_name": "Pseudofusus rostratus",
+        "indexed_aphia_id": 448958
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_59",
+        "verbatimIdentification": "Pleurotoma (Mangelia) macra Wats.",
+        "scientificName": "Pleurotoma macra",
+        "indexed_name": "Benthomangelia macra",
+        "indexed_aphia_id": 139224
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_60",
+        "verbatimIdentification": "Rissoa cimicoides Forb.",
+        "scientificName": "Rissoa cimicoides",
+        "indexed_name": "Alvania cimicoides",
+        "indexed_aphia_id": 141168
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_61",
+        "verbatimIdentification": "Trochus (Zizyphinus) profugus Greg.",
+        "scientificName": "Trochus profugus",
+        "indexed_name": "Danilia tinei",
+        "indexed_aphia_id": 146885
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_62",
+        "verbatimIdentification": "Dentalium (Antalis) agile Sars.",
+        "scientificName": "Dentalium agile",
+        "indexed_name": "Antalis agilis",
+        "indexed_aphia_id": 196374
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_63",
+        "verbatimIdentification": "Siphonodentalium quinquangulare Forb.",
+        "scientificName": "Siphonodentalium",
+        "indexed_name": "Siphonodentalium",
+        "indexed_aphia_id": 138027
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_64",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_65",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "scientificName": "Arca scabra",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_66",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_67",
+        "verbatimIdentification": "Lima (Limatula) subauriculata Mont.",
+        "scientificName": "Lima subauriculata",
+        "indexed_name": "Limatula subauriculata",
+        "indexed_aphia_id": 140242
+      }
+    ],
+    "64": [
+      {
+        "occurrenceID": "Pola_Mollusca_68",
+        "verbatimIdentification": "Defrancia clathrata  M. d. Serres",
+        "scientificName": "Defrancia",
+        "indexed_name": "Apsendesia",
+        "indexed_aphia_id": 468668
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_69",
+        "verbatimIdentification": "Rissoa cimicoides Forb.",
+        "scientificName": "Rissoa cimicoides",
+        "indexed_name": "Alvania cimicoides",
+        "indexed_aphia_id": 141168
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_70",
+        "verbatimIdentification": "Trochus (Zizyphinus) profugus De Greg.",
+        "scientificName": "Trochus profugus",
+        "indexed_name": "Danilia tinei",
+        "indexed_aphia_id": 146885
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_71",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "scientificName": "Kelliella miliaris",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_72",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "scientificName": "Arca scabra",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_73",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_74",
+        "verbatimIdentification": "Lima (Limatula) sarsii Loven.",
+        "scientificName": "Lima sarsii",
+        "indexed_name": "Limea crassa",
+        "indexed_aphia_id": 156214
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_75",
+        "verbatimIdentification": "Lima (Limatula) subauriculata Mont.",
+        "scientificName": "Lima subauriculata",
+        "indexed_name": "Limatula subauriculata",
+        "indexed_aphia_id": 140242
+      }
+    ],
+    "82": [
+      {
+        "occurrenceID": "Pola_Mollusca_78",
+        "verbatimIdentification": "Taranis alexandrina n.sp.",
+        "scientificName": "Taranis alexandrina",
+        "indexed_name": "Taranis moerchii",
+        "indexed_aphia_id": 139384
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_79",
+        "verbatimIdentification": "Defrancia implicisulpta n.sp",
+        "scientificName": "Defrancia implicisculpta",
+        "indexed_name": "Pleurotomella eurybrocha",
+        "indexed_aphia_id": 139347
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_80",
+        "verbatimIdentification": "Trochus (Zizyphinus) profugus  De Greg.",
+        "scientificName": "Trochus profugus",
+        "indexed_name": "Danilia tinei",
+        "indexed_aphia_id": 146885
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_81",
+        "verbatimIdentification": "Tectura unicolor Forb.",
+        "scientificName": "Tectura unicolor",
+        "indexed_name": "Tectura virginea",
+        "indexed_aphia_id": 153552
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_82",
+        "verbatimIdentification": "Lucina amorpha n.sp",
+        "scientificName": "Lucina amorpha",
+        "indexed_name": "Myrtea amorpha",
+        "indexed_aphia_id": 140286
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_83",
+        "verbatimIdentification": "Axinus flexuosus Mont.",
+        "scientificName": "Axinus flexuosus",
+        "indexed_name": "Thyasira flexuosa",
+        "indexed_aphia_id": 141662
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_84",
+        "verbatimIdentification": "Isorropodon (n.g) perplexum n.sp",
+        "scientificName": "Isorropodon",
+        "indexed_name": "Isorropodon",
+        "indexed_aphia_id": 138561
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_85",
+        "verbatimIdentification": "Leda (Portlandia) lennis Phil.",
+        "scientificName": "Leda",
+        "indexed_name": "Nuculana",
+        "indexed_aphia_id": 138259
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_86",
+        "verbatimIdentification": "Myrina modiolaeformis n.sp",
+        "scientificName": "Myrina modiolaeformis",
+        "indexed_name": "Idas modiolaeformis",
+        "indexed_aphia_id": 140456
+      }
+    ],
+    "103": [
+      {
+        "occurrenceID": "Pola_Mollusca_87",
+        "verbatimIdentification": "Rissoa cimicoides Forb.",
+        "scientificName": "Rissoa cimicoides",
+        "indexed_name": "Alvania cimicoides",
+        "indexed_aphia_id": 141168
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_88",
+        "verbatimIdentification": "Venus ovata Penn.",
+        "scientificName": "Venus ovata",
+        "indexed_name": "Timoclea ovata",
+        "indexed_aphia_id": 141929
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_89",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "scientificName": "Kelliella miliaris",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_90",
+        "verbatimIdentification": "Cardita aculeata Poli.",
+        "scientificName": "Cardita aculeata",
+        "indexed_name": "Centrocardita aculeata",
+        "indexed_aphia_id": 582718
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_91",
+        "verbatimIdentification": "Astarte triangularis Mont.",
+        "scientificName": "Astarte triangularis",
+        "indexed_name": "Goodallia triangularis",
+        "indexed_aphia_id": 138831
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_92",
+        "verbatimIdentification": "Leda commutata Phil.",
+        "scientificName": "Leda commutata",
+        "indexed_name": "Saccella commutata",
+        "indexed_aphia_id": 236688
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_93",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_94",
+        "verbatimIdentification": "Arca (Bathyarca) pectunuculoides Scacchi.",
+        "scientificName": "Arca pectunculoides",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_95",
+        "verbatimIdentification": "Pecten similis Laskey.",
+        "scientificName": "Pecten similis",
+        "indexed_name": "Similipecten similis",
+        "indexed_aphia_id": 147154
+      }
+    ],
+    "194": [
+      {
+        "occurrenceID": "Pola_Mollusca_96",
+        "verbatimIdentification": "Marginella oculta Monter.",
+        "scientificName": "Marginella occulta",
+        "indexed_name": "Granulina occulta",
+        "indexed_aphia_id": 140317
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_97",
+        "verbatimIdentification": "Scalaria cerigottana n.sp",
+        "scientificName": "Scalaria cerigottana",
+        "indexed_name": "Punctiscala cerigottana",
+        "indexed_aphia_id": 139760
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_98",
+        "verbatimIdentification": "Parthenia excavata Phil.",
+        "scientificName": "Parthenia exarata",
+        "indexed_name": "Pseudoscilla exarata",
+        "indexed_aphia_id": 1575059
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_99",
+        "verbatimIdentification": "Eulimella scillae Scacchi.",
+        "scientificName": "Eulimella scillae",
+        "indexed_name": "Eulimella scillae",
+        "indexed_aphia_id": 140953
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_100",
+        "verbatimIdentification": "Eulimella ventricosa Forb.",
+        "scientificName": "Eulimella ventricosa",
+        "indexed_name": "Eulimella ventricosa",
+        "indexed_aphia_id": 140958
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_101",
+        "verbatimIdentification": "Pleurotoma loprestianum Calc.",
+        "scientificName": "Pleurotoma loprestiana",
+        "indexed_name": "Drilliola loprestiana",
+        "indexed_aphia_id": 183133
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_102",
+        "verbatimIdentification": "Defrancia clathrata M.d",
+        "scientificName": "Defrancia",
+        "indexed_name": "Apsendesia",
+        "indexed_aphia_id": 468668
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_103",
+        "verbatimIdentification": "Rissoa cimicoides Forb.",
+        "scientificName": "Rissoa cimicoides",
+        "indexed_name": "Alvania cimicoides",
+        "indexed_aphia_id": 141168
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_104",
+        "verbatimIdentification": "Trochus (Zizyphinus) millegranus Phil.",
+        "scientificName": "Trochus millegranus",
+        "indexed_name": "Clelandella miliaris",
+        "indexed_aphia_id": 141774
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_105",
+        "verbatimIdentification": "Craspedotus tinei Calc.",
+        "scientificName": "Craspedotus",
+        "indexed_name": "Danilia",
+        "indexed_aphia_id": 138589
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_106",
+        "verbatimIdentification": "Scissurella aspera Phil.",
+        "scientificName": "Scissurella aspera",
+        "indexed_name": "Anatoma aspera",
+        "indexed_aphia_id": 532383
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_107",
+        "verbatimIdentification": "Scissurella costala d'Orb.",
+        "scientificName": "Scissurella costata",
+        "indexed_name": "Scissurella costata",
+        "indexed_aphia_id": 141420
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_108",
+        "verbatimIdentification": "Emarginula conica Schum",
+        "scientificName": "Emarginula conica",
+        "indexed_name": "Emarginula fissura",
+        "indexed_aphia_id": 139959
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_109",
+        "verbatimIdentification": "Cadulus jeffreysi Monter.",
+        "scientificName": "Cadulus jeffreysii",
+        "indexed_name": "Cadulus jeffreysii",
+        "indexed_aphia_id": 1717299
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_110",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "scientificName": "Kelliella miliaris",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_111",
+        "verbatimIdentification": "Cardita aculeata Poli",
+        "scientificName": "Cardita aculeata",
+        "indexed_name": "Centrocardita aculeata",
+        "indexed_aphia_id": 582718
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_112",
+        "verbatimIdentification": "Chama circinata Monter.",
+        "scientificName": "Chama circinata",
+        "indexed_name": "Chama circinata",
+        "indexed_aphia_id": 181326
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_113",
+        "verbatimIdentification": "Astarte triangularis Mont.",
+        "scientificName": "Astarte triangularis",
+        "indexed_name": "Goodallia triangularis",
+        "indexed_aphia_id": 138831
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_114",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    ],
+    "197": [
+      {
+        "occurrenceID": "Pola_Mollusca_115",
+        "verbatimIdentification": "Detalium (Antalis) agile Sars",
+        "scientificName": "Dentalium",
+        "indexed_name": "Dentalium",
+        "indexed_aphia_id": 137886
+      }
+    ],
+    "204": [
+      {
+        "occurrenceID": "Pola_Mollusca_120",
+        "verbatimIdentification": "Aporrhais serreseanus Mich.",
+        "scientificName": "Aporrhais serresiana",
+        "indexed_name": "Aporrhais serresiana",
+        "indexed_aphia_id": 138761
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_121",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_122",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "scientificName": "Arca scabra",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      }
+    ],
+    "208": [
+      {
+        "occurrenceID": "Pola_Mollusca_123",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_124",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "scientificName": "Neaera rostrata",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_125",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    ],
+    "209": [
+      {
+        "occurrenceID": "Pola_Mollusca_126",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_127",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "scientificName": "Neaera rostrata",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_128",
+        "verbatimIdentification": "Nucula aegeensis Forb.",
+        "scientificName": "Nucula aegeensis",
+        "indexed_name": "Ennucula aegeensis",
+        "indexed_aphia_id": 140581
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_129",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_130",
+        "verbatimIdentification": "Pecten (Amussium) hoskynsi Forb.",
+        "scientificName": "Pecten hoskynsi",
+        "indexed_name": "Cyclopecten hoskynsi",
+        "indexed_aphia_id": 140700
+      }
+    ],
+    "210": [
+      {
+        "occurrenceID": "Pola_Mollusca_131",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_132",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "scientificName": "Neaera rostrata",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_133",
+        "verbatimIdentification": "Nucula sulcata Bronn.",
+        "scientificName": "Nucula sulcata",
+        "indexed_name": "Nucula sulcata",
+        "indexed_aphia_id": 140592
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_134",
+        "verbatimIdentification": "Anomia ephippium L.",
+        "scientificName": "Anomia ephippium",
+        "indexed_name": "Anomia ephippium",
+        "indexed_aphia_id": 138748
+      }
+    ],
+    "213": [
+      {
+        "occurrenceID": "Pola_Mollusca_135",
+        "verbatimIdentification": "Trophon vaginatus Jan.",
+        "scientificName": "Trophon vaginatus",
+        "indexed_name": "Pagodula echinata",
+        "indexed_aphia_id": 181040
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_136",
+        "verbatimIdentification": "Trophon muricatus Mont.",
+        "scientificName": "Trophon muricatus",
+        "indexed_name": "Trophonopsis muricata",
+        "indexed_aphia_id": 152370
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_137",
+        "verbatimIdentification": "Pleurotoma loprestianum Calc.",
+        "scientificName": "Pleurotoma loprestiana",
+        "indexed_name": "Drilliola loprestiana",
+        "indexed_aphia_id": 183133
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_138",
+        "verbatimIdentification": "Defrancia anceps Eichw.",
+        "scientificName": "Defrancia anceps",
+        "indexed_name": "Teretia anceps",
+        "indexed_aphia_id": 151934
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_139",
+        "verbatimIdentification": "Raphitoma nuperrima Tib",
+        "scientificName": "Raphitoma nuperrima",
+        "indexed_name": "Vexiguraleus hispidulus",
+        "indexed_aphia_id": 1744730
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_140",
+        "verbatimIdentification": "Pleurotoma (Mangelia) macra Wats.",
+        "scientificName": "Pleurotoma macra",
+        "indexed_name": "Benthomangelia macra",
+        "indexed_aphia_id": 139224
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_141",
+        "verbatimIdentification": "Rissoa cimicoides Forb.",
+        "scientificName": "Rissoa cimicoides",
+        "indexed_name": "Alvania cimicoides",
+        "indexed_aphia_id": 141168
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_142",
+        "verbatimIdentification": "Scissurella aspera Phil.",
+        "scientificName": "Scissurella aspera",
+        "indexed_name": "Anatoma aspera",
+        "indexed_aphia_id": 532383
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_143",
+        "verbatimIdentification": "Tectura unicolor Forb.",
+        "scientificName": "Tectura unicolor",
+        "indexed_name": "Tectura virginea",
+        "indexed_aphia_id": 153552
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_144",
+        "verbatimIdentification": "Actaeon pusillus Forb.",
+        "scientificName": "Actaeon",
+        "indexed_name": "Elysia",
+        "indexed_aphia_id": 137928
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_145",
+        "verbatimIdentification": "Dentalium (Antalis) agile Sars.",
+        "scientificName": "Dentalium agile",
+        "indexed_name": "Antalis agilis",
+        "indexed_aphia_id": 196374
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_146",
+        "verbatimIdentification": "Siphonodentalium quinquagulare Forb.",
+        "scientificName": "Siphonodentalium",
+        "indexed_name": "Siphonodentalium",
+        "indexed_aphia_id": 138027
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_147",
+        "verbatimIdentification": "Syndosmya longicallis Scacchi.",
+        "scientificName": "Syndosmya longicallis",
+        "indexed_name": "Abra longicallus",
+        "indexed_aphia_id": 141434
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_148",
+        "verbatimIdentification": "Lyonsia aegeensis n.sp.",
+        "scientificName": "Lyonsia aegeensis",
+        "indexed_name": "Allogramma formosa",
+        "indexed_aphia_id": 140289
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_149",
+        "verbatimIdentification": "Neaera abbreviata Forb.",
+        "scientificName": "Neaera abbreviata",
+        "indexed_name": "Tropidomya abbreviata",
+        "indexed_aphia_id": 139470
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_150",
+        "verbatimIdentification": "Neaera rostrata Spglr.",
+        "scientificName": "Neaera rostrata",
+        "indexed_name": "Cuspidaria rostrata",
+        "indexed_aphia_id": 139453
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_151",
+        "verbatimIdentification": "Kelliella miliaris Phil.",
+        "scientificName": "Kelliella miliaris",
+        "indexed_name": "Kelliella miliaris",
+        "indexed_aphia_id": 152396
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_152",
+        "verbatimIdentification": "Arca scabra Poli.",
+        "scientificName": "Arca scabra",
+        "indexed_name": "Asperarca nodulosa",
+        "indexed_aphia_id": 138791
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_153",
+        "verbatimIdentification": "Arca (Bathyarca) koreni Dan.",
+        "scientificName": "Arca koreni",
+        "indexed_name": "Bathyarca pectunculoides",
+        "indexed_aphia_id": 138799
+      }
+    ],
+    "214": [],
+    "227": [
+      {
+        "occurrenceID": "Pola_Mollusca_154",
+        "verbatimIdentification": "Fusus pulchellus Phil.",
+        "scientificName": "Fusus pulchellus",
+        "indexed_name": "Pseudofusus pulchellus",
+        "indexed_aphia_id": 1591001
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_155",
+        "verbatimIdentification": "Aporrhais serreseanus Mich.",
+        "scientificName": "Aporrhais serresiana",
+        "indexed_name": "Aporrhais serresiana",
+        "indexed_aphia_id": 138761
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_156",
+        "verbatimIdentification": "Turritella triplicata Brocchi.",
+        "scientificName": "Turritella triplicata",
+        "indexed_name": "Helminthia triplicata",
+        "indexed_aphia_id": 1783082
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_157",
+        "verbatimIdentification": "Corbula gibba Oliv.",
+        "scientificName": "Corbula gibba",
+        "indexed_name": "Varicorbula gibba",
+        "indexed_aphia_id": 378492
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_158",
+        "verbatimIdentification": "Cardium minimum Phil.",
+        "scientificName": "Cardium minimum",
+        "indexed_name": "Papillicardium minimum",
+        "indexed_aphia_id": 1417307
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_159",
+        "verbatimIdentification": "Nucula sulcata Bronn.",
+        "scientificName": "Nucula sulcata",
+        "indexed_name": "Nucula sulcata",
+        "indexed_aphia_id": 140592
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_160",
+        "verbatimIdentification": "Pecten opercularis L.",
+        "scientificName": "Pecten opercularis",
+        "indexed_name": "Aequipecten opercularis",
+        "indexed_aphia_id": 140687
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_161",
+        "verbatimIdentification": "Pecten leslae Biv.",
+        "scientificName": "Pecten",
+        "indexed_name": "Pecten",
+        "indexed_aphia_id": 138323
+      }
+    ],
+    "237": [
+      {
+        "occurrenceID": "Pola_Mollusca_163",
+        "verbatimIdentification": "Natica fusca Blainv.",
+        "scientificName": "Natica fusca",
+        "indexed_name": "Euspira fusca",
+        "indexed_aphia_id": 140529
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_164",
+        "verbatimIdentification": "Lyonsia aegeensis n. sp.",
+        "scientificName": "Lyonsia aegeensis",
+        "indexed_name": "Allogramma formosa",
+        "indexed_aphia_id": 140289
+      }
+    ]
+  }
+}

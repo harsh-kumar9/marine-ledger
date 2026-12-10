@@ -1,0 +1,18 @@
+# slip|depth (fathoms; inclusive limits)|locality in print|date in print
+I|5-6|Nousa Bay, Paros|May 29th, 1841
+II|7|Gulf of Smyrna, off Mouth of Hermus|September 12, 1842
+III|10-15|Bay of Vathy, Amorgo|Aug. 17, 1841
+IV|20|Head of Cervi Bay, Morea|August 29, 1841
+V|26|Gulf of Smyrna|September 14, 1842
+VI|28|Off Long Island, Gulf of Smyrna|September 16, 1842
+VII|30|Port of Sumboli under Cragus, Lycia|Dec. 1, 1841
+VIII|40|Off northern extremity of Paros|Aug. 5
+IX|55-70|Off Cape Crio, Asia Minor|October 11, 1841
+X|80-95|Off east coast of Naxia|July, 1842
+XI|95|Off Serpho-Poulo|July, 1841
+XII|105|Off Ananas Rocks|Sept. 16, 1841
+XIII|110|Channel between the Morea and Cerigo|Sept. 2
+XIV|140|Off Island of Amorgo|August 2, 1841
+XV|150|Off Milo|Sept. 17, 1841
+XVI|185|S.E. side of Gulf of Macri, Asia Minor|Dec. 23, 1843
+XVII|230|S. extremity of Gulf of Macri, Asia Minor|Nov. 25, 1841

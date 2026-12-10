@@ -1,0 +1,133 @@
+{
+  "frozen_sha256": "46de5526232c880523386c5aef00a4a2bd45c2d0ba8df1443b75f4cb354782b8",
+  "stations": [
+    {
+      "card": "J",
+      "station": 197,
+      "depth_m": 608,
+      "bottom": "yellow mud, some coarse sand",
+      "focal_bivalve_live": true,
+      "feather_star_listed": true,
+      "other_species": 2,
+      "other_marked": 1
+    },
+    {
+      "card": "C",
+      "station": 199,
+      "depth_m": 875,
+      "bottom": "mud and shell fragments, many pteropods",
+      "focal_bivalve_live": false,
+      "feather_star_listed": false,
+      "other_species": 2,
+      "other_marked": 1
+    },
+    {
+      "card": "G",
+      "station": 204,
+      "depth_m": 808,
+      "bottom": "yellow mud and clay, crust stones",
+      "focal_bivalve_live": false,
+      "feather_star_listed": false,
+      "other_species": 2,
+      "other_marked": 2
+    },
+    {
+      "card": "B",
+      "station": 208,
+      "depth_m": 414,
+      "bottom": "yellow mud with fine sand",
+      "focal_bivalve_live": false,
+      "feather_star_listed": true,
+      "other_species": 2,
+      "other_marked": 0
+    },
+    {
+      "card": "D",
+      "station": 209,
+      "depth_m": 444,
+      "bottom": "yellow mud with fine sand (ditto)",
+      "focal_bivalve_live": false,
+      "feather_star_listed": false,
+      "other_species": 4,
+      "other_marked": 0
+    },
+    {
+      "card": "I",
+      "station": 210,
+      "depth_m": 287,
+      "bottom": "light yellow mud with fine sand and some clay",
+      "focal_bivalve_live": true,
+      "feather_star_listed": true,
+      "other_species": 3,
+      "other_marked": 1
+    },
+    {
+      "card": "F",
+      "station": 213,
+      "depth_m": 597,
+      "bottom": "fine sand and mud",
+      "focal_bivalve_live": true,
+      "feather_star_listed": true,
+      "other_species": 23,
+      "other_marked": 1
+    },
+    {
+      "card": "A",
+      "station": 214,
+      "depth_m": 533,
+      "bottom": "yellow-grey mud",
+      "focal_bivalve_live": true,
+      "feather_star_listed": true,
+      "other_species": 4,
+      "other_marked": 0
+    },
+    {
+      "card": "E",
+      "station": 229,
+      "depth_m": 580,
+      "bottom": "yellow-grey mud, grey clay",
+      "focal_bivalve_live": false,
+      "feather_star_listed": false,
+      "other_species": 0,
+      "other_marked": 0
+    },
+    {
+      "card": "H",
+      "station": 237,
+      "depth_m": 588,
+      "bottom": "yellow-grey mud, grey clay and some sand",
+      "focal_bivalve_live": false,
+      "feather_star_listed": false,
+      "other_species": 3,
+      "other_marked": 1
+    }
+  ],
+  "by_feather_star_report": {
+    "listed": {
+      "hauls": 5,
+      "defined_fractions": 5,
+      "other_taxa_total": 34,
+      "marked": 3,
+      "mean_haul_fraction": 0.1753623188405797,
+      "median_other_species": 3,
+      "any_other_marks": 3,
+      "depth_range_m": [
+        287,
+        608
+      ]
+    },
+    "unlisted": {
+      "hauls": 5,
+      "defined_fractions": 4,
+      "other_taxa_total": 11,
+      "marked": 4,
+      "mean_haul_fraction": 0.4583333333333333,
+      "median_other_species": 2,
+      "any_other_marks": 3,
+      "depth_range_m": [
+        444,
+        875
+      ]
+    }
+  }
+}

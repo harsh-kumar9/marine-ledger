@@ -1,0 +1,72 @@
+[
+  {
+    "id": "independent-benthic-survey",
+    "hypothesis": "Within comparable Aegean hauls, living Abra longicallus is recovered more frequently where Leptometra phalangium is reported.",
+    "input": "Choose a separate survey with per-haul records for both molluscs and echinoderms, dead-shell versus live condition, gear, depth, sediment and effort. Exclude Pola-based compilations and select the survey before checking the overlap.",
+    "test": "Use each eligible haul once. Compare the fraction containing a live bivalve across feather-star detections and surveyed non-detections within comparable depth, sediment, gear and region. Report missing observations and separate cruises. The historical denominator contained only stations with some bivalve material. Also reproduce that restricted comparison.",
+    "control": "Include hauls with other live molluscs and other echinoderms to check taxon coverage. Keep same-day hauls distinct. The 1894 Adriatic observations give an external-region check with zero shared stations.",
+    "supports": "Repeated co-recovery and a positive difference within comparable, adequately surveyed hauls, reproduced on an independent cruise.",
+    "against": "Comparable hauls repeatedly show no positive difference or a reversal. Sparse detections or unrecorded material condition make a survey inconclusive.",
+    "output": "Archive the eligibility rules, taxon mappings, per-haul table, stratified numerator and denominator, effect estimate and uncertainty by independent cruise."
+  },
+  {
+    "id": "haul-wide-live-marking",
+    "hypothesis": "The Aegean pattern partly reflects which hauls yielded or preserved live animals across many mollusc taxa.",
+    "input": "The same ten 1893 stations from assemblage.json. Give the reviewer the full station-table mollusc lists with the focal bivalve removed and feather-star status withheld.",
+    "test": "Count explicit live marks and total other mollusc taxa per station. Unblind the feather-star report only after freezing those counts. Compare the live-mark fractions and the number of listed taxa across both groups, and inspect depth and bottom type.",
+    "control": "Stations 199 and 204 have other live-marked molluscs and no feather-star listing. A marked taxon at those stations checks that the full rows and marks were recovered.",
+    "supports": "Live-mark fractions across the other taxa are also consistently higher at the feather-star stations, supporting a haul-wide recovery or marking explanation.",
+    "against": "The contrast disappears or reverses for the other taxa, weakening a general marking explanation. This small comparison cannot isolate a single mechanism.",
+    "output": "Return all ten masked station counts, the frozen transcription and the unblinded comparison. Record which taxa and cells could not be read."
+  },
+  {
+    "id": "station-table-omissions",
+    "hypothesis": "Additional live-dredged mollusc assertions on other Pola pages are missing from the 2024 digitization.",
+    "input": "Sturany, Mollusken I, printed pp. 16–20, the expedition station tables and the complete provider archive. Exclude the six-page discovery set from the yield.",
+    "test": "Freeze all numbered species–station assertions from the five pages before looking at catalog names. For each, compare the page's marks with the station table. Inspect every publisher row at the station and alternate names, and run the bounded catalog checks on residuals.",
+    "control": "A known positive is the bivalve at 213, which appears under different indexed names across portals. A subfossil and an unmarked shell are negative controls for the live flag.",
+    "supports": "At least one additional pair has matching live marks in both printed sections and no corresponding provider row.",
+    "against": "All such pairs are represented, or none of the apparent residuals survives the second page check.",
+    "output": "Freeze page IDs, both readings, all proposed pairs, evidence for each rejected duplicate, and yield per page."
+  },
+  {
+    "id": "station-214-voucher",
+    "hypothesis": "A surviving catalogued lot or contemporary accession entry links the station 214 bivalve to identifiable material in Vienna.",
+    "input": "12 August 1893, station 214, east of Stampaglia, grey-yellow mud. Historical Syndosmya longicallis and the provider's modern name Abra longicallus. Check the original accession register and mollusc lots, including alternate spellings and expedition numbers.",
+    "test": "Read the specimen ticket or accession entry against the original species account. Record collector, haul or station, original identification and accession identifier. A modern species determination requires evidence about the actual shells.",
+    "control": "The same date and taxon occur at station 213 north of Stampaglia. Keep the two hauls distinct.",
+    "supports": "A separately traceable lot or register entry explicitly names the relevant material and station 214, or uniquely identifies the dated eastern haul.",
+    "against": "A proposed lot names station 213 or another expedition. An unindexed or unavailable register leaves the holdings question open.",
+    "output": "Return the lot identifier and label or register citation, or the exact holdings and fields searched."
+  },
+  {
+    "id": "station-coordinate-conversion",
+    "hypothesis": "The station 197 longitude discrepancy recurs in other events in the same provider release.",
+    "input": "All 53 other event rows of the 54-event publisher archive, their verbatim coordinates, and the corresponding expedition scans.",
+    "test": "Before viewing decimal fields, convert each unambiguous printed position, preserving hemisphere and coordinate order. Flag discrepancies exceeding one nautical mile and check each flagged row visually. Count rows of occurrences separately from distinct station positions.",
+    "control": "Use 197 as a positive and 199 as a rounded-coordinate agreement. Leave blank or ambiguous printed positions unresolved.",
+    "supports": "At least one additional station exceeds the threshold, and the original page supports the reading.",
+    "against": "Every additional unambiguous position is within tolerance, or all differences disappear after a correct coordinate interpretation.",
+    "output": "Report each field, page, distance, count of eligible events, and shared occurrence IDs."
+  },
+  {
+    "id": "taxonomic-authority",
+    "hypothesis": "A check of the name's author can detect a wrong taxon even when both catalog and source agree on the phylum.",
+    "input": "Adriatic Pola_Mollusca_250 at station 285. The provider transcribed Mont. under verbatim identification and assigned Gabb, 1873. Compare Sturany's Adriatic account (p. 27), both author usages, WoRMS and an accession if available.",
+    "test": "Have a reader transcribe the printed authority and scope, including fossil or comparison language, before a second reader checks the competing type concepts. Then apply the same rule to remaining Adriatic rows and retain agreements in the denominator.",
+    "control": "The two Defrancia clathrata rows at 64 and 194 are positive controls for a cross-phylum collision. An author abbreviation consistent with the full historical author is a negative control.",
+    "supports": "The source and selected authority concern different taxonomic names. Score the seeded 285 case separately from fresh cases.",
+    "against": "The authority is compatible through a documented usage or synonymy, or only unresolved abbreviations remain.",
+    "output": "Provide the printed authority, competing taxon IDs and disposition. Leave the specimen's present identity open without diagnostic evidence."
+  },
+  {
+    "id": "siboga-station-depth",
+    "hypothesis": "The 36 m on the station 60 Siboga specimen ticket belongs to a distinct collecting operation at Haingsisi.",
+    "input": "Siboga station 60, lot RMNH.MOL.193059, its photographed original ticket, Weber/Tydeman's 23 m station register entry, and the dated field or accession ledger for 27–28 April 1899.",
+    "test": "Compare the dated gear deployments and depths to the ticket and lot provenance for this specific shell. Check the original determination and station at the same time.",
+    "control": "The register reports shallow algal habitat as well as nominal station depth. A site-level depth alone cannot identify a particular haul.",
+    "supports": "A 36 m operation with a specimen or lot link appears in the original field or accession record.",
+    "against": "The lot-linked entry records a different depth and explains the 36 m as a later transcription, or assigns the specimen to a different operation. An inaccessible log leaves the question open.",
+    "output": "Return archive reference and exact haul fields, preserving the original ticket and register measurements."
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "question":"Do public mitochondrial COI records allow western Bathynectes maravigna-labelled material to be validated against independently identified eastern B. maravigna and western B. longispina?",
+  "prior":"Tanduo's Naples study reported 98.48% similarity between one eastern B. maravigna and a Florida B. longispina. This pair is a known observation. Accepted names and inter-basin occurrence conflicts were known before querying the sequence records.",
+  "cohort":"All GenBank nucleotide sequences indexed under Bathynectes. Select COI/cox1/CO1 coding sequences with a geographic source and explicit species identity. Inspect complete mitochondrial genomes only for the COI feature. Match exact voucher accessions to discrepant museum lots before assigning names. Record coverage and withhold any species-threshold conclusion from sparse or circular evidence."
+}

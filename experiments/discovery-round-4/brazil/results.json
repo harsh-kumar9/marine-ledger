@@ -1,0 +1,126 @@
+{
+  "gbif_snail_lots": 8,
+  "geocoded_snail_sites": 6,
+  "gbif_coral_rows": 11,
+  "locations": [
+    {
+      "site": "off Itajaí",
+      "snail_lots": [
+        "13615",
+        "13616"
+      ],
+      "nearby_cup_coral": {
+        "id": 6581586978,
+        "distance_km": 69.77
+      },
+      "nearby_published_coral_station_any_taxon": {
+        "id": 56,
+        "distance_km": 33.56
+      },
+      "nearby_published_cup_coral_station": {
+        "id": 61,
+        "distance_km": 109.09
+      }
+    },
+    {
+      "site": "Bacia de Campos",
+      "snail_lots": [
+        "32386"
+      ],
+      "nearby_cup_coral": {
+        "id": 6581584791,
+        "distance_km": 35.53
+      }
+    },
+    {
+      "site": "off Pernambuco",
+      "snail_lots": [
+        "15499"
+      ],
+      "nearby_cup_coral": {
+        "id": 4146331176,
+        "distance_km": 1324.87
+      }
+    },
+    {
+      "site": "off Rio Grande do Norte.",
+      "snail_lots": [
+        "19978"
+      ],
+      "nearby_cup_coral": {
+        "id": 4146331176,
+        "distance_km": 1795.17
+      }
+    },
+    {
+      "site": "Talude Sul do Banco Canopus, 165Km Ao Largo de Fortaleza",
+      "snail_lots": [
+        "13617"
+      ],
+      "nearby_cup_coral": {
+        "id": 4146331176,
+        "distance_km": 2073.46
+      }
+    },
+    {
+      "site": "Canopus Bank, 120 miles off Fortaleza",
+      "snail_lots": [
+        "DMNS:Inv:30758"
+      ],
+      "nearby_cup_coral": {
+        "id": 4146331176,
+        "distance_km": 2080.79
+      }
+    }
+  ],
+  "case_controls": {
+    "itajai": {
+      "all": 30,
+      "cnidaria": 0
+    },
+    "canopus": {
+      "all": 38,
+      "cnidaria": 0
+    },
+    "canopus-denver": {
+      "all": 9,
+      "cnidaria": 0
+    },
+    "pernambuco": {
+      "all": 11,
+      "cnidaria": 0
+    },
+    "campos": {
+      "all": 19,
+      "cnidaria": 0
+    }
+  },
+  "station57": {
+    "confirmed_public_determination": "D. O. Pires",
+    "voucher": 6581586978,
+    "table_then_linked_stations": [
+      7,
+      8
+    ],
+    "table_then_linked_specimens": [
+      10,
+      11
+    ],
+    "table_then_linked_maximum_depth_m": [
+      460,
+      470
+    ],
+    "northward_latitude_component_km": 35.55,
+    "extension_genus_records_by_station": {
+      "19": 1,
+      "33": 2,
+      "46": 0
+    }
+  },
+  "catalogue_to_paper_km": 591.26,
+  "degree_corrected_to_paper_km": 0.019,
+  "etopo_m": {
+    "41W": -3128,
+    "47W": -399
+  }
+}

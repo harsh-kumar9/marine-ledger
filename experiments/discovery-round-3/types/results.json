@@ -1,0 +1,128 @@
+{
+  "figure_population": 14,
+  "figure_treatment_reviews": 16,
+  "reference_point_to_station_km": 74.0,
+  "bearing_degrees_true": 98.5,
+  "measurements": [
+    {
+      "panel": "fig14-C",
+      "measure": "width",
+      "shell_pixels": 412,
+      "scale_bar_pixels": 64,
+      "figure_mm": 12.88,
+      "image_reading_envelope_mm": [
+        12.42,
+        13.42
+      ],
+      "comparison_mm": 17
+    },
+    {
+      "panel": "fig14-C",
+      "measure": "height",
+      "shell_pixels": 235,
+      "scale_bar_pixels": 64,
+      "figure_mm": 7.34,
+      "image_reading_envelope_mm": [
+        7.03,
+        7.68
+      ],
+      "comparison_mm": 10
+    },
+    {
+      "panel": "fig14-E",
+      "measure": "width",
+      "shell_pixels": 412,
+      "scale_bar_pixels": 64,
+      "figure_mm": 12.88,
+      "image_reading_envelope_mm": [
+        12.39,
+        13.35
+      ],
+      "comparison_mm": 17
+    },
+    {
+      "panel": "fig14-E",
+      "measure": "height",
+      "shell_pixels": 240,
+      "scale_bar_pixels": 64,
+      "figure_mm": 7.5,
+      "image_reading_envelope_mm": [
+        7.21,
+        7.84
+      ],
+      "comparison_mm": 10
+    },
+    {
+      "panel": "fig8-L",
+      "measure": "height",
+      "shell_pixels": 388,
+      "scale_bar_pixels": 82,
+      "figure_mm": 4.73,
+      "image_reading_envelope_mm": [
+        4.6,
+        4.88
+      ],
+      "comparison_mm": null
+    },
+    {
+      "panel": "fig8-Q",
+      "measure": "height",
+      "shell_pixels": 389,
+      "scale_bar_pixels": 66,
+      "figure_mm": 5.89,
+      "image_reading_envelope_mm": [
+        5.68,
+        6.11
+      ],
+      "comparison_mm": null
+    },
+    {
+      "panel": "fig5-B",
+      "measure": "height",
+      "shell_pixels": 409,
+      "scale_bar_pixels": 45,
+      "figure_mm": 45.44,
+      "image_reading_envelope_mm": [
+        42.4,
+        47.79
+      ],
+      "comparison_mm": 45.23
+    },
+    {
+      "panel": "fig7-B",
+      "measure": "height",
+      "shell_pixels": 349,
+      "scale_bar_pixels": 105,
+      "figure_mm": 3.32,
+      "image_reading_envelope_mm": [
+        3.24,
+        3.41
+      ],
+      "comparison_mm": 3.39
+    },
+    {
+      "panel": "fig11-B",
+      "measure": "width",
+      "shell_pixels": 333,
+      "scale_bar_pixels": 34,
+      "figure_mm": 9.79,
+      "image_reading_envelope_mm": [
+        9.19,
+        10.5
+      ],
+      "comparison_mm": 10.4
+    },
+    {
+      "panel": "fig12-B",
+      "measure": "height",
+      "shell_pixels": 238,
+      "scale_bar_pixels": 34,
+      "figure_mm": 7.0,
+      "image_reading_envelope_mm": [
+        6.53,
+        7.5
+      ],
+      "comparison_mm": 7.09
+    }
+  ]
+}

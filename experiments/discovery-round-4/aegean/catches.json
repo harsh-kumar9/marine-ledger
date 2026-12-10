@@ -1,0 +1,13 @@
+{
+  "source": "Paz et al. (2018), DOI 10.12681/mms.14146, printed pp. 417 and 421, Table 1 continued; table columns independently visible in the journal and author-copy text renderings. 2012 station 0 had three 60-min tows; 2013 stations 1–8 pooled two or three approximately 90-min tows per station, twenty hauls overall.",
+  "station": [0,1,2,3,4,5,6,7,8],
+  "station_mean_depth_m": [1546,1079,726,1003,1381,1585,978,1104,1381],
+  "Abra_longicallus": [0,0,63,2,0,0,12,0,0],
+  "Galeodea_echinophora": [0,0,1,4,0,0,1,0,0],
+  "Mesothuria_intestinalis": [0,0,8,7,1,0,5,0,0],
+  "Gryphus_vitreus": [0,0,5,0,0,0,0,0,0],
+  "reported_depth_range_m": {"Abra_longicallus": [726,1381], "Galeodea_echinophora": [726,1585]},
+  "israel_primary_1997": {"source":"Bogi and Galil, pp. 84 and 87", "station":"97HF9", "depth_m":1439,"month":"September 1997","live_juvenile_Abra":1},
+  "rhodes": {"source":"Zenetos and van Aartsen, pp. 254, 256 and 263, Tables 1 and 2","depths_m":[70,45,63,130,90], "sampling_months":["1983-08","1983-11","1984-02","1984-05"],"pooled_Abra_living":9,"pooled_Abra_dead":12},
+  "alboran_BT04": {"Abra_living_sorted_fraction":9,"Galeodea_genus_in_published_html":false}
+}

@@ -1,0 +1,160 @@
+{
+  "retrieved": "2026-11-25",
+  "siboga": {
+    "url": "https://archimer.ifremer.fr/doc/00000/4745/4237.pdf",
+    "pdf_pages_one_based": [
+      39,
+      148,
+      165,
+      176
+    ],
+    "full_sha256": "aa7bed19988edf6ffd410961abd723ee7c9000fa23a16b4a6ca922ab1e360030",
+    "extract_sha256": "5985c2fefe7b5e55bf887755d65ca8b061a3ca95697da9f7d0e2c4756f388a4a"
+  },
+  "ship_journal": {
+    "url": "https://service.archief.nl/gaf/oai/!open_oai.OAIHandler?verb=GetRecord&metadataPrefix=oai_ead&identifier=2.12.03",
+    "full_ead_sha256": "30060892fed6eaa07088840affa359d0db07c4052aff9d19bacf48133c330104",
+    "inventory": "2.12.03/4029",
+    "digital_scan_links_in_item": 0,
+    "item_xml_sha256": "f44bfbc71fcfac9bcb87c9859f04bfa7217d21693875edc16482a3e50e0ab641"
+  },
+  "divina": {
+    "endpoint": "https://divina.nhm.at/search",
+    "method": "POST",
+    "collection_field": "collections[]=15",
+    "search_field": "searchtext",
+    "responses": {
+      "214": {
+        "found": 0,
+        "html_sha256": "07b47e24ec261b9809a7841f9508c14d51fe721b19c3e8be764325687d79cf4f",
+        "object_ids_first_page": []
+      },
+      "Abra": {
+        "found": 0,
+        "html_sha256": "76ed24f7f85d55f189a077dcc98253f167f10e5d386a82ead0a70786a086e7cb",
+        "object_ids_first_page": []
+      },
+      "Astypalaia": {
+        "found": 0,
+        "html_sha256": "bb235a52e9672a1fffe0a1e6d3b6b2da1e0a8cf23bb54c54c176efae73a865f0",
+        "object_ids_first_page": []
+      },
+      "Helix": {
+        "found": 1,
+        "html_sha256": "69c97227fae4db3439cf4b43187726fff55a93e6cfd23dc5e5c0fa51b68c7b89",
+        "object_ids_first_page": [
+          "NHMW-ZOO-MO-0081100-ETH-043"
+        ]
+      },
+      "Pola": {
+        "found": 0,
+        "html_sha256": "7435f965e623c1cdb85b568efdf9d5af8a789ed80c22c53d0d2a0aa8aa5dd01e",
+        "object_ids_first_page": []
+      },
+      "Stampaglia": {
+        "found": 0,
+        "html_sha256": "4b7452d552aef0f52fd03a832f9ef749f380f0ac242debea766632568563b88b",
+        "object_ids_first_page": []
+      },
+      "Sturany": {
+        "found": 0,
+        "html_sha256": "e1cf98cbdaf46fa0ac672b43c31f93ee64083886d82b93f234a5dd718c0b8613",
+        "object_ids_first_page": []
+      },
+      "Syndesmya": {
+        "found": 0,
+        "html_sha256": "424cfbfc41e656f64b6d97375e13b6e1b3a733daff9399a5ea0ba46c611f54fc",
+        "object_ids_first_page": []
+      },
+      "Syndosmya": {
+        "found": 0,
+        "html_sha256": "e12eff5c94bc7d38ba9d28fc7b247614288ee027745cd97f50a30362a8671c6b",
+        "object_ids_first_page": []
+      },
+      "": {
+        "found": 199,
+        "html_sha256": "cbf4c922d98aba943ffb164f0a0a9ab41bef9967e8394b0f37df71977f084596",
+        "object_ids_first_page": [
+          "NHMW-ZOO-MO-0081100-ETH-001",
+          "NHMW-ZOO-MO-0081100-ETH-002",
+          "NHMW-ZOO-MO-0081100-ETH-003",
+          "NHMW-ZOO-MO-0081100-ETH-004",
+          "NHMW-ZOO-MO-0081100-ETH-005",
+          "NHMW-ZOO-MO-0081100-ETH-006",
+          "NHMW-ZOO-MO-0081100-ETH-007",
+          "NHMW-ZOO-MO-0081100-ETH-008",
+          "NHMW-ZOO-MO-0081100-ETH-009",
+          "NHMW-ZOO-MO-0081100-ETH-010",
+          "NHMW-ZOO-MO-0081100-ETH-011",
+          "NHMW-ZOO-MO-0081100-ETH-012",
+          "NHMW-ZOO-MO-0081100-ETH-013",
+          "NHMW-ZOO-MO-0081100-ETH-014",
+          "NHMW-ZOO-MO-0081100-ETH-015",
+          "NHMW-ZOO-MO-0081100-ETH-016",
+          "NHMW-ZOO-MO-0081100-ETH-017",
+          "NHMW-ZOO-MO-0081100-ETH-019",
+          "NHMW-ZOO-MO-0081100-ETH-021",
+          "NHMW-ZOO-MO-0081100-ETH-022",
+          "NHMW-ZOO-MO-0081100-ETH-023",
+          "NHMW-ZOO-MO-0081100-ETH-024",
+          "NHMW-ZOO-MO-0081100-ETH-025",
+          "NHMW-ZOO-MO-0081100-ETH-026",
+          "NHMW-ZOO-MO-0081100-ETH-027a",
+          "NHMW-ZOO-MO-0081100-ETH-027b",
+          "NHMW-ZOO-MO-0081100-ETH-027c",
+          "NHMW-ZOO-MO-0081100-ETH-029",
+          "NHMW-ZOO-MO-0081100-ETH-030",
+          "NHMW-ZOO-MO-0081100-ETH-031",
+          "NHMW-ZOO-MO-0081100-ETH-032",
+          "NHMW-ZOO-MO-0081100-ETH-033",
+          "NHMW-ZOO-MO-0081100-ETH-034",
+          "NHMW-ZOO-MO-0081100-ETH-035",
+          "NHMW-ZOO-MO-0081100-ETH-036",
+          "NHMW-ZOO-MO-0081100-ETH-037",
+          "NHMW-ZOO-MO-0081100-ETH-038",
+          "NHMW-ZOO-MO-0081100-ETH-039",
+          "NHMW-ZOO-MO-0081100-ETH-040",
+          "NHMW-ZOO-MO-0081100-ETH-041",
+          "NHMW-ZOO-MO-0081100-ETH-042",
+          "NHMW-ZOO-MO-0081100-ETH-043",
+          "NHMW-ZOO-MO-0081100-ETH-044",
+          "NHMW-ZOO-MO-0081100-ETH-045",
+          "NHMW-ZOO-MO-0081100-ETH-046",
+          "NHMW-ZOO-MO-0081100-ETH-048",
+          "NHMW-ZOO-MO-0081100-ETH-049",
+          "NHMW-ZOO-MO-0081100-ETH-050",
+          "NHMW-ZOO-MO-0081100-ETH-051",
+          "NHMW-ZOO-MO-0081100-ETH-052"
+        ]
+      },
+      "longicallis": {
+        "found": 0,
+        "html_sha256": "a0815884baa5e7fbb10cb14fa93898d04f348fac211bd9de5f6b89a538cc6ef9",
+        "object_ids_first_page": []
+      },
+      "longicallus": {
+        "found": 0,
+        "html_sha256": "d8bfd6c56c723f8a720bd70b59453100fe31ed7e67300ab257e00f609cbeef6c",
+        "object_ids_first_page": []
+      }
+    }
+  },
+  "gbif_vienna": {
+    "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=5729090&institution_code=NHMW&limit=300",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "vienna_inventory": {
+    "url": "https://www.zobodat.at/biografien/Molluskensammlung_Wien_DENISIA_42_0567-0577.pdf",
+    "full_sha256": "323fd7f2a055765f4beb19913a60884621f2d09bf3472dac462311bcc0705a31",
+    "extract": "vienna-inventory-history-p571.pdf",
+    "extract_sha256": "e72e4cc3339de779606b63c35415662382c0ffc82372342d85e8fddd39e1b1b4"
+  },
+  "type_catalogue_control": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6225989/fullTextXML",
+    "source_sha256": "7251af05cd7894fdeb240aa2c50f804bb3ad57464252441c51483fb15f205317",
+    "accession": "NHMW 13006",
+    "station": 213,
+    "taxon": "Lyonsia aegeensis",
+    "material": "three fragments of one syntype"
+  }
+}

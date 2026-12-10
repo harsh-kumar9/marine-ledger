@@ -1,0 +1,839 @@
+{
+  "brazil": {
+    "events": {
+      "Cephalodiscus sp.": [
+        {
+          "station": 7,
+          "date": "30/8/1996",
+          "depth_m": 440,
+          "hooks": 1019,
+          "latitude_S": "33°41,33",
+          "longitude_W": "51°03,53",
+          "reported_specimens": 13
+        },
+        {
+          "station": 114,
+          "date": "22/4/1997",
+          "depth_m": 401,
+          "hooks": 1000,
+          "latitude_S": "32°10,86",
+          "longitude_W": "50°06,88",
+          "reported_specimens": 3
+        }
+      ],
+      "Astrocyclus cf. caecilia": [
+        {
+          "station": 135,
+          "date": "7/5/1997",
+          "depth_m": 420,
+          "hooks": 1000,
+          "latitude_S": "29°12,29",
+          "longitude_W": "47°54,36",
+          "reported_specimens": 4
+        },
+        {
+          "station": 137,
+          "date": "8/5/1997",
+          "depth_m": 384,
+          "hooks": 1000,
+          "latitude_S": "28°04,66",
+          "longitude_W": "47°07,07",
+          "reported_specimens": 9
+        }
+      ],
+      "Ophiocreas lumbricus": [
+        {
+          "station": 33,
+          "date": "20/9/1996",
+          "depth_m": 360,
+          "hooks": 1000,
+          "latitude_S": "30°09,47",
+          "longitude_W": "48°02,43",
+          "reported_specimens": 1
+        },
+        {
+          "station": 43,
+          "date": "24/9/1996",
+          "depth_m": 380,
+          "hooks": 1000,
+          "latitude_S": "27°59,75",
+          "longitude_W": "47°07,28",
+          "reported_specimens": 1
+        },
+        {
+          "station": 137,
+          "date": "8/5/1997",
+          "depth_m": 384,
+          "hooks": 1000,
+          "latitude_S": "28°04,66",
+          "longitude_W": "47°07,07",
+          "reported_specimens": 1
+        }
+      ],
+      "Anthenoides brasiliensis": [
+        {
+          "station": 6,
+          "date": "29/8/1996",
+          "depth_m": 123,
+          "hooks": 980,
+          "latitude_S": "34°21,45",
+          "longitude_W": "51°59,86",
+          "reported_specimens": 1
+        },
+        {
+          "station": 19,
+          "date": "10/9/1996",
+          "depth_m": 202,
+          "hooks": 983,
+          "latitude_S": "32°08,19",
+          "longitude_W": "50°07,60",
+          "reported_specimens": 1
+        },
+        {
+          "station": 112,
+          "date": "21/4/1997",
+          "depth_m": 216,
+          "hooks": 1000,
+          "latitude_S": "32°08,49",
+          "longitude_W": "50°07,71",
+          "reported_specimens": 1
+        },
+        {
+          "station": 132,
+          "date": "6/5/1997",
+          "depth_m": 232,
+          "hooks": 1000,
+          "latitude_S": "29°12,29",
+          "longitude_W": "48°01,01",
+          "reported_specimens": 1
+        }
+      ]
+    },
+    "posthoc_comparisons": {
+      "Cephalodiscus sp.": {
+        "Primnoella": {
+          "all": {
+            "n": 92,
+            "co_recorded": [
+              7,
+              114
+            ],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  5
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  5
+                ],
+                "n": 5,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "1/15"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [
+              7,
+              114
+            ],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  5
+                ],
+                "n": 1,
+                "host": 1,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  5
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "1/3"
+          }
+        },
+        "Bebryce": {
+          "all": {
+            "n": 92,
+            "co_recorded": [],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  5
+                ],
+                "n": 3,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  5
+                ],
+                "n": 5,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  5
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  5
+                ],
+                "n": 3,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          }
+        }
+      },
+      "Astrocyclus cf. caecilia": {
+        "Primnoella": {
+          "all": {
+            "n": 92,
+            "co_recorded": [],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  5
+                ],
+                "n": 4,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  5
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          }
+        },
+        "Bebryce": {
+          "all": {
+            "n": 92,
+            "co_recorded": [
+              135,
+              137
+            ],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  5
+                ],
+                "n": 4,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "1/12"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [
+              135,
+              137
+            ],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  5
+                ],
+                "n": 1,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "1/3"
+          }
+        }
+      },
+      "Ophiocreas lumbricus": {
+        "Primnoella": {
+          "all": {
+            "n": 92,
+            "co_recorded": [
+              33
+            ],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 2
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [
+              33
+            ],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  2,
+                  4
+                ],
+                "n": 2,
+                "host": 1,
+                "focal": 2
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          }
+        },
+        "Bebryce": {
+          "all": {
+            "n": 92,
+            "co_recorded": [
+              137
+            ],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 0,
+                "focal": 2
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [
+              137
+            ],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  2,
+                  4
+                ],
+                "n": 2,
+                "host": 0,
+                "focal": 2
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  4
+                ],
+                "n": 3,
+                "host": 1,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          }
+        }
+      },
+      "Anthenoides brasiliensis": {
+        "Primnoella": {
+          "all": {
+            "n": 92,
+            "co_recorded": [],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  0
+                ],
+                "n": 2,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  1,
+                  2
+                ],
+                "n": 3,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  2
+                ],
+                "n": 2,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  2
+                ],
+                "n": 2,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [],
+            "host_total": 8,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  0
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  1,
+                  2
+                ],
+                "n": 3,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  2
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  2
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          }
+        },
+        "Bebryce": {
+          "all": {
+            "n": 92,
+            "co_recorded": [],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  0
+                ],
+                "n": 2,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  1,
+                  2
+                ],
+                "n": 3,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  2
+                ],
+                "n": 2,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  2
+                ],
+                "n": 2,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          },
+          "invertebrate_reported": {
+            "n": 46,
+            "co_recorded": [],
+            "host_total": 3,
+            "focal_strata": [
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  0,
+                  0
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1996,
+                  1,
+                  2
+                ],
+                "n": 3,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  1,
+                  2
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              },
+              {
+                "year_sector0_depthband0": [
+                  1997,
+                  2,
+                  2
+                ],
+                "n": 1,
+                "host": 0,
+                "focal": 1
+              }
+            ],
+            "probability_all_given_margins": "0"
+          }
+        }
+      }
+    },
+    "trawl_pool": {
+      "taxon": "Cephalodiscus?",
+      "specimens": 10,
+      "positive_stations": null,
+      "survey_design_southern_hauls": 113
+    }
+  },
+  "catalogues": {
+    "gbif_counts": {
+      "ceph-sw": 0,
+      "ceph-names": 2,
+      "ptero-sw": 5,
+      "ptero-br": 2,
+      "dated": 36,
+      "event7": 0,
+      "event114": 0
+    },
+    "qm_source_fields": [
+      {
+        "catalogNumber": "GH4781.1",
+        "verbatimLatitude": "52' South",
+        "verbatimLongitude": "59° 54' West",
+        "locality": "Burwood Banks, Falkland Island",
+        "eventDate": "1931-03-14",
+        "locationRemarks": "Station 652",
+        "country": "Brazil",
+        "decimalLatitude": "-0.866667",
+        "decimalLongitude": "-59.9"
+      },
+      {
+        "catalogNumber": "GH4781.2",
+        "verbatimLatitude": "52' South",
+        "verbatimLongitude": "59° 54' West",
+        "locality": "Burwood Banks, Falkland Island",
+        "eventDate": "1931-03-14",
+        "locationRemarks": "Station 652",
+        "country": "Brazil",
+        "decimalLatitude": "-0.866667",
+        "decimalLongitude": "-59.9"
+      }
+    ],
+    "station_652_coordinate": [
+      -54.06666666666667,
+      -61.666666666666664
+    ],
+    "displacement_km": 5917.8,
+    "same_day_652_controls": 26,
+    "independent_british_lot": [
+      1057352816
+    ],
+    "class_box_country_codes": [
+      "PY"
+    ],
+    "obis_global": 481,
+    "obis_survey_box_ids": [],
+    "mapped_qm_obis_ids": [
+      "urn:lsid:ozcam.taxonomy.org.au:QM.OtherInverts:GH4781.2",
+      "urn:lsid:ozcam.taxonomy.org.au:QM.OtherInverts:GH4781.1"
+    ]
+  },
+  "gulf": {
+    "sites": 9,
+    "quadrats": 1675,
+    "rank_tests": {
+      "Stenogorgiinae": {
+        "spearman": -0.0667,
+        "spearman_without_site_9": -0.0952,
+        "two_sided_region_permutation": "175/216",
+        "sites_positive_cover": 9
+      },
+      "Nicella sp. A": {
+        "spearman": 0.4167,
+        "spearman_without_site_9": 0.4048,
+        "two_sided_region_permutation": "59/108",
+        "sites_positive_cover": 8
+      },
+      "Bebryce cinerea/grandis": {
+        "spearman": -0.1,
+        "spearman_without_site_9": -0.381,
+        "two_sided_region_permutation": "7/9",
+        "sites_positive_cover": 8
+      },
+      "Ellisella spp.": {
+        "spearman": 0.4667,
+        "spearman_without_site_9": 0.5,
+        "two_sided_region_permutation": "41/108",
+        "sites_positive_cover": 9
+      },
+      "Swiftia exserta": {
+        "spearman": 0.0837,
+        "spearman_without_site_9": 0.0479,
+        "two_sided_region_permutation": "179/216",
+        "sites_positive_cover": 7
+      },
+      "Thesea/Scleracis sp.": {
+        "spearman": 0.7851,
+        "spearman_without_site_9": 0.7638,
+        "two_sided_region_permutation": "1/54",
+        "sites_positive_cover": 4
+      },
+      "Hypnogorgia pendula": {
+        "spearman": 0.4199,
+        "spearman_without_site_9": 0.1364,
+        "two_sided_region_permutation": "14/27",
+        "sites_positive_cover": 4
+      },
+      "Placogorgia/Paramuricea sp.": {
+        "spearman": 0.5832,
+        "spearman_without_site_9": 0.3932,
+        "two_sided_region_permutation": "1/9",
+        "sites_positive_cover": 5
+      },
+      "Siphonogorgia agassizii": {
+        "spearman": 0.7248,
+        "spearman_without_site_9": 0.5911,
+        "two_sided_region_permutation": "5/54",
+        "sites_positive_cover": 4
+      },
+      "Thesea sp. (violet)": {
+        "spearman": -0.2789,
+        "spearman_without_site_9": -0.6547,
+        "two_sided_region_permutation": "11/18",
+        "sites_positive_cover": 3
+      },
+      "Depth midpoint (exploratory covariate)": {
+        "spearman": 0.7615,
+        "spearman_without_site_9": 0.7143,
+        "two_sided_region_permutation": "5/108",
+        "sites_positive_cover": 9
+      }
+    },
+    "four_cruise_spearman_includes_1997": {
+      "Thesea/Scleracis": 0.4,
+      "Bebryce": -0.2667,
+      "Ctenocella (Ellisella)": 0.65
+    },
+    "1998_holdout_coverage": {
+      "records": 826,
+      "distinct_photo_ids": 440,
+      "taxa": [
+        "Antipathes atlantica",
+        "Bebryce",
+        "Ellisella",
+        "Hypnogorgia pendula",
+        "Placogorgia",
+        "Stichopathes",
+        "Swiftia exserta",
+        "Thesea nivea"
+      ],
+      "with_associated_taxa": 0,
+      "with_image_url": 0
+    }
+  }
+}

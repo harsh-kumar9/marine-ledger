@@ -1,0 +1,224 @@
+{
+  "events": 54,
+  "occurrences": 292,
+  "station243Event": {
+    "id": "Pola_Adriatic Sea_1894-06-05_station243",
+    "language": "en",
+    "datasetID": "https://www.biodiversitylibrary.org/bibliography/46609",
+    "institutionCode": "HCMR",
+    "datasetName": "Pola Expedition: Mollusks, in the Eastern Mediterranean and the Adriatic Sea, 1890-1894",
+    "eventID": "Pola_Adriatic Sea_1894-06-05_station243",
+    "eventDate": "1894-06-05",
+    "year": "1894",
+    "month": "06",
+    "day": "05",
+    "verbatimEventDate": "5. Juni 1894",
+    "habitat": "",
+    "samplingProtocol": "Trawl",
+    "eventRemarks": "Station No.: 243, Table name: Dredging results in the Adriatic and the Strait of Otranto. (Expedition 1894), Sampling Operation: Kurre (Trawl)",
+    "locationID": "http://marineregions.org/mrgid/42353",
+    "waterBody": "Adriatic Sea",
+    "locality": "station243",
+    "verbatimLocality": "In der Linie von Tremiti und Pianosa",
+    "minimumDepthInMeters": "103",
+    "maximumDepthInMeters": "103",
+    "verbatimDepth": "103 m",
+    "locationRemarks": "In the line of Tremiti and Pianosa (translated by https://www.deepl.com/translator) |  |",
+    "decimalLatitude": "42.194444",
+    "decimalLongitude": "15.680556",
+    "coordinateUncertaintyInMeters": "",
+    "verbatimCoordinates": "42° 11' 40\", 15° 40' 50\"",
+    "georeferenceRemarks": ""
+  },
+  "tableCount": 22,
+  "archiveCount": 8,
+  "omitted": 14,
+  "liveMarkedOmitted": 7,
+  "station243AllArchiveRows": [
+    {
+      "position": 1,
+      "tableName": "Trophon muricatus Mont.",
+      "occurrenceID": "Pola_Mollusca_175",
+      "verbatimIdentification": "Trophon muricalus Mont.",
+      "indexedProviderName": "Trophon muricatus",
+      "providerAphiaID": 140426,
+      "obisAcceptedName": "Trophonopsis muricata",
+      "obisAphiaID": 152370,
+      "portal": "https://obis.org/occurrence/18bb29eb-52b3-4d5d-b5ba-aa9450e8c3a7"
+    },
+    {
+      "position": 2,
+      "tableName": "Coralliophila lamellosa Jan.",
+      "occurrenceID": "Pola_Mollusca_176",
+      "verbatimIdentification": "Coralliophila lamellosa Jan.",
+      "indexedProviderName": "Coralliophila lamellosa",
+      "providerAphiaID": 751354,
+      "obisAcceptedName": "Hirtomurex squamosus",
+      "obisAphiaID": 550030,
+      "portal": "https://obis.org/occurrence/21f77ed5-6975-41b9-b8cc-a19807da4579"
+    },
+    {
+      "position": 3,
+      "tableName": "Fusus craticulatus Brocchi n. var. pianosana",
+      "occurrenceID": "Pola_Mollusca_177",
+      "verbatimIdentification": "Fusus craticulatus Brocchi",
+      "indexedProviderName": "Fusus",
+      "providerAphiaID": 204324,
+      "obisAcceptedName": "Cumia",
+      "obisAphiaID": 456393,
+      "portal": "https://obis.org/occurrence/54421727-bb8f-44fd-8c25-87ce474ee9c2"
+    },
+    {
+      "position": 4,
+      "tableName": "Fusus rostratus Oliv.",
+      "occurrenceID": "Pola_Mollusca_178",
+      "verbatimIdentification": "Fusus rostratus Oliv.",
+      "indexedProviderName": "Fusus rostratus",
+      "providerAphiaID": 751275,
+      "obisAcceptedName": "Pseudofusus rostratus",
+      "obisAphiaID": 448958,
+      "portal": "https://obis.org/occurrence/7b1c67b1-f5d9-44db-921e-1f803c34c05a"
+    },
+    {
+      "position": 5,
+      "tableName": "Nassa limata Chemn.",
+      "occurrenceID": "Pola_Mollusca_179",
+      "verbatimIdentification": "Nassa limata Chemn.",
+      "indexedProviderName": "Nassa limata",
+      "providerAphiaID": 751138,
+      "obisAcceptedName": "Tritia lima",
+      "obisAphiaID": 1115499,
+      "portal": "https://obis.org/occurrence/059ee38b-858e-44e3-9d0e-09a18c05287c"
+    },
+    {
+      "position": 6,
+      "tableName": "Natica fusca Blainv.",
+      "occurrenceID": "Pola_Mollusca_180",
+      "verbatimIdentification": "Natica fusca Blainv.",
+      "indexedProviderName": "Natica fusca",
+      "providerAphiaID": 225284,
+      "obisAcceptedName": "Euspira fusca",
+      "obisAphiaID": 140529,
+      "portal": "https://obis.org/occurrence/4bc94ef4-c679-48ec-85ba-309c4f24d90a"
+    },
+    {
+      "position": 7,
+      "tableName": "Aporrhais pes-pelecani L.",
+      "occurrenceID": "Pola_Mollusca_181",
+      "verbatimIdentification": "Aporrhais pes-pelecani L.",
+      "indexedProviderName": "Aporrhais pespelecani",
+      "providerAphiaID": 138760,
+      "obisAcceptedName": "Aporrhais pespelecani",
+      "obisAphiaID": 138760,
+      "portal": "https://obis.org/occurrence/64d2e8f7-bd1b-4620-a04c-604b3dedc0bb"
+    },
+    {
+      "position": 8,
+      "tableName": "Trivia europaea Mont.",
+      "occurrenceID": "Pola_Mollusca_182",
+      "verbatimIdentification": "Trivia europaea Mont.",
+      "indexedProviderName": "Trivia europaea",
+      "providerAphiaID": 745706,
+      "obisAcceptedName": "Trivia monacha",
+      "obisAphiaID": 141744,
+      "portal": "https://obis.org/occurrence/f6ada64a-7f9c-4ebd-b43a-946bcc7cd39f"
+    }
+  ],
+  "otherStations": [
+    {
+      "station243Position": 12,
+      "occurrenceID": "Pola_Mollusca_184",
+      "eventID": "Pola_Adriatic Sea_1894-06-06_station247",
+      "verbatimIdentification": "Pleurobrauehus plumula Flem.",
+      "indexedProviderName": "Pleurobranchus",
+      "obisAcceptedName": "Pleurobranchus",
+      "portal": "https://obis.org/occurrence/4d1571be-f1bb-49c4-b608-6940c2e2647d"
+    },
+    {
+      "station243Position": 13,
+      "occurrenceID": "Pola_Mollusca_173",
+      "eventID": "Pola_Adriatic Sea_1894-06-04_station240",
+      "verbatimIdentification": "Euplocamus croccus Phil.",
+      "indexedProviderName": "Euplocamus croceus",
+      "obisAcceptedName": "Kaloplocamus ramosus",
+      "portal": "https://obis.org/occurrence/b2a882ec-e3a5-420e-a9be-dcf159179e64"
+    },
+    {
+      "station243Position": 14,
+      "occurrenceID": "Pola_Mollusca_187",
+      "eventID": "Pola_Adriatic Sea_1894-06-06_station247",
+      "verbatimIdentification": "Corbula gibba Oliv.",
+      "indexedProviderName": "Corbula gibba",
+      "obisAcceptedName": "Varicorbula gibba",
+      "portal": "https://obis.org/occurrence/2521bb30-1c76-48d9-aae5-e9185150b51e"
+    },
+    {
+      "station243Position": 15,
+      "occurrenceID": "Pola_Mollusca_252",
+      "eventID": "Pola_Adriatic Sea_1894-06-21_station285",
+      "verbatimIdentification": "Venus ovata Penn.",
+      "indexedProviderName": "Venus ovata",
+      "obisAcceptedName": "Timoclea ovata",
+      "portal": "https://obis.org/occurrence/2c82cf80-66e2-470d-afca-af62e7d146a0"
+    },
+    {
+      "station243Position": 16,
+      "occurrenceID": "Pola_Mollusca_158",
+      "eventID": "Pola_Aegean Sea_1893-08-22_station227",
+      "verbatimIdentification": "Cardium minimum Phil.",
+      "indexedProviderName": "Cardium minimum",
+      "obisAcceptedName": "Papillicardium minimum",
+      "portal": "https://obis.org/occurrence/5b4866c3-7114-4b98-9c53-a4045afa5b2a"
+    },
+    {
+      "station243Position": 21,
+      "occurrenceID": "Pola_Mollusca_174",
+      "eventID": "Pola_Adriatic Sea_1894-06-04_station240",
+      "verbatimIdentification": "Pecten testae Bivona",
+      "indexedProviderName": "Pecten testae",
+      "obisAcceptedName": "Palliolum incomparabile",
+      "portal": "https://obis.org/occurrence/74db5b01-73dc-423c-9bf5-e17b2ff7bdd3"
+    }
+  ],
+  "additionalPageBoundaries": [
+    {
+      "pageEnding": 22,
+      "lastStation": 267,
+      "followingPageStartsAt": 271,
+      "listContinues": false,
+      "printedCount": 11,
+      "archivedRows": [
+        "Pola_Mollusca_211",
+        "Pola_Mollusca_212",
+        "Pola_Mollusca_213",
+        "Pola_Mollusca_214",
+        "Pola_Mollusca_215",
+        "Pola_Mollusca_216",
+        "Pola_Mollusca_217",
+        "Pola_Mollusca_218",
+        "Pola_Mollusca_219",
+        "Pola_Mollusca_220",
+        "Pola_Mollusca_221"
+      ],
+      "lastArchivedIdentification": "Pecten opercularis L."
+    },
+    {
+      "pageEnding": 23,
+      "lastStation": 298,
+      "followingPageStartsAt": 301,
+      "listContinues": false,
+      "printedCount": 8,
+      "archivedRows": [
+        "Pola_Mollusca_269",
+        "Pola_Mollusca_270",
+        "Pola_Mollusca_271",
+        "Pola_Mollusca_272",
+        "Pola_Mollusca_273",
+        "Pola_Mollusca_274",
+        "Pola_Mollusca_275",
+        "Pola_Mollusca_276"
+      ],
+      "lastArchivedIdentification": "Pecten breui Payr."
+    }
+  ]
+}

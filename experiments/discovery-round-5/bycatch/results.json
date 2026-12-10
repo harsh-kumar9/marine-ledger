@@ -1,0 +1,430 @@
+{
+  "bastos_stations": {
+    "50": {
+      "printed_date": "30/06/02",
+      "depth_m": 558,
+      "latitude": -26.12,
+      "longitude": -45.619,
+      "all_date_candidates": 2,
+      "nearby_in_year": [
+        [
+          "6435",
+          "2002-06-30",
+          558.0,
+          "Madrepora oculata Linnaeus, 1758"
+        ]
+      ],
+      "strict_catalogue_numbers": [
+        "6435"
+      ]
+    },
+    "55": {
+      "printed_date": "13/07/02",
+      "depth_m": 430,
+      "latitude": -26.683333333333334,
+      "longitude": -46.46666666666667,
+      "all_date_candidates": 4,
+      "nearby_in_year": [],
+      "strict_catalogue_numbers": []
+    },
+    "57": {
+      "printed_date": "29/06/02",
+      "depth_m": 470,
+      "latitude": -27.266666666666666,
+      "longitude": -46.96666666666667,
+      "all_date_candidates": 2,
+      "nearby_in_year": [
+        [
+          "6755",
+          "2002-06-29",
+          470.0,
+          "Primnoidae"
+        ],
+        [
+          "6342",
+          "2002-06-29",
+          470.0,
+          "Caryophyllia berteriana Duchassaing, 1850"
+        ]
+      ],
+      "strict_catalogue_numbers": [
+        "6755",
+        "6342"
+      ]
+    },
+    "58": {
+      "printed_date": "—/08/02",
+      "depth_m": 530,
+      "latitude": -27.35,
+      "longitude": -47.42,
+      "all_date_candidates": 29,
+      "nearby_in_year": [
+        [
+          "6324",
+          "2002-07",
+          530.0,
+          "Paragorgia Milne Edwards, 1857"
+        ],
+        [
+          "6565",
+          "2002-07",
+          452.0,
+          "Plexauridae"
+        ],
+        [
+          "6572",
+          "2002-07",
+          452.0,
+          "Plexauridae"
+        ],
+        [
+          "6616",
+          "2002-07",
+          530.0,
+          "Paramuriceidae"
+        ],
+        [
+          "6430",
+          "2002-07",
+          530.0,
+          "Dendrophyllia alternata Pourtalès, 1880"
+        ],
+        [
+          "6446",
+          "2002-07",
+          530.0,
+          "Paragorgia Milne Edwards, 1857"
+        ],
+        [
+          "6608",
+          "2002-07",
+          530.0,
+          "Anthozoa"
+        ],
+        [
+          "6571",
+          "2002-07",
+          530.0,
+          "Paramuriceidae"
+        ],
+        [
+          "6421",
+          "2002-07",
+          530.0,
+          "Corallium Cuvier, 1798"
+        ],
+        [
+          "6450",
+          "2002-07",
+          530.0,
+          "Amphilaphis Wright & Studer, 1887"
+        ],
+        [
+          "6397",
+          "2002-07",
+          530.0,
+          "Dendrophyllia alternata Pourtalès, 1880"
+        ],
+        [
+          "7223",
+          "2002-07",
+          530.0,
+          "Isididae"
+        ],
+        [
+          "6999",
+          "2002-07",
+          530.0,
+          "Scleractinia"
+        ],
+        [
+          "6989",
+          "2002-07",
+          530.0,
+          "Primnoidae"
+        ]
+      ],
+      "strict_catalogue_numbers": []
+    },
+    "61": {
+      "printed_date": "14/09/02",
+      "depth_m": 400,
+      "latitude": -27.586333333333332,
+      "longitude": -47.178666666666665,
+      "all_date_candidates": 2,
+      "nearby_in_year": [],
+      "strict_catalogue_numbers": []
+    },
+    "67": {
+      "printed_date": "08/05/02",
+      "depth_m": 274,
+      "latitude": -28.939333333333334,
+      "longitude": -47.799,
+      "all_date_candidates": 1,
+      "nearby_in_year": [
+        [
+          "6418",
+          "2002-05-08",
+          274.0,
+          "Caryophyllia berteriana Duchassaing, 1850"
+        ]
+      ],
+      "strict_catalogue_numbers": [
+        "6418"
+      ]
+    },
+    "154": {
+      "printed_date": "01/07/02",
+      "depth_m": 484,
+      "latitude": -34.29,
+      "longitude": -51.64,
+      "all_date_candidates": 10,
+      "nearby_in_year": [
+        [
+          "6335",
+          "2002-07",
+          489.0,
+          "Lophelia pertusa (Linnaeus, 1758)"
+        ],
+        [
+          "6828",
+          "2002-07",
+          489.0,
+          "Lophelia pertusa (Linnaeus, 1758)"
+        ]
+      ],
+      "strict_catalogue_numbers": []
+    },
+    "168": {
+      "printed_date": "11/07/02",
+      "depth_m": 706,
+      "latitude": -34.6,
+      "longitude": -51.986,
+      "all_date_candidates": 0,
+      "nearby_in_year": [
+        [
+          "6451",
+          "2002-11-06",
+          706.0,
+          "Flabellum apertum Moseley, 1876"
+        ]
+      ],
+      "strict_catalogue_numbers": []
+    }
+  },
+  "association_screen": {
+    "mnrj_year": 529,
+    "programme": 136,
+    "programme_with_nonempty_remarks": 95,
+    "madrepora_lots_with_primnoella": [
+      "6435",
+      "6444"
+    ],
+    "detailed_lots": {
+      "6435": {
+        "key": 6581591589,
+        "catalogNumber": "6435",
+        "fieldNumber": "2002-06-30B",
+        "eventDate": "2002-06-30",
+        "scientificName": "Madrepora oculata Linnaeus, 1758",
+        "recordedBy": "Navio Vichialo",
+        "decimalLatitude": -26.122222,
+        "decimalLongitude": -45.620556,
+        "depth": 558.0,
+        "occurrenceRemarks": "Fragmentos sem tecido. Com Primnoella.",
+        "identifiedBy": "D. O. Pires",
+        "dateIdentified": "2005-09-23T00:00:00"
+      },
+      "6444": {
+        "key": 6581587320,
+        "catalogNumber": "6444",
+        "fieldNumber": "2002-09-15A",
+        "eventDate": "2002-09-15",
+        "scientificName": "Madrepora oculata Linnaeus, 1758",
+        "recordedBy": "Barco Sincomentarios",
+        "decimalLatitude": -28.2032,
+        "decimalLongitude": -46.969,
+        "depth": 490.0,
+        "occurrenceRemarks": "Vários fragmentos com tecido. Primnoella fixada.",
+        "identifiedBy": "D. O. Pires",
+        "dateIdentified": "2005-09-13T00:00:00"
+      },
+      "6437": {
+        "key": 6581591828,
+        "catalogNumber": "6437",
+        "fieldNumber": "2002-09-15",
+        "eventDate": "2002-09-15",
+        "scientificName": "Primnoella Gray, 1858",
+        "recordedBy": "Barco Sincomentarios",
+        "decimalLatitude": -28.205,
+        "decimalLongitude": -46.970556,
+        "depth": 460.0,
+        "occurrenceRemarks": null,
+        "identifiedBy": null,
+        "dateIdentified": null
+      },
+      "6442": {
+        "key": 6581587837,
+        "catalogNumber": "6442",
+        "fieldNumber": "2002-08-29B",
+        "eventDate": "2002-08-29",
+        "scientificName": "Thouarella Gray, 1870",
+        "recordedBy": "N. Oc. Mar Salada",
+        "decimalLatitude": -28.347667,
+        "decimalLongitude": -46.986167,
+        "depth": 768.0,
+        "occurrenceRemarks": "Pólipo de coral aderido a colônia.",
+        "identifiedBy": null,
+        "dateIdentified": null
+      },
+      "7469": {
+        "key": 6581587611,
+        "catalogNumber": "7469",
+        "fieldNumber": "2002-08-29B",
+        "eventDate": "2002-08-29",
+        "scientificName": "Caryophyllia antillarum Pourtalès, 1874",
+        "recordedBy": "N. Oc. Mar Salada",
+        "decimalLatitude": -28.347667,
+        "decimalLongitude": -46.986167,
+        "depth": 768.0,
+        "occurrenceRemarks": "Exemplar desmembrado do lote MNRJ 6442 (Thouarella sp.). Sem tecido.",
+        "identifiedBy": "S. D. Cairns",
+        "dateIdentified": "2007-05-30T00:00:00"
+      },
+      "6414": {
+        "key": 6581589863,
+        "catalogNumber": "6414",
+        "fieldNumber": "2002-08-29A",
+        "eventDate": "2002-08-29",
+        "scientificName": "Solenosmilia variabilis Duncan, 1873",
+        "recordedBy": "N. Oc. Mar Salada",
+        "decimalLatitude": -34.378889,
+        "decimalLongitude": -46.824444,
+        "depth": 768.0,
+        "occurrenceRemarks": "Fragmento sem tecido com zoanthideo fixado.",
+        "identifiedBy": "D. O. Pires",
+        "dateIdentified": "2005-09-20T00:00:00"
+      }
+    },
+    "cup_coral_range": {
+      "published_2012_southern_limit": -25.266666666666666,
+      "voucher_degrees_south": 3.0810003333333356,
+      "voucher_km_south_in_latitude": 342.59,
+      "older_report_2004_haul_25": {
+        "date": "1996-09-12",
+        "latitude": -31.29083333333333,
+        "longitude": -49.7055,
+        "depth_m": 145,
+        "km_farther_south_than_2012": 669.86
+      },
+      "regional_gbif": [
+        [
+          6581587611,
+          "7469",
+          -28.347667
+        ],
+        [
+          2520739319,
+          null,
+          -24.9
+        ]
+      ],
+      "country_gbif": [
+        [
+          6581587611,
+          "PROA",
+          -28.347667
+        ],
+        [
+          1321840154,
+          "St. Peter And St. Paul Rocks, Saddle NE",
+          null
+        ],
+        [
+          2520739319,
+          null,
+          -24.9
+        ]
+      ],
+      "regional_obis": [
+        [
+          "32",
+          "1962-01-25T12:00:00Z",
+          -24.9
+        ],
+        [
+          "Hexacorals_Fautin_059439",
+          null,
+          -24.8999996185
+        ]
+      ],
+      "accepted_aphia_id": 286727,
+      "registered_synonyms": [
+        "Caryophyllia antillarum"
+      ]
+    }
+  },
+  "compilation": {
+    "java_original": {
+      "museum_record": 6581588088,
+      "museum_count": 55,
+      "same_day_museum_cnidarian_lots": 15,
+      "same_position_depth_date_lots": [
+        "2384",
+        "2374",
+        "2387",
+        "2451",
+        "2430",
+        "2437",
+        "2397"
+      ],
+      "paper_station_number": 158,
+      "primary_1997_position": [
+        -24.383666666666667,
+        -44.40133333333333
+      ],
+      "survey_vs_original_km": 1111.95,
+      "survey_vs_current_museum_km": 1111.92,
+      "survey_depth_m": 180,
+      "bathymetry_at_survey": "-4756",
+      "bathymetry_at_museum": "-198",
+      "other_southernmost_station": 147,
+      "other_southernmost_latitude": -33.7,
+      "change_survey_southern_limit_km_latitude": 76.02
+    },
+    "printed_station_count_checks": {
+      "Cladocora debilis": {
+        "entry_count": 57,
+        "distinct_stations": 56,
+        "repeated_pairs": [
+          [
+            163,
+            159
+          ]
+        ],
+        "raw_sum": 1873,
+        "sum_counting_identical_pairs_once": 1714
+      },
+      "Lophelia pertusa": {
+        "entry_count": 22,
+        "distinct_stations": 21,
+        "repeated_pairs": [
+          [
+            169,
+            2
+          ]
+        ],
+        "raw_sum": 84,
+        "sum_counting_identical_pairs_once": 82
+      },
+      "Javania cailleti": {
+        "entry_count": 7,
+        "distinct_stations": 7,
+        "repeated_pairs": [],
+        "raw_sum": 12,
+        "sum_counting_identical_pairs_once": 12
+      }
+    },
+    "cladocora_75_specimens_station_36_or_136_separation_km": 1088.06
+  }
+}

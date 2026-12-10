@@ -1,0 +1,18 @@
+{
+ "objectId": 0,
+ "name": "Pixel",
+ "value": "498",
+ "location": {
+  "x": 3.9763333333333333,
+  "y": 36.351333333333336,
+  "spatialReference": {
+   "wkid": 4326,
+   "latestWkid": 4326
+  }
+ },
+ "properties": null,
+ "catalogItems": null,
+ "catalogItemVisibilities": [
+  
+ ]
+}

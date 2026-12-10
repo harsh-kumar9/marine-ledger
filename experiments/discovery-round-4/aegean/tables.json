@@ -1,0 +1,1344 @@
+{
+  "events": [
+    {
+      "code": "97HF2",
+      "year": 1997,
+      "month": "September",
+      "depth": 1374,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "33"
+      ],
+      "nominal": "HF2"
+    },
+    {
+      "code": "94H3",
+      "year": 1994,
+      "month": "December",
+      "depth": 1336,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "14"
+      ],
+      "nominal": "H3"
+    },
+    {
+      "code": "97HF3",
+      "year": 1997,
+      "month": "September",
+      "depth": 1349,
+      "dms": [
+        "32",
+        "57",
+        "34",
+        "34"
+      ],
+      "nominal": "HF3"
+    },
+    {
+      "code": "94H4",
+      "year": 1994,
+      "month": "December",
+      "depth": 1290,
+      "dms": [
+        "32",
+        "28",
+        "34",
+        "16"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "97HF4",
+      "year": 1997,
+      "month": "September",
+      "depth": 1389,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "33"
+      ],
+      "nominal": "HF4"
+    },
+    {
+      "code": "94H5",
+      "year": 1994,
+      "month": "December",
+      "depth": 1374,
+      "dms": [
+        "32",
+        "32",
+        "34",
+        "07"
+      ],
+      "nominal": "H5"
+    },
+    {
+      "code": "97HF6",
+      "year": 1997,
+      "month": "September",
+      "depth": 1434,
+      "dms": [
+        "32",
+        "00",
+        "34",
+        "30"
+      ],
+      "nominal": "HF6"
+    },
+    {
+      "code": "94H6",
+      "year": 1994,
+      "month": "December",
+      "depth": 1456,
+      "dms": [
+        "32",
+        "36",
+        "34",
+        "02"
+      ],
+      "nominal": "H6"
+    },
+    {
+      "code": "97HF7",
+      "year": 1997,
+      "month": "September",
+      "depth": 1227,
+      "dms": [
+        "32",
+        "57",
+        "34",
+        "40"
+      ],
+      "nominal": "HF7"
+    },
+    {
+      "code": "94H7",
+      "year": 1994,
+      "month": "December",
+      "depth": 1482,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "04"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "97HF8",
+      "year": 1997,
+      "month": "September",
+      "depth": 1313,
+      "dms": [
+        "32",
+        "86",
+        "34",
+        "36"
+      ],
+      "nominal": "HF8"
+    },
+    {
+      "code": "94H15",
+      "year": 1994,
+      "month": "December",
+      "depth": 1439,
+      "dms": [
+        "32",
+        "42",
+        "34",
+        "11"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "97HF9",
+      "year": 1997,
+      "month": "September",
+      "depth": 1439,
+      "dms": [
+        "32",
+        "1",
+        "34",
+        "28"
+      ],
+      "nominal": "HF9"
+    },
+    {
+      "code": "94H16",
+      "year": 1994,
+      "month": "December",
+      "depth": 1403,
+      "dms": [
+        "32",
+        "39",
+        "34",
+        "16"
+      ],
+      "nominal": "H16"
+    },
+    {
+      "code": "97H7",
+      "year": 1997,
+      "month": "September",
+      "depth": 1493,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "3"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "94H19",
+      "year": 1994,
+      "month": "December",
+      "depth": 1390,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "06"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "97H1",
+      "year": 1997,
+      "month": "September",
+      "depth": 1467,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "10"
+      ],
+      "nominal": "H1"
+    },
+    {
+      "code": "95A1",
+      "year": 1995,
+      "month": "January",
+      "depth": 1437,
+      "dms": [
+        "32",
+        "47",
+        "34",
+        "20"
+      ],
+      "nominal": "A1"
+    },
+    {
+      "code": "97H14",
+      "year": 1997,
+      "month": "September",
+      "depth": 1415,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "13"
+      ],
+      "nominal": "H14"
+    },
+    {
+      "code": "95A2",
+      "year": 1995,
+      "month": "January",
+      "depth": 1454,
+      "dms": [
+        "32",
+        "51",
+        "34",
+        "20"
+      ],
+      "nominal": "A2"
+    },
+    {
+      "code": "97H19",
+      "year": 1997,
+      "month": "September",
+      "depth": 1421,
+      "dms": [
+        "32",
+        "33",
+        "34",
+        "4"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "95A3",
+      "year": 1995,
+      "month": "January",
+      "depth": 1487,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "18"
+      ],
+      "nominal": "A3"
+    },
+    {
+      "code": "97H21",
+      "year": 1997,
+      "month": "September",
+      "depth": 1272,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "17"
+      ],
+      "nominal": "H21"
+    },
+    {
+      "code": "95A4",
+      "year": 1995,
+      "month": "January",
+      "depth": 1503,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "17"
+      ],
+      "nominal": "A4"
+    },
+    {
+      "code": "97H51",
+      "year": 1997,
+      "month": "September",
+      "depth": 1362,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "4"
+      ],
+      "nominal": "H51"
+    },
+    {
+      "code": "95A5",
+      "year": 1995,
+      "month": "January",
+      "depth": 1533,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "14"
+      ],
+      "nominal": "A5"
+    },
+    {
+      "code": "97H52",
+      "year": 1997,
+      "month": "September",
+      "depth": 1269,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "19"
+      ],
+      "nominal": "H52"
+    },
+    {
+      "code": "95A6",
+      "year": 1995,
+      "month": "January",
+      "depth": 1558,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "10"
+      ],
+      "nominal": "A6"
+    },
+    {
+      "code": "98H4",
+      "year": 1998,
+      "month": "November",
+      "depth": 1296,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "15"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "95A7",
+      "year": 1995,
+      "month": "January",
+      "depth": 1012,
+      "dms": [
+        "32",
+        "45",
+        "34",
+        "36"
+      ],
+      "nominal": "A7"
+    },
+    {
+      "code": "98H7",
+      "year": 1998,
+      "month": "November",
+      "depth": 1500,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "2"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "95HF1",
+      "year": 1995,
+      "month": "September",
+      "depth": 1362,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "34"
+      ],
+      "nominal": "HF1"
+    },
+    {
+      "code": "98H15",
+      "year": 1998,
+      "month": "November",
+      "depth": 1243,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "13"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "95HF2",
+      "year": 1995,
+      "month": "November",
+      "depth": 1337,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "35"
+      ],
+      "nominal": "HF2"
+    },
+    {
+      "code": "98H19",
+      "year": 1998,
+      "month": "November",
+      "depth": 1462,
+      "dms": [
+        "32",
+        "33",
+        "34",
+        "3"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "95HF3",
+      "year": 1995,
+      "month": "September",
+      "depth": 1311,
+      "dms": [
+        "32",
+        "57",
+        "34",
+        "37"
+      ],
+      "nominal": "HF3"
+    },
+    {
+      "code": "98H20",
+      "year": 1998,
+      "month": "November",
+      "depth": 1344,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "3"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "95HF4",
+      "year": 1995,
+      "month": "September",
+      "depth": 1384,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "33"
+      ],
+      "nominal": "HF4"
+    },
+    {
+      "code": "98H21",
+      "year": 1998,
+      "month": "November",
+      "depth": 1276,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "15"
+      ],
+      "nominal": "H21"
+    },
+    {
+      "code": "95HF5",
+      "year": 1995,
+      "month": "November",
+      "depth": 1456,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "28"
+      ],
+      "nominal": "HF5"
+    },
+    {
+      "code": "98H22",
+      "year": 1998,
+      "month": "November",
+      "depth": 1450,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "2"
+      ],
+      "nominal": "H22"
+    },
+    {
+      "code": "95HF6",
+      "year": 1995,
+      "month": "September",
+      "depth": 1433,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "30"
+      ],
+      "nominal": "HF6"
+    },
+    {
+      "code": "98H23",
+      "year": 1998,
+      "month": "November",
+      "depth": 1389,
+      "dms": [
+        "32",
+        "28",
+        "34",
+        "2"
+      ],
+      "nominal": "H23"
+    },
+    {
+      "code": "95HF7",
+      "year": 1995,
+      "month": "September",
+      "depth": 1175,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "41"
+      ],
+      "nominal": "HF7"
+    },
+    {
+      "code": "98H24",
+      "year": 1998,
+      "month": "November",
+      "depth": 1391,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "3"
+      ],
+      "nominal": "H24"
+    },
+    {
+      "code": "95HF8",
+      "year": 1995,
+      "month": "November",
+      "depth": 1345,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "35"
+      ],
+      "nominal": "HF8"
+    },
+    {
+      "code": "98H25",
+      "year": 1998,
+      "month": "November",
+      "depth": 1351,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "6"
+      ],
+      "nominal": "H25"
+    },
+    {
+      "code": "95HF9",
+      "year": 1995,
+      "month": "November",
+      "depth": 1471,
+      "dms": [
+        "33",
+        "01",
+        "34",
+        "28"
+      ],
+      "nominal": "HF9"
+    },
+    {
+      "code": "98H26",
+      "year": 1998,
+      "month": "November",
+      "depth": 1277,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "16"
+      ],
+      "nominal": "H26"
+    },
+    {
+      "code": "95HA",
+      "year": 1995,
+      "month": "November",
+      "depth": 1350,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "11"
+      ],
+      "nominal": "HA"
+    },
+    {
+      "code": "98H27",
+      "year": 1998,
+      "month": "November",
+      "depth": 1251,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "19"
+      ],
+      "nominal": "H27"
+    },
+    {
+      "code": "95H4",
+      "year": 1995,
+      "month": "November",
+      "depth": 1300,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "15"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "98H28",
+      "year": 1998,
+      "month": "November",
+      "depth": 1319,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "5"
+      ],
+      "nominal": "H28"
+    },
+    {
+      "code": "95H7",
+      "year": 1995,
+      "month": "November",
+      "depth": 1480,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "11"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "99A1",
+      "year": 1999,
+      "month": "November",
+      "depth": 1413,
+      "dms": [
+        "32",
+        "47",
+        "34",
+        "21"
+      ],
+      "nominal": "A1"
+    },
+    {
+      "code": "95H13",
+      "year": 1995,
+      "month": "November",
+      "depth": 1485,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "11"
+      ],
+      "nominal": "H13"
+    },
+    {
+      "code": "99A3",
+      "year": 1999,
+      "month": "November",
+      "depth": 1484,
+      "dms": [
+        "32",
+        "51",
+        "34",
+        "17"
+      ],
+      "nominal": "A3"
+    },
+    {
+      "code": "95H14",
+      "year": 1995,
+      "month": "November",
+      "depth": 1400,
+      "dms": [
+        "32",
+        "38",
+        "34",
+        "15"
+      ],
+      "nominal": "H14"
+    },
+    {
+      "code": "99A4",
+      "year": 1999,
+      "month": "November",
+      "depth": 1486,
+      "dms": [
+        "32",
+        "51",
+        "34",
+        "16"
+      ],
+      "nominal": "A4"
+    },
+    {
+      "code": "95H15",
+      "year": 1995,
+      "month": "November",
+      "depth": 1450,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "14"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "99A5",
+      "year": 1999,
+      "month": "November",
+      "depth": 1509,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "15"
+      ],
+      "nominal": "A5"
+    },
+    {
+      "code": "95H19",
+      "year": 1995,
+      "month": "November",
+      "depth": 1400,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "7"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "99A6",
+      "year": 1999,
+      "month": "November",
+      "depth": 1522,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "13"
+      ],
+      "nominal": "A6"
+    },
+    {
+      "code": "95H20",
+      "year": 1995,
+      "month": "November",
+      "depth": 1279,
+      "dms": [
+        "32",
+        "32",
+        "34",
+        "18"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "99A7",
+      "year": 1999,
+      "month": "November",
+      "depth": 1557,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "10"
+      ],
+      "nominal": "A7"
+    },
+    {
+      "code": "95700",
+      "year": 1995,
+      "month": "November",
+      "depth": 734,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "40"
+      ],
+      "nominal": "700"
+    },
+    {
+      "code": "99H4",
+      "year": 1999,
+      "month": "November",
+      "depth": 1296,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "17"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "96A1",
+      "year": 1996,
+      "month": "September",
+      "depth": 1427,
+      "dms": [
+        "32",
+        "46",
+        "34",
+        "20"
+      ],
+      "nominal": "A1"
+    },
+    {
+      "code": "99H7",
+      "year": 1999,
+      "month": "November",
+      "depth": 1485,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "3"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "96A2",
+      "year": 1996,
+      "month": "September",
+      "depth": 1453,
+      "dms": [
+        "32",
+        "54",
+        "34",
+        "22"
+      ],
+      "nominal": "A2"
+    },
+    {
+      "code": "99H15",
+      "year": 1999,
+      "month": "November",
+      "depth": 1448,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "13"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "96A3",
+      "year": 1996,
+      "month": "September",
+      "depth": 1471,
+      "dms": [
+        "32",
+        "50",
+        "34",
+        "17"
+      ],
+      "nominal": "A3"
+    },
+    {
+      "code": "99H19",
+      "year": 1999,
+      "month": "November",
+      "depth": 1421,
+      "dms": [
+        "32",
+        "33",
+        "34",
+        "4"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "96A4",
+      "year": 1996,
+      "month": "September",
+      "depth": 1501,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "17"
+      ],
+      "nominal": "A4"
+    },
+    {
+      "code": "99H20",
+      "year": 1999,
+      "month": "November",
+      "depth": 1394,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "5"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "96A5",
+      "year": 1996,
+      "month": "September",
+      "depth": 1518,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "14"
+      ],
+      "nominal": "A5"
+    },
+    {
+      "code": "99H21",
+      "year": 1999,
+      "month": "November",
+      "depth": 1284,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "16"
+      ],
+      "nominal": "H21"
+    },
+    {
+      "code": "96A6",
+      "year": 1996,
+      "month": "September",
+      "depth": 1528,
+      "dms": [
+        "32",
+        "54",
+        "34",
+        "15"
+      ],
+      "nominal": "A6"
+    },
+    {
+      "code": "99H23",
+      "year": 1999,
+      "month": "November",
+      "depth": 1412,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "58"
+      ],
+      "nominal": "H23"
+    },
+    {
+      "code": "96HA",
+      "year": 1996,
+      "month": "October",
+      "depth": 1365,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "12"
+      ],
+      "nominal": "HA"
+    },
+    {
+      "code": "99H24",
+      "year": 1999,
+      "month": "November",
+      "depth": 1398,
+      "dms": [
+        "32",
+        "28",
+        "34",
+        "4"
+      ],
+      "nominal": "H24"
+    },
+    {
+      "code": "96H4",
+      "year": 1996,
+      "month": "October",
+      "depth": 1292,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "17"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "99H25",
+      "year": 1999,
+      "month": "November",
+      "depth": 1344,
+      "dms": [
+        "32",
+        "26",
+        "34",
+        "4"
+      ],
+      "nominal": "H25"
+    },
+    {
+      "code": "96H6",
+      "year": 1996,
+      "month": "October",
+      "depth": 1505,
+      "dms": [
+        "32",
+        "39",
+        "34",
+        "02"
+      ],
+      "nominal": "H6"
+    },
+    {
+      "code": "99H26",
+      "year": 1999,
+      "month": "November",
+      "depth": 1272,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "18"
+      ],
+      "nominal": "H26"
+    },
+    {
+      "code": "96H14",
+      "year": 1996,
+      "month": "October",
+      "depth": 1397,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "11"
+      ],
+      "nominal": "H14"
+    },
+    {
+      "code": "99H27",
+      "year": 1999,
+      "month": "November",
+      "depth": 1260,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "18"
+      ],
+      "nominal": "H27"
+    },
+    {
+      "code": "96H20",
+      "year": 1996,
+      "month": "October",
+      "depth": 1374,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "06"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "99H28",
+      "year": 1999,
+      "month": "November",
+      "depth": 1330,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "5"
+      ],
+      "nominal": "H28"
+    },
+    {
+      "code": "97HF1",
+      "year": 1997,
+      "month": "September",
+      "depth": 1299,
+      "dms": [
+        "32",
+        "58",
+        "34",
+        "37"
+      ],
+      "nominal": "HF1"
+    },
+    {
+      "code": "99H29",
+      "year": 1999,
+      "month": "November",
+      "depth": 1353,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "2"
+      ],
+      "nominal": "H29"
+    }
+  ],
+  "kelliella": {
+    "94H4": 3,
+    "94H5": 7,
+    "94H15": 5,
+    "94H16": 2,
+    "94H19": 5,
+    "94A1": 1,
+    "94A2": 1,
+    "94A5": 12,
+    "94A6": 1,
+    "95A1": 1,
+    "95A2": 1,
+    "95A6": 1,
+    "95HF1": 10,
+    "95HF2": 4,
+    "95HF3": 6,
+    "95HF4": 2,
+    "95HF6": 3,
+    "95HF7": 3,
+    "95HF8": 11,
+    "95HF9": 2,
+    "95HA": 8,
+    "95H4": 10,
+    "95H7": 5,
+    "95H13": 7,
+    "95H14": 4,
+    "95H15": 7,
+    "95H19": 11,
+    "95H20": 1,
+    "95700": 66,
+    "96A1": 7,
+    "96A2": 1,
+    "96A3": 2,
+    "96A4": 1,
+    "96A5": 1,
+    "96A6": 1,
+    "96HA": 13,
+    "96H4": 14,
+    "96H6": 8,
+    "96H14": 3,
+    "96H20": 8,
+    "97H7": 9,
+    "97H13": 1,
+    "97H14": 6,
+    "97H21": 7,
+    "97HF1": 22,
+    "97HF2": 3,
+    "97HF3": 9,
+    "97HF4": 3,
+    "97HF6": 2,
+    "97HF7": 3,
+    "97HF8": 16,
+    "98H4": 5,
+    "98H7": 3,
+    "98H15": 7,
+    "98H19": 3,
+    "98H20": 6,
+    "98H21": 6,
+    "98H22": 4,
+    "98H23": 7,
+    "98H24": 6,
+    "98H25": 8,
+    "98H26": 7,
+    "98H27": 6,
+    "98H28": 4,
+    "99A3": 1,
+    "99A6": 112,
+    "99A7": 1,
+    "99H4": 3,
+    "99H7": 2,
+    "99H15": 2,
+    "99H19": 5,
+    "99H20": 6,
+    "99H21": 8,
+    "99H23": 2,
+    "99H26": 3,
+    "99H27": 3,
+    "99H29": 2
+  },
+  "cardiomya": {
+    "94H5": 7,
+    "94H6": 3,
+    "94H15": 6,
+    "94H16": 15,
+    "94H19": 3,
+    "94A1": 3,
+    "94A4": 6,
+    "94A5": 3,
+    "94A6": 5,
+    "95A1": 3,
+    "95A4": 6,
+    "95A6": 6,
+    "95HF1": 3,
+    "95HF2": 3,
+    "95HF3": 1,
+    "95HF4": 2,
+    "95HF6": 1,
+    "95HF7": 1,
+    "95HF8": 9,
+    "95HF9": 3,
+    "95HA": 4,
+    "95H4": 6,
+    "95H13": 3,
+    "95H15": 4,
+    "95H19": 10,
+    "95H20": 5,
+    "96A1": 3,
+    "96A2": 3,
+    "96A3": 2,
+    "96A4": 4,
+    "96A5": 5,
+    "96A6": 3,
+    "96HA": 1,
+    "96H4": 9,
+    "96H6": 12,
+    "96H14": 5,
+    "96H20": 7,
+    "97H7": 10,
+    "97H13": 3,
+    "97H14": 1,
+    "97H19": 3,
+    "97H21": 4,
+    "97H51": 3,
+    "97H52": 6,
+    "97HF2": 2,
+    "97HF6": 1,
+    "97HF7": 2,
+    "97HF8": 3,
+    "97HF9": 2,
+    "98H4": 3,
+    "98H15": 35,
+    "98H19": 7,
+    "98H20": 1,
+    "98H22": 2,
+    "98H23": 5,
+    "98H24": 2,
+    "98H26": 3,
+    "98H27": 6,
+    "98H28": 3,
+    "99A1": 6,
+    "99A3": 1,
+    "99A4": 12,
+    "99A5": 7,
+    "99A6": 2,
+    "99A7": 6,
+    "99H4": 8,
+    "99H7": 19,
+    "99H15": 19,
+    "99H19": 17,
+    "99H20": 22,
+    "99H21": 2,
+    "99H23": 12,
+    "99H24": 6,
+    "99H25": 6,
+    "99H27": 8,
+    "99H29": 2
+  }
+}

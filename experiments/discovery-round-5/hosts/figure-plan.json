@@ -1,0 +1,8 @@
+{
+  "status": "Exploratory digitization planned after reading both papers and inspecting the plate. This is not the original frozen host hypothesis.",
+  "question": "Does the paired drawing independently display the ordered change described in the 1988 text, and how large is the apparent size change in the figured animal?",
+  "unit": "One snail in Figure 2C of Page and Willan (1988), not six snails",
+  "inclusion": "All six middle lateral teeth in all three depicted rows, read left to right within row. Use only clearly illustrated blade denticulation, calling it present or absent, not a count. Do not impute unfigured rows.",
+  "measure": "Digitize the center of the lowermost extremity of each tooth and tip of the main apical hook in the source PDF scan rendered with pdftoppm, single page 3, scale-to 2300. Compute the straight-line distance in pixels between those points. Report the ratio of the mean two posterior-row chords to the mean two anterior-row chords. This two-dimensional drawing metric is not a calibrated three-dimensional measurement, and it need not match the original authors' maximum-tooth-length statistic.",
+  "sensitivity": "Move each picked endpoint up to three pixels in either axis, conservatively propagate the corresponding maximum distance errors through the ratio. This bounds endpoint choice only, not orientation, selection or illustration errors."
+}

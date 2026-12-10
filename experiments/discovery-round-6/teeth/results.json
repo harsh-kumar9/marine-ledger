@@ -1,0 +1,110 @@
+{
+  "consistent_arms": [
+    "alginate and lettuce",
+    "alginate and kelp",
+    "alginate and eelgrass",
+    "fresh lettuce"
+  ],
+  "non_diatom_columns": [
+    "BB",
+    "PP",
+    "BP",
+    "PB"
+  ],
+  "non_diatom_source_totals": {
+    "False Bay L. vincta": [
+      0,
+      21,
+      17,
+      0
+    ],
+    "Pile Point L. vincta": [
+      0,
+      39,
+      1,
+      0
+    ],
+    "False Bay L. variegata": [
+      27,
+      0,
+      10,
+      0
+    ]
+  },
+  "four_diet_total_vincta": 78,
+  "fraction_changing_by_site": [
+    0.4473684210526316,
+    0.025
+  ],
+  "both_sites_initially_blunt_vincta_switched": [
+    18,
+    18
+  ],
+  "both_sites_initially_pointed_vincta_switched": [
+    0,
+    60
+  ],
+  "false_bay_starting_blunt_switch_counts": {
+    "vincta": [
+      17,
+      17
+    ],
+    "variegata": [
+      10,
+      37
+    ]
+  },
+  "cage_checks_per_diet_min_max_and_allocations": {
+    "alginate and lettuce": [
+      3,
+      5,
+      45
+    ],
+    "alginate and kelp": [
+      2,
+      5,
+      120
+    ],
+    "alginate and eelgrass": [
+      2,
+      4,
+      45
+    ],
+    "fresh lettuce": [
+      0,
+      3,
+      210
+    ]
+  },
+  "discordant_initially_blunt_cage_pairs_vincta_switches_min_max": [
+    7,
+    17
+  ],
+  "discordant_initially_blunt_cage_pairs_variegata_only_max": 0,
+  "possible_stable_variegata_cage_sets_per_treatment": [
+    45,
+    120,
+    45,
+    210
+  ],
+  "diatom_false_bay_vincta_counts": {
+    "implied_by_study_total": 9,
+    "sum_of_plotted_bars": 11,
+    "stated_baseline_total": 8,
+    "count_repeatedly_changing_in_prose": 2
+  },
+  "reported_multiple_switches_diatoms": {
+    "vincta": 2,
+    "variegata": 2
+  },
+  "australian_large_shell_mm": 15.9,
+  "australian_large_teeth_per_half_row": 62,
+  "aureum_observed_bounds_and_excess": [
+    30,
+    34,
+    28
+  ],
+  "nearest_reference": "E. sordidum",
+  "nearest_reference_size_mm": 16.0,
+  "nearest_reference_count_difference": 3
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-26",
+  "license_2018": "© Paolo G. Albano, Sara-Maria Schnedl, Anita Eschner. CC BY 4.0. Colour images and label crops are selections from their article; contact sheet assembled from separate panels. Sturany scans are from BHL.",
+  "sources": [
+    {
+      "title": "Albano, Schnedl and Eschner 2018, illustrated type inventory",
+      "doi": "https://doi.org/10.3897/zse.94.20116",
+      "xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6225989/fullTextXML",
+      "pdf": "https://www.vliz.be/imisdocs/publications/309915.pdf",
+      "pdf_sha256": "299e2ab8b9aca838e0c4093be005a82036521eda2496ceee054150ff00d05240",
+      "extracts": "fig* files and label-contact-sheet.jpg; see captions for panel roles. Raster widths are taken after pdftoppm. Original PDF contains figures 4, 8 and 14 at PDF pages 9, 15 and 24."
+    },
+    {
+      "title": "Sturany 1896 station table p. 6",
+      "url": "https://www.biodiversitylibrary.org/page/32372965",
+      "file": "../../pola-audit/sources/32372965.jp2",
+      "sha256": "73bbed752f6f0a5bf21e233449b68b836896631e84aa970f02ce6382bf4007f7"
+    },
+    {
+      "title": "Sturany 1896 diagnostic account and dimensions pp. 10–11 and 15",
+      "page_urls": [
+        "https://www.biodiversitylibrary.org/page/32372961",
+        "https://www.biodiversitylibrary.org/page/32372960",
+        "https://www.biodiversitylibrary.org/page/32372956"
+      ],
+      "file_sha256": {
+        "../../station-extraction/sources/32372961.jp2": "69a1b3cce8ee66359bd5a86e2727cef7fa93ae9534b63fc986ce0167b82bb669",
+        "../../station-extraction/sources/32372960.jp2": "211f223f22773a61cce925e5a098567551b8df7fdbd23bb8da6f490b89d7d78f",
+        "../../station-extraction/sources/32372956.jp2": "682ab7f52e65e1160974e7fc9987728b32c39d02a5133562822221085e70f54a"
+      }
+    },
+    {
+      "title": "Sturany 1896 plates I and II, panel crops",
+      "urls": [
+        "https://www.biodiversitylibrary.org/page/32372922",
+        "https://www.biodiversitylibrary.org/page/32372924"
+      ],
+      "jp2_sha256": {
+        "49": "1485300f579ee8cd77e44312c33f3680379b8af75915d44d8a553f23ceeeda56",
+        "51": "b3fc02afc28e03b9c030850cea1d0d972e1e27fedf1bb79f492803c607eec7a9"
+      },
+      "legend": "https://www.biodiversitylibrary.org/page/32372921"
+    },
+    {
+      "title": "Getty TGN record 7010869 for Cerigo / Kíthira",
+      "url": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=7010869"
+    },
+    {
+      "title": "Public NHMW DIVINA mollusc search, separate POSTs using searchtext and collections[]=15",
+      "url": "https://divina.nhm.at/search",
+      "terms": [
+        "13014",
+        "13015",
+        "pseudacanthodes",
+        "Lyonsia",
+        "Helix"
+      ]
+    },
+    {
+      "title": "Bibliographic priority checks, supplemented by targeted web searches described in audit.json",
+      "urls": [
+        "https://api.crossref.org/works/10.3897/zse.94.20116",
+        "https://api.openalex.org/works?filter=cites:W2782386272&select=id,display_name,doi&per_page=100"
+      ]
+    }
+  ],
+  "snapshot_sha256": {
+    "fig11-B.png": "64e8d9c81a4419ecda513d06767ba60eec2af283292f3e0eca870ec3e48ff56c",
+    "fig12-B.png": "8c8b6f431642c253c04245a8c703326474dd20de22952be4e850bc2768ec79b5",
+    "fig14-B-label.png": "e82428ae84b642aa83760a5e319378d524a4be82731a0dfa3d97eaaa0b76df1c",
+    "fig14-C.png": "ea6d49aa540b7697c6601647512e67f8b61516f14776dfc6aabc7b9a0ae8bdd0",
+    "fig14-E.png": "be2f5e394a6d8ef4da47c983546fc560193acf03a63621ebccf38631e4d03eed",
+    "fig4-panels.jpg": "81d7c8555282083a53ae442bfc1ae9b3b33e2edfdcba558214bca783b1771e2e",
+    "fig5-B.png": "451ac3169459119fd86df3e4ec4d987dc7ec46d317df58219ac4dcf6c1536d7d",
+    "fig7-B.png": "df4023fd3f61f6fd99f502e6b61b4e06bb5df5eac626aee1a500a1cbfef62181",
+    "fig8-L.png": "1f7f23a61afc7712f78459c91aaa5c7cb51437be8bb4f61cf7ca953611a44d89",
+    "fig8-Q.png": "1e5155e98e73602630ba193e534877ba2d65942bc7d27c366422f746a3379347",
+    "fig8-V-label.png": "d9792f8e9289cca0bca4832df8d2bb01246b71a0c9c4b4ce7e76d8c52de7f462",
+    "label-contact-sheet.jpg": "a56956d1fccf2ee555496c520b9ae86ced29dd94e61b83cf52fb860502a12c53",
+    "ml-type-div-13014.html.gz": "3c6ebf4be0f212cfcd0caf21f9eaa4a8445d23ecbadb5f06a038b5382045f36c",
+    "ml-type-div-13015.html.gz": "f3a49e6b6c5fe390283fa6dd6a6f2aa5647be2268de140e08f93400b3f1f22d7",
+    "ml-type-div-Helix.html.gz": "8eb633831b9791487dfbc61499d483f7fbefdb92618f61fae7adca83f88dab27",
+    "ml-type-div-Lyonsia.html.gz": "b348dbf8ea9246163a1e0a25876425c989bdcc1d77b9009319d529b68975b095",
+    "ml-type-div-pseudacanthodes.html.gz": "07f681e8772b24621f4da4adf0a4d878178108898fe557aa1c52e8af4faa9efe",
+    "ml-type-getty.html.gz": "0ad3c9c1be397dad8d7bf717bfeea42d3a4977f3d97959f8417d5ca9890dc341",
+    "ml-type-vienna-citers.json.gz": "485fe1c01cc352f735578daad69e536dd74328bdd1c290f5885ac7559cbba4a7",
+    "ml-type-vienna-crossref.json.gz": "7939501f2788d6bf204997f20e88f0e85308bab6d0f214851d2e8caa2354dc2f",
+    "plate-I-6.png": "ca9edd8b0b10877bb0a5bb8a376e3dd5c7834eb7382d8169c0225bad08b3b9a5",
+    "plate-II-40-43.png": "59b3ab0c8861dd408b4379ab6482661536179417027929f720809ffa6362e6b8",
+    "sturany-p10-measurements.png": "bda51173971f447b783e501dd09f4cc1977112a36af5d0275fadcb0fcb0f1128",
+    "sturany-p6-st199.png": "688cd971f251a46436903fcab00cf30e19cb78b2d8c2d34e2d2a57ab4850f4eb",
+    "vienna-pola-types.xml.gz": "9d34e121d7b553a40fb6b29140042393e2b0e263f568d531c04524050c7a8b92"
+  }
+}

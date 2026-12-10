@@ -1,0 +1,4 @@
+{
+ "reason": "Explicit disagreement over gear at station 61 motivated an independent comparison across the complete set of eligible records.",
+ "rule": "Extract every 2009 Table I station explicitly attributed to Bastos 2004. Include event dates as printed, flag incomplete dates/ranges. Compare all on-date occurrences in MNRJ Cnidaria to published locations, depths, and station taxon lists and cross-check the vessel gear against the contemporaneous fleet report. Distinguish direct catch records, cross-sourced fields, unresolved matches and gear conflicts. Avoid correcting species identification by analogy."
+}

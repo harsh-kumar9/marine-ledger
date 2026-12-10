@@ -1,0 +1,33 @@
+{
+  "source": "https://www.scielo.br/j/isz/a/7FrR8w4FJSnkyqD9vJNLmZb/?format=pdf",
+  "table": "Table I (pp. 225\u2013227) and Table II (p. 228)",
+  "unresolved_Caryophyllia_sp_counts": {
+    "19": 4,
+    "33": 1,
+    "46": 1,
+    "57": 1
+  },
+  "berteriana_counts": {
+    "61": 1,
+    "67": 1,
+    "70": 1,
+    "71": 1,
+    "97": 1,
+    "99": 1,
+    "115": 4
+  },
+  "station57": {
+    "station": 57,
+    "south_dmm": [
+      27,
+      16
+    ],
+    "west_dmm": [
+      46,
+      58
+    ],
+    "depth_m": 470,
+    "date": "2002-06-29",
+    "cited_source": "Bastos, 2004"
+  }
+}

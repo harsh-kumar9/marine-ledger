@@ -1,0 +1,5850 @@
+[
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "9756cb45-0a31-5f98-bb9f-bdcf1c1ab419",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2021,
+      "date": 737909,
+      "depth_m": 129.8,
+      "star": true,
+      "all_hake": 404.512,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "000c3a9a-904f-5578-8424-e8dc583b93b0",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2023,
+      "date": 738649,
+      "depth_m": 177.0,
+      "star": false,
+      "all_hake": 2048.6839999999997,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "b8e21017-6d32-59e3-9e68-4754fc5c53d1",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2020,
+      "date": 737684,
+      "depth_m": 86.0,
+      "star": true,
+      "all_hake": 3309.718,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "016b7fba-51b2-5f7f-a1d2-276d089108a8",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2019,
+      "date": 737328,
+      "depth_m": 85.3,
+      "star": false,
+      "all_hake": 834.587,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "1e6efcbc-8146-5ac9-bb6b-d1e8920246b3",
+      "port": "L'Ametlla de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2019,
+      "date": 737075,
+      "depth_m": 134.2,
+      "star": true,
+      "all_hake": 856.473,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "7e1b7f35-2365-55b0-bd27-80df99abbdaf",
+      "port": "L'Ametlla de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2019,
+      "date": 737144,
+      "depth_m": 113.2,
+      "star": false,
+      "all_hake": 292.665,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "2ad38e57-02f4-5320-a679-8e5ba247176f",
+      "port": "L'Ametlla de Mar",
+      "stratum": "OTB Coastal Delta shelf",
+      "season": 0,
+      "year": 2023,
+      "date": 738552,
+      "depth_m": 24.3,
+      "star": true,
+      "all_hake": 10.742,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "dc3e128e-a2a8-57d9-9ba6-22ce342ab9ab",
+      "port": "L'Ametlla de Mar",
+      "stratum": "OTB Coastal Delta shelf",
+      "season": 0,
+      "year": 2021,
+      "date": 737839,
+      "depth_m": 23.5,
+      "star": false,
+      "all_hake": 5.824,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "45474ada-8529-5dfc-852e-2d5807ee64a6",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 2,
+      "year": 2021,
+      "date": 737985,
+      "depth_m": 409.9,
+      "star": true,
+      "all_hake": 73.364,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "70c00b09-3aba-50ce-927c-66dba8a2e913",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 2,
+      "year": 2022,
+      "date": 738348,
+      "depth_m": 424.8,
+      "star": false,
+      "all_hake": 60.526,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "03acb0be-8481-50f0-a826-187c29563146",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2022,
+      "date": 738209,
+      "depth_m": 175.9,
+      "star": true,
+      "all_hake": 1333.024,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "a33c5957-dd39-560b-8446-d8fab0505488",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2021,
+      "date": 737809,
+      "depth_m": 147.7,
+      "star": false,
+      "all_hake": 311.769,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "b5827713-557e-5bbb-b17f-d4b201158811",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2020,
+      "date": 737439,
+      "depth_m": 133.3,
+      "star": true,
+      "all_hake": 4463.849,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "8177c89a-85cc-5919-b664-88a2e6278844",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2019,
+      "date": 737109,
+      "depth_m": 124.5,
+      "star": false,
+      "all_hake": 579.252,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "91fc0838-8664-58c7-bbee-2e97c08e944c",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2020,
+      "date": 737776,
+      "depth_m": 108.4,
+      "star": true,
+      "all_hake": 158.332,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "4405568d-a28d-5682-b6f1-c33a7eb5f818",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2023,
+      "date": 738831,
+      "depth_m": 110.9,
+      "star": false,
+      "all_hake": 1162.973,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "c43655d6-50b1-5ccd-b7ce-b609cf7bedb0",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2021,
+      "date": 738146,
+      "depth_m": 107.1,
+      "star": true,
+      "all_hake": 1081.141,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "07ac9d63-2e97-5a3e-9d2b-7ab5f3d0ddeb",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2022,
+      "date": 738447,
+      "depth_m": 106.8,
+      "star": false,
+      "all_hake": 897.508,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "7564bf10-42be-5740-b2dc-c73a60936d77",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2019,
+      "date": 737195,
+      "depth_m": 85.9,
+      "star": true,
+      "all_hake": 385.406,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "3000cdab-1f70-58e7-84e2-0c0e078f264e",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2019,
+      "date": 737165,
+      "depth_m": 86.8,
+      "star": false,
+      "all_hake": 436.08,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "a4cee822-f6ad-590f-af61-2ce659d214cf",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2020,
+      "date": 737594,
+      "depth_m": 88.5,
+      "star": true,
+      "all_hake": 1152.714,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "d171b0b4-4523-57a4-8bc2-daaf36a94af5",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2021,
+      "date": 737922,
+      "depth_m": 88.5,
+      "star": false,
+      "all_hake": 521.536,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "bf4a0036-77a3-5ae7-acda-d414d02094ef",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2022,
+      "date": 738292,
+      "depth_m": 88.6,
+      "star": true,
+      "all_hake": 556.355,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "4cced0be-9c31-55e8-9ccb-eda9b39f9aef",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2024,
+      "date": 739063,
+      "depth_m": 88.3,
+      "star": false,
+      "all_hake": 390.567,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "c1f2c926-9da3-5583-b4fb-48e68439153e",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 3,
+      "year": 2024,
+      "date": 739195,
+      "depth_m": 400.4,
+      "star": true,
+      "all_hake": 74.223,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "10a826ff-d95f-596a-90e5-c6dba59e91a2",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 3,
+      "year": 2023,
+      "date": 738831,
+      "depth_m": 398.7,
+      "star": false,
+      "all_hake": 278.412,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "5f8cf6c3-eed0-5f61-9641-f59ed4fe97fe",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 0,
+      "year": 2021,
+      "date": 737803,
+      "depth_m": 360.0,
+      "star": true,
+      "all_hake": 88.618,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "33bd4dbb-38df-50fa-91af-a6d880c5cf8c",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 0,
+      "year": 2022,
+      "date": 738173,
+      "depth_m": 376.2,
+      "star": false,
+      "all_hake": 12.024,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "d9d9202a-1675-526e-ac32-330e7679a224",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 0,
+      "year": 2020,
+      "date": 737494,
+      "depth_m": 371.6,
+      "star": true,
+      "all_hake": 7.199,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "2d58c3b8-3ac9-538b-bb20-c1c318ae3d59",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Upper slope",
+      "season": 0,
+      "year": 2024,
+      "date": 738894,
+      "depth_m": 396.8,
+      "star": false,
+      "all_hake": 143.784,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "a26bbe5a-e901-510a-80ce-9f47893f6635",
+      "port": "Blanes",
+      "stratum": "OTB Upper slope",
+      "season": 1,
+      "year": 2021,
+      "date": 737950,
+      "depth_m": 347.5,
+      "star": true,
+      "all_hake": 62.042,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "12b1c89f-b1ce-5b61-81bd-caff1bd803c7",
+      "port": "Blanes",
+      "stratum": "OTB Upper slope",
+      "season": 1,
+      "year": 2019,
+      "date": 737166,
+      "depth_m": 342.9,
+      "star": false,
+      "all_hake": 46.369,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "c20137b4-1746-5e6f-bd36-94e7a4e14255",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Middle Delta shelf",
+      "season": 1,
+      "year": 2022,
+      "date": 738292,
+      "depth_m": 71.8,
+      "star": true,
+      "all_hake": 564.269,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "32adc319-1207-5471-a081-29756f23cb02",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Middle Delta shelf",
+      "season": 1,
+      "year": 2021,
+      "date": 737922,
+      "depth_m": 71.4,
+      "star": false,
+      "all_hake": 188.825,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "d17aee13-e1c4-507c-97ad-37ad7e7c048a",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2020,
+      "date": 737606,
+      "depth_m": 106.1,
+      "star": true,
+      "all_hake": 169.764,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "5dc4c255-f37a-5866-bff0-195405ddbea0",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2024,
+      "date": 739015,
+      "depth_m": 102.5,
+      "star": false,
+      "all_hake": 239.761,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "d7ed9492-d10d-595d-8481-f5a44bad905c",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2022,
+      "date": 738271,
+      "depth_m": 127.6,
+      "star": true,
+      "all_hake": 1123.4769999999999,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "1873c71b-966f-5038-b967-38345963a4db",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 1,
+      "year": 2023,
+      "date": 738643,
+      "depth_m": 127.8,
+      "star": false,
+      "all_hake": 962.8040000000001,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "67902738-e52e-52e2-8382-3fbe150bfde9",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2020,
+      "date": 737620,
+      "depth_m": 94.1,
+      "star": true,
+      "all_hake": 539.386,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "56802e35-c094-58c4-b893-df75bab82dca",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2019,
+      "date": 737277,
+      "depth_m": 95.9,
+      "star": false,
+      "all_hake": 357.049,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "934a7a3a-cbfa-5ef4-a127-5088477e52b6",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2021,
+      "date": 737985,
+      "depth_m": 97.4,
+      "star": true,
+      "all_hake": 1064.4660000000001,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "444edf6c-d87a-5ccd-9e91-a9f50fa6f320",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2022,
+      "date": 738348,
+      "depth_m": 104.7,
+      "star": false,
+      "all_hake": 1580.117,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "e17274f2-31f2-565c-bb30-28ef07cafed2",
+      "port": "Vilanova i la Geltr\u00fa",
+      "stratum": "OTB Upper slope",
+      "season": 3,
+      "year": 2022,
+      "date": 738474,
+      "depth_m": 398.1,
+      "star": true,
+      "all_hake": 62.515,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "540d475c-cc9d-51b5-a481-ce7563295890",
+      "port": "Vilanova i la Geltr\u00fa",
+      "stratum": "OTB Upper slope",
+      "season": 3,
+      "year": 2019,
+      "date": 737335,
+      "depth_m": 402.3,
+      "star": false,
+      "all_hake": 74.53999999999999,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "2cd85502-edda-52b2-9046-b67d568a9654",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2024,
+      "date": 739217,
+      "depth_m": 119.8,
+      "star": true,
+      "all_hake": 208.54899999999998,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "f707152e-9d11-56f9-ba37-583494ffdb7b",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2019,
+      "date": 737383,
+      "depth_m": 128.9,
+      "star": false,
+      "all_hake": 677.4580000000001,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "33086179-e9e9-5ba7-a3ad-fb99c264a431",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2022,
+      "date": 738468,
+      "depth_m": 195.9,
+      "star": true,
+      "all_hake": 855.94,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "a52ea2f0-d4f2-581a-a44c-68e12a864ea0",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2023,
+      "date": 738866,
+      "depth_m": 194.3,
+      "star": false,
+      "all_hake": 205.39499999999998,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "22baa2de-494b-5ca0-8161-5641b9d81af7",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2020,
+      "date": 737726,
+      "depth_m": 95.4,
+      "star": true,
+      "all_hake": 377.936,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "412bb67d-b0f8-5912-8a29-783aa8399f0a",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2024,
+      "date": 739195,
+      "depth_m": 97.3,
+      "star": false,
+      "all_hake": 1513.366,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "b7c821a0-89f9-56ee-bfd1-20e451775d51",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2023,
+      "date": 738595,
+      "depth_m": 90.3,
+      "star": true,
+      "all_hake": 517.564,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "e466ffb8-2716-5b00-9df2-65d45c70189d",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2024,
+      "date": 738922,
+      "depth_m": 89.1,
+      "star": false,
+      "all_hake": 318.444,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "5630f904-c465-55db-ad2f-ea9aad2112fe",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2020,
+      "date": 737781,
+      "depth_m": 89.8,
+      "star": true,
+      "all_hake": 726.364,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "67a064e2-18dd-5ea7-8a7d-08ca12fcf520",
+      "port": "La R\u00e0pita",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2024,
+      "date": 739238,
+      "depth_m": 89.9,
+      "star": false,
+      "all_hake": 524.347,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "271e892d-7750-5c48-b29f-e01be9bad5f3",
+      "port": "Roses",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2019,
+      "date": 737279,
+      "depth_m": 147.8,
+      "star": true,
+      "all_hake": 532.701,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "d2a69a28-a14d-58b6-9972-881a211a9749",
+      "port": "Roses",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2024,
+      "date": 739126,
+      "depth_m": 138.4,
+      "star": false,
+      "all_hake": 4316.987999999999,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "ff7e5e0a-cac0-55c3-a63a-6a59e03128a1",
+      "port": "Tarragona",
+      "stratum": "OTB Upper slope",
+      "season": 0,
+      "year": 2022,
+      "date": 738209,
+      "depth_m": 356.9,
+      "star": true,
+      "all_hake": 9.814,
+      "hake_covered": true,
+      "frac": [
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "61e12210-7c52-5017-bedc-486a1b376ddb",
+      "port": "Tarragona",
+      "stratum": "OTB Upper slope",
+      "season": 0,
+      "year": 2020,
+      "date": 737439,
+      "depth_m": 340.8,
+      "star": false,
+      "all_hake": 129.107,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "cdabad57-0d20-597c-922b-7ea820108de2",
+      "port": "Vilanova i la Geltr\u00fa",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2019,
+      "date": 737411,
+      "depth_m": 126.9,
+      "star": true,
+      "all_hake": 465.754,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "de3d7590-b243-58b6-958d-7c50431f680e",
+      "port": "Vilanova i la Geltr\u00fa",
+      "stratum": "OTB Deeper shelf",
+      "season": 3,
+      "year": 2020,
+      "date": 737774,
+      "depth_m": 128.4,
+      "star": false,
+      "all_hake": 428.383,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "352509f2-2055-5151-b66f-3f72259c0eca",
+      "port": "Blanes",
+      "stratum": "OTB Lower slope",
+      "season": 0,
+      "year": 2021,
+      "date": 737879,
+      "depth_m": 538.9,
+      "star": true,
+      "all_hake": 0,
+      "hake_covered": false,
+      "frac": []
+    },
+    "comparison": {
+      "key": "f1f4d9c8-79c3-50b2-996f-76476517f92a",
+      "port": "Blanes",
+      "stratum": "OTB Lower slope",
+      "season": 0,
+      "year": 2020,
+      "date": 737440,
+      "depth_m": 524.4,
+      "star": false,
+      "all_hake": 0,
+      "hake_covered": false,
+      "frac": []
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "3e932c73-ac29-5a25-839f-4d104f653cda",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2022,
+      "date": 738341,
+      "depth_m": 107.0,
+      "star": true,
+      "all_hake": 1221.21,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "9c1c2dce-0535-5d8f-a0d5-64a0f8b176a9",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2019,
+      "date": 737263,
+      "depth_m": 110.5,
+      "star": false,
+      "all_hake": 141.805,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "fc9d3c18-823d-5d16-a176-5b2234f1b198",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2024,
+      "date": 739091,
+      "depth_m": 106.3,
+      "star": true,
+      "all_hake": 247.858,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "375888bd-c0b1-5415-92d7-1605f7c400b2",
+      "port": "Blanes",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2020,
+      "date": 737684,
+      "depth_m": 100.1,
+      "star": false,
+      "all_hake": 688.97,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "b29c32f2-bd16-597f-b29b-4b314e980a0f",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2022,
+      "date": 738173,
+      "depth_m": 99.8,
+      "star": true,
+      "all_hake": 102.96600000000001,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "3a3530e5-6470-52fc-9d34-e5c7cb06ae15",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2023,
+      "date": 738530,
+      "depth_m": 103.9,
+      "star": false,
+      "all_hake": 157.904,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "fea6a7e7-ab70-5316-8ba9-1c37f92cf4b0",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2021,
+      "date": 737803,
+      "depth_m": 94.9,
+      "star": true,
+      "all_hake": 563.525,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "82665e22-73ff-5212-859b-75aaebab243b",
+      "port": "Arenys de Mar",
+      "stratum": "OTB Deeper shelf",
+      "season": 0,
+      "year": 2024,
+      "date": 738894,
+      "depth_m": 98.0,
+      "star": false,
+      "all_hake": 364.868,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "ICATMAR",
+    "star": {
+      "key": "ab1b7ce8-cbbb-510f-b864-add357c7e64b",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2023,
+      "date": 738734,
+      "depth_m": 177.8,
+      "star": true,
+      "all_hake": 1838.641,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    },
+    "comparison": {
+      "key": "631bb1ea-d500-598f-b70a-cc520cefd05d",
+      "port": "Tarragona",
+      "stratum": "OTB Deeper shelf",
+      "season": 2,
+      "year": 2024,
+      "date": 739105,
+      "depth_m": 197.0,
+      "star": false,
+      "all_hake": 1123.443,
+      "hake_covered": true,
+      "frac": [
+        "Discarded",
+        "Landed"
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2012|5|21|COR|100.0000",
+      "year": 2012,
+      "vessel": "COR",
+      "depth_m": 92.0,
+      "lat": 40.0,
+      "lon": 0.8695,
+      "area_km2": 0.043614599999999996,
+      "duration_min": 30.0,
+      "tb": 43,
+      "hake_n": 374.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 23,
+      "measured": [
+        24.0,
+        155.0,
+        173.0
+      ],
+      "raised": [
+        51.815735833673045,
+        334.6432939258051,
+        373.50509580105995
+      ]
+    },
+    "comparison": {
+      "key": "2012|5|21|COR|101.0000",
+      "year": 2012,
+      "vessel": "COR",
+      "depth_m": 107.5,
+      "lat": 40.0295,
+      "lon": 0.9755,
+      "area_km2": 0.044210400000000004,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 67.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 23,
+      "measured": [
+        7.0,
+        53.0,
+        67.0
+      ],
+      "raised": [
+        7.0,
+        53.0,
+        67.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2012|5|25|COR|119.0000",
+      "year": 2012,
+      "vessel": "COR",
+      "depth_m": 129.5,
+      "lat": 41.976833333333325,
+      "lon": 3.2818333333333336,
+      "area_km2": 0.0464475,
+      "duration_min": 30.0,
+      "tb": 70,
+      "hake_n": 86.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        18.0,
+        71.0,
+        86.0
+      ],
+      "raised": [
+        18.0,
+        71.0,
+        86.0
+      ]
+    },
+    "comparison": {
+      "key": "2012|5|25|COR|118.0000",
+      "year": 2012,
+      "vessel": "COR",
+      "depth_m": 121.5,
+      "lat": 42.11816666666667,
+      "lon": 3.374333333333333,
+      "area_km2": 0.044182599999999995,
+      "duration_min": 30.0,
+      "tb": 36,
+      "hake_n": 62.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 23,
+      "measured": [
+        9.0,
+        50.0,
+        62.0
+      ],
+      "raised": [
+        9.0,
+        50.0,
+        62.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2012|5|9|COR|49.0000",
+      "year": 2012,
+      "vessel": "COR",
+      "depth_m": 91.5,
+      "lat": 37.9765,
+      "lon": -0.5053333333333333,
+      "area_km2": 0.043614599999999996,
+      "duration_min": 30.0,
+      "tb": 31,
+      "hake_n": 10.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 10,
+      "measured": [
+        3.0,
+        9.0,
+        10.0
+      ],
+      "raised": [
+        3.0,
+        9.0,
+        10.0
+      ]
+    },
+    "comparison": {
+      "key": "2012|5|9|COR|48.0000",
+      "year": 2012,
+      "vessel": "COR",
+      "depth_m": 110.0,
+      "lat": 37.915,
+      "lon": -0.4811666666666667,
+      "area_km2": 0.048593199999999996,
+      "duration_min": 30.0,
+      "tb": 25,
+      "hake_n": 12.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 9,
+      "measured": [
+        3.0,
+        10.0,
+        12.0
+      ],
+      "raised": [
+        3.0,
+        10.0,
+        12.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|5|22|COR|49.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 117.0,
+      "lat": 37.72233333333334,
+      "lon": -0.533,
+      "area_km2": 0.0389019,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 115.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        54.0,
+        113.0,
+        115.0
+      ],
+      "raised": [
+        54.0,
+        113.0,
+        115.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|5|24|COR|57.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 110.0,
+      "lat": 37.92666666666666,
+      "lon": -0.4731666666666667,
+      "area_km2": 0.0444906,
+      "duration_min": 30.0,
+      "tb": 39,
+      "hake_n": 65.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        37.0,
+        64.0,
+        65.0
+      ],
+      "raised": [
+        37.0,
+        64.0,
+        65.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|5|24|COR|56.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 91.0,
+      "lat": 37.976,
+      "lon": -0.506,
+      "area_km2": 0.0391092,
+      "duration_min": 30.0,
+      "tb": 57,
+      "hake_n": 33.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 14,
+      "measured": [
+        19.0,
+        32.0,
+        33.0
+      ],
+      "raised": [
+        19.0,
+        32.0,
+        33.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|5|26|COR|66.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 115.5,
+      "lat": 38.17333333333333,
+      "lon": -0.14933333333333335,
+      "area_km2": 0.0460488,
+      "duration_min": 30.0,
+      "tb": 50,
+      "hake_n": 442.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 34,
+      "measured": [
+        13.0,
+        122.0,
+        170.0
+      ],
+      "raised": [
+        33.77334851936218,
+        316.9498861047836,
+        441.6514806378133
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|5|25|COR|60.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 83.5,
+      "lat": 38.211999999999996,
+      "lon": -0.23983333333333334,
+      "area_km2": 0.039177800000000006,
+      "duration_min": 30.0,
+      "tb": 78,
+      "hake_n": 15.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 10,
+      "measured": [
+        1.0,
+        11.0,
+        15.0
+      ],
+      "raised": [
+        1.0039525691699605,
+        11.043478260869566,
+        15.059288537549408
+      ]
+    },
+    "comparison": {
+      "key": "2013|5|26|COR|65.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 87.5,
+      "lat": 38.28033333333334,
+      "lon": -0.23666666666666666,
+      "area_km2": 0.0516708,
+      "duration_min": 30.0,
+      "tb": 32,
+      "hake_n": 13.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 11,
+      "measured": [
+        0,
+        7.0,
+        13.0
+      ],
+      "raised": [
+        0,
+        7.0,
+        13.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|5|26|COR|67.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 147.0,
+      "lat": 38.10316666666667,
+      "lon": -0.21583333333333332,
+      "area_km2": 0.047292,
+      "duration_min": 30.0,
+      "tb": 42,
+      "hake_n": 71.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 25,
+      "measured": [
+        12.0,
+        55.0,
+        71.0
+      ],
+      "raised": [
+        12.0,
+        55.0,
+        71.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|5|26|COR|68.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 139.5,
+      "lat": 38.039833333333334,
+      "lon": -0.31533333333333335,
+      "area_km2": 0.047503800000000006,
+      "duration_min": 30.0,
+      "tb": 30,
+      "hake_n": 332.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 32,
+      "measured": [
+        5.0,
+        117.0,
+        165.0
+      ],
+      "raised": [
+        10.092278319898176,
+        236.15931268561732,
+        333.04518455663987
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|5|31|COR|89.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 115.5,
+      "lat": 39.285,
+      "lon": -0.026166666666666668,
+      "area_km2": 0.0539748,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 37.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 17,
+      "measured": [
+        18.0,
+        32.0,
+        37.0
+      ],
+      "raised": [
+        18.0,
+        32.0,
+        37.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|5|30|COR|83.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 98.5,
+      "lat": 38.89566666666666,
+      "lon": 0.22416666666666665,
+      "area_km2": 0.0573872,
+      "duration_min": 30.0,
+      "tb": 26,
+      "hake_n": 55.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 17,
+      "measured": [
+        14.0,
+        51.0,
+        55.0
+      ],
+      "raised": [
+        14.0,
+        51.0,
+        55.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|11|COR|136.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 138.0,
+      "lat": 41.5495,
+      "lon": 2.799,
+      "area_km2": 0.0450036,
+      "duration_min": 30.0,
+      "tb": 55,
+      "hake_n": 41.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        2.0,
+        32.0,
+        41.0
+      ],
+      "raised": [
+        2.0,
+        32.0,
+        41.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|6|11|COR|137.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 139.0,
+      "lat": 41.500499999999995,
+      "lon": 2.730833333333333,
+      "area_km2": 0.044477,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 466.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 23,
+      "measured": [
+        5.0,
+        158.0,
+        173.0
+      ],
+      "raised": [
+        13.45890410958904,
+        425.3013698630137,
+        465.67808219178073
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|1|COR|91.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 86.0,
+      "lat": 39.36783333333334,
+      "lon": -0.093,
+      "area_km2": 0.040292699999999994,
+      "duration_min": 30.0,
+      "tb": 44,
+      "hake_n": 21.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 12,
+      "measured": [
+        4.0,
+        18.0,
+        21.0
+      ],
+      "raised": [
+        4.0,
+        18.0,
+        21.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|5|29|COR|79.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 111.0,
+      "lat": 38.98316666666666,
+      "lon": 0.19366666666666665,
+      "area_km2": 0.0554559,
+      "duration_min": 30.0,
+      "tb": 34,
+      "hake_n": 56.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        26.0,
+        53.0,
+        56.0
+      ],
+      "raised": [
+        26.0,
+        53.0,
+        56.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|1|COR|93.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 129.5,
+      "lat": 39.45399999999999,
+      "lon": -0.019666666666666666,
+      "area_km2": 0.0438924,
+      "duration_min": 30.0,
+      "tb": 34,
+      "hake_n": 76.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        36.0,
+        67.0,
+        76.0
+      ],
+      "raised": [
+        36.0,
+        67.0,
+        76.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|6|1|COR|92.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 114.5,
+      "lat": 39.42483333333333,
+      "lon": -0.025500000000000002,
+      "area_km2": 0.0419432,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 28.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        10.0,
+        26.0,
+        29.0
+      ],
+      "raised": [
+        10.0,
+        26.0,
+        29.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|2|COR|96.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 80.0,
+      "lat": 39.5875,
+      "lon": -0.008166666666666666,
+      "area_km2": 0.0413805,
+      "duration_min": 30.0,
+      "tb": 56,
+      "hake_n": 22.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        5.0,
+        9.0,
+        22.0
+      ],
+      "raised": [
+        5.0,
+        9.0,
+        22.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|6|3|COR|99.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 81.5,
+      "lat": 39.877500000000005,
+      "lon": 0.333,
+      "area_km2": 0.042226599999999996,
+      "duration_min": 30.0,
+      "tb": 51,
+      "hake_n": 18.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 15,
+      "measured": [
+        3.0,
+        10.0,
+        18.0
+      ],
+      "raised": [
+        3.0,
+        10.0,
+        18.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|5|COR|108.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 91.5,
+      "lat": 40.01199999999999,
+      "lon": 0.8716666666666666,
+      "area_km2": 0.0397445,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 55.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 33,
+      "measured": [
+        10.0,
+        28.0,
+        55.0
+      ],
+      "raised": [
+        10.0,
+        28.0,
+        55.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|6|4|COR|104.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 83.5,
+      "lat": 39.8865,
+      "lon": 0.4718333333333333,
+      "area_km2": 0.0425065,
+      "duration_min": 30.0,
+      "tb": 35,
+      "hake_n": 23.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        5.0,
+        16.0,
+        23.0
+      ],
+      "raised": [
+        5.0,
+        16.0,
+        23.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|5|COR|109.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 108.5,
+      "lat": 40.0315,
+      "lon": 0.9778333333333333,
+      "area_km2": 0.0405565,
+      "duration_min": 30.0,
+      "tb": 57,
+      "hake_n": 626.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 28,
+      "measured": [
+        77.0,
+        167.0,
+        188.0
+      ],
+      "raised": [
+        256.4997832683138,
+        556.3047247507587,
+        626.2592110966623
+      ]
+    },
+    "comparison": {
+      "key": "2013|6|5|COR|106.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 94.5,
+      "lat": 39.82899999999999,
+      "lon": 0.7035,
+      "area_km2": 0.0411022,
+      "duration_min": 30.0,
+      "tb": 61,
+      "hake_n": 96.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 25,
+      "measured": [
+        34.0,
+        80.0,
+        96.0
+      ],
+      "raised": [
+        34.0,
+        80.0,
+        96.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|5|COR|110.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 94.0,
+      "lat": 40.09683333333333,
+      "lon": 0.9359999999999999,
+      "area_km2": 0.041385,
+      "duration_min": 30.0,
+      "tb": 62,
+      "hake_n": 79.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 23,
+      "measured": [
+        24.0,
+        64.0,
+        79.0
+      ],
+      "raised": [
+        24.0,
+        64.0,
+        79.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|6|6|COR|114.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 94.5,
+      "lat": 40.29333333333333,
+      "lon": 1.1159999999999999,
+      "area_km2": 0.04167,
+      "duration_min": 30.0,
+      "tb": 40,
+      "hake_n": 18.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 14,
+      "measured": [
+        5.0,
+        9.0,
+        18.0
+      ],
+      "raised": [
+        5.0,
+        9.0,
+        18.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2013|6|9|COR|130.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 131.5,
+      "lat": 41.97716666666667,
+      "lon": 3.282666666666666,
+      "area_km2": 0.0441926,
+      "duration_min": 30.0,
+      "tb": 56,
+      "hake_n": 252.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 25,
+      "measured": [
+        2.0,
+        167.0,
+        252.0
+      ],
+      "raised": [
+        2.0,
+        167.0,
+        252.0
+      ]
+    },
+    "comparison": {
+      "key": "2013|6|9|COR|129.0000",
+      "year": 2013,
+      "vessel": "COR",
+      "depth_m": 121.5,
+      "lat": 42.11866666666666,
+      "lon": 3.3745000000000003,
+      "area_km2": 0.0413712,
+      "duration_min": 30.0,
+      "tb": 42,
+      "hake_n": 133.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 24,
+      "measured": [
+        0,
+        79.0,
+        133.0
+      ],
+      "raised": [
+        0,
+        79.0,
+        133.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|12|MOL|65.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 116.5,
+      "lat": 37.72166666666667,
+      "lon": -0.5336666666666667,
+      "area_km2": 0.049662,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 73.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 21,
+      "measured": [
+        50.0,
+        66.0,
+        73.0
+      ],
+      "raised": [
+        50.0,
+        66.0,
+        73.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|14|MOL|72.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 110.0,
+      "lat": 37.924,
+      "lon": -0.47633333333333333,
+      "area_km2": 0.049338,
+      "duration_min": 30.0,
+      "tb": 36,
+      "hake_n": 46.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 14,
+      "measured": [
+        28.0,
+        42.0,
+        46.0
+      ],
+      "raised": [
+        28.0,
+        42.0,
+        46.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|15|MOL|75.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 83.5,
+      "lat": 38.214000000000006,
+      "lon": -0.2415,
+      "area_km2": 0.047855,
+      "duration_min": 30.0,
+      "tb": 71,
+      "hake_n": 17.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 10,
+      "measured": [
+        10.0,
+        15.0,
+        17.0
+      ],
+      "raised": [
+        10.0,
+        15.0,
+        17.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|16|MOL|82.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 88.0,
+      "lat": 38.280833333333334,
+      "lon": -0.2378333333333333,
+      "area_km2": 0.047549,
+      "duration_min": 30.0,
+      "tb": 26,
+      "hake_n": 12.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 9,
+      "measured": [
+        3.0,
+        6.0,
+        12.0
+      ],
+      "raised": [
+        3.0,
+        6.0,
+        12.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|19|MOL|98.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 111.5,
+      "lat": 38.98583333333333,
+      "lon": 0.19383333333333336,
+      "area_km2": 0.044448,
+      "duration_min": 30.0,
+      "tb": 42,
+      "hake_n": 318.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 13,
+      "measured": [
+        45.0,
+        75.0,
+        76.0
+      ],
+      "raised": [
+        188.0,
+        313.33333333333337,
+        317.5111111111112
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|20|MOL|102.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 98.0,
+      "lat": 38.895833333333336,
+      "lon": 0.22266666666666665,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 42,
+      "hake_n": 138.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        18.0,
+        132.0,
+        138.0
+      ],
+      "raised": [
+        18.0,
+        132.0,
+        138.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|25|MOL|124.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 84.5,
+      "lat": 39.89833333333333,
+      "lon": 0.48033333333333333,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 48,
+      "hake_n": 3.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 3,
+      "measured": [
+        0,
+        0,
+        3.0
+      ],
+      "raised": [
+        0,
+        0,
+        3.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|26|MOL|129.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 89.5,
+      "lat": 40.09666666666667,
+      "lon": 0.9363333333333334,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 61,
+      "hake_n": 21.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 17,
+      "measured": [
+        7.0,
+        12.0,
+        21.0
+      ],
+      "raised": [
+        7.0,
+        12.0,
+        21.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|26|MOL|125.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 94.5,
+      "lat": 39.8295,
+      "lon": 0.7048333333333333,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 33.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 21,
+      "measured": [
+        7.0,
+        25.0,
+        33.0
+      ],
+      "raised": [
+        7.0,
+        25.0,
+        33.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|26|MOL|127.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 91.5,
+      "lat": 40.01116666666667,
+      "lon": 0.8703333333333333,
+      "area_km2": 0.044448,
+      "duration_min": 30.0,
+      "tb": 50,
+      "hake_n": 64.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 25,
+      "measured": [
+        8.0,
+        44.0,
+        64.0
+      ],
+      "raised": [
+        8.0,
+        44.0,
+        64.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|27|MOL|136.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 129.0,
+      "lat": 40.2985,
+      "lon": 1.2625,
+      "area_km2": 0.044448,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 10.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 9,
+      "measured": [
+        0,
+        4.0,
+        10.0
+      ],
+      "raised": [
+        0,
+        4.0,
+        10.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|26|MOL|128.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 108.0,
+      "lat": 40.029333333333334,
+      "lon": 0.9751666666666666,
+      "area_km2": 0.050004,
+      "duration_min": 30.0,
+      "tb": 55,
+      "hake_n": 201.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 21,
+      "measured": [
+        6.0,
+        76.0,
+        87.0
+      ],
+      "raised": [
+        13.769784172661868,
+        174.41726618705036,
+        199.6618705035971
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|28|MOL|142.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 87.5,
+      "lat": 40.92033333333333,
+      "lon": 1.2288333333333334,
+      "area_km2": 0.044448,
+      "duration_min": 30.0,
+      "tb": 39,
+      "hake_n": 5.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 5,
+      "measured": [
+        1.0,
+        3.0,
+        5.0
+      ],
+      "raised": [
+        1.0,
+        3.0,
+        5.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|28|MOL|140.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 83.0,
+      "lat": 40.60616666666667,
+      "lon": 1.1075000000000002,
+      "area_km2": 0.035552,
+      "duration_min": 25.0,
+      "tb": 31,
+      "hake_n": 22.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 18,
+      "measured": [
+        1.0,
+        7.0,
+        22.0
+      ],
+      "raised": [
+        1.0,
+        7.0,
+        22.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|29|MOL|144.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 136.0,
+      "lat": 41.03333333333333,
+      "lon": 1.3833333333333333,
+      "area_km2": 0.046674,
+      "duration_min": 30.0,
+      "tb": 38,
+      "hake_n": 137.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 38,
+      "measured": [
+        88.0,
+        117.0,
+        137.0
+      ],
+      "raised": [
+        88.0,
+        117.0,
+        137.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|29|MOL|143.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 117.0,
+      "lat": 41.059,
+      "lon": 1.4445000000000001,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 24,
+      "hake_n": 170.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 30,
+      "measured": [
+        12.0,
+        59.0,
+        80.0
+      ],
+      "raised": [
+        24.076782449725776,
+        118.37751371115172,
+        160.51188299817187
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|5|30|MOL|150.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 131.5,
+      "lat": 41.97566666666667,
+      "lon": 3.2824999999999998,
+      "area_km2": 0.050004,
+      "duration_min": 30.0,
+      "tb": 62,
+      "hake_n": 33.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 15,
+      "measured": [
+        3.0,
+        28.0,
+        33.0
+      ],
+      "raised": [
+        3.0,
+        28.0,
+        33.0
+      ]
+    },
+    "comparison": {
+      "key": "2014|5|30|MOL|149.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 119.0,
+      "lat": 42.117333333333335,
+      "lon": 3.3706666666666667,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 43,
+      "hake_n": 120.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 21,
+      "measured": [
+        13.0,
+        70.0,
+        78.0
+      ],
+      "raised": [
+        18.330543933054393,
+        98.70292887029288,
+        109.98326359832637
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2014|6|1|MOL|157.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 136.5,
+      "lat": 41.548333333333325,
+      "lon": 2.7976666666666667,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 51,
+      "hake_n": 333.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 33,
+      "measured": [
+        0,
+        40.0,
+        96.0
+      ],
+      "raised": [
+        0,
+        138.66425175458457,
+        332.7942042110029
+      ]
+    },
+    "comparison": {
+      "key": "2014|6|1|MOL|158.0000",
+      "year": 2014,
+      "vessel": "MOL",
+      "depth_m": 138.5,
+      "lat": 41.499500000000005,
+      "lon": 2.7296666666666667,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 31,
+      "hake_n": 70.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        44.0,
+        66.0,
+        70.0
+      ],
+      "raised": [
+        44.0,
+        66.0,
+        70.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|13|MOL|80.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 95.5,
+      "lat": 37.947,
+      "lon": -0.5105,
+      "area_km2": 0.048744800000000005,
+      "duration_min": 30.0,
+      "tb": 65,
+      "hake_n": 3.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 3,
+      "measured": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "raised": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|11|MOL|72.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 86.0,
+      "lat": 37.622499999999995,
+      "lon": -0.6638333333333333,
+      "area_km2": 0.0421344,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 14.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 13,
+      "measured": [
+        5.0,
+        13.0,
+        15.0
+      ],
+      "raised": [
+        5.0,
+        13.0,
+        15.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|14|MOL|82.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 138.0,
+      "lat": 38.02633333333333,
+      "lon": -0.3233333333333333,
+      "area_km2": 0.0439208,
+      "duration_min": 30.0,
+      "tb": 55,
+      "hake_n": 28.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 17,
+      "measured": [
+        7.0,
+        21.0,
+        28.0
+      ],
+      "raised": [
+        7.0,
+        21.0,
+        28.0
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|14|MOL|83.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 147.0,
+      "lat": 38.09683333333333,
+      "lon": -0.23116666666666666,
+      "area_km2": 0.043076800000000005,
+      "duration_min": 30.0,
+      "tb": 48,
+      "hake_n": 22.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 13,
+      "measured": [
+        6.0,
+        20.0,
+        22.0
+      ],
+      "raised": [
+        6.020477815699659,
+        20.068259385665527,
+        22.075085324232077
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|21|MOL|109.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 128.0,
+      "lat": 38.871833333333335,
+      "lon": 0.3425,
+      "area_km2": 0.0427645,
+      "duration_min": 30.0,
+      "tb": 53,
+      "hake_n": 473.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 17,
+      "measured": [
+        133.0,
+        147.0,
+        150.0
+      ],
+      "raised": [
+        419.8555708390646,
+        464.05089408528204,
+        473.5213204951858
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|22|MOL|114.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 122.0,
+      "lat": 39.10916666666667,
+      "lon": 0.1115,
+      "area_km2": 0.045645,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 148.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 20,
+      "measured": [
+        107.0,
+        146.0,
+        148.0
+      ],
+      "raised": [
+        107.0,
+        146.0,
+        148.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|21|MOL|110.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 111.0,
+      "lat": 38.98683333333334,
+      "lon": 0.1925,
+      "area_km2": 0.0413744,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 248.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 22,
+      "measured": [
+        72.0,
+        133.0,
+        136.0
+      ],
+      "raised": [
+        131.41675284384695,
+        242.75594622543946,
+        248.23164426059975
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|20|MOL|104.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 98.5,
+      "lat": 38.905499999999996,
+      "lon": 0.21416666666666667,
+      "area_km2": 0.043824199999999994,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 36.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        16.0,
+        35.0,
+        36.0
+      ],
+      "raised": [
+        16.0,
+        35.0,
+        36.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|23|MOL|120.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 113.5,
+      "lat": 39.42183333333333,
+      "lon": -0.034833333333333334,
+      "area_km2": 0.043824199999999994,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 68.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        17.0,
+        65.0,
+        68.0
+      ],
+      "raised": [
+        17.0,
+        65.0,
+        68.0
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|22|MOL|117.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 116.0,
+      "lat": 39.2985,
+      "lon": -0.030833333333333334,
+      "area_km2": 0.044571,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 109.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 24,
+      "measured": [
+        48.0,
+        104.0,
+        109.0
+      ],
+      "raised": [
+        48.0,
+        104.0,
+        109.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|28|MOL|141.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 94.0,
+      "lat": 40.304833333333335,
+      "lon": 1.1226666666666667,
+      "area_km2": 0.0432798,
+      "duration_min": 30.0,
+      "tb": 55,
+      "hake_n": 44.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 19,
+      "measured": [
+        30.0,
+        37.0,
+        44.0
+      ],
+      "raised": [
+        30.0,
+        37.0,
+        44.0
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|28|MOL|140.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 87.0,
+      "lat": 40.3195,
+      "lon": 0.952,
+      "area_km2": 0.0459351,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 39.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        21.0,
+        35.0,
+        39.0
+      ],
+      "raised": [
+        21.0,
+        35.0,
+        39.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|29|MOL|148.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 86.5,
+      "lat": 40.92316666666667,
+      "lon": 1.2281666666666666,
+      "area_km2": 0.049606199999999996,
+      "duration_min": 30.0,
+      "tb": 50,
+      "hake_n": 60.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        27.0,
+        59.0,
+        60.0
+      ],
+      "raised": [
+        27.0,
+        59.0,
+        60.0
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|29|MOL|147.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 110.0,
+      "lat": 40.75033333333333,
+      "lon": 1.2426666666666666,
+      "area_km2": 0.0464475,
+      "duration_min": 30.0,
+      "tb": 47,
+      "hake_n": 111.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 24,
+      "measured": [
+        36.0,
+        96.0,
+        111.0
+      ],
+      "raised": [
+        36.0,
+        96.0,
+        111.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|5|31|MOL|158.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 128.5,
+      "lat": 41.721000000000004,
+      "lon": 3.2456666666666667,
+      "area_km2": 0.041349,
+      "duration_min": 30.0,
+      "tb": 71,
+      "hake_n": 30.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 15,
+      "measured": [
+        4.0,
+        26.0,
+        30.0
+      ],
+      "raised": [
+        4.0,
+        26.0,
+        30.0
+      ]
+    },
+    "comparison": {
+      "key": "2015|5|31|MOL|156.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 132.0,
+      "lat": 41.97816666666666,
+      "lon": 3.2836666666666665,
+      "area_km2": 0.044616,
+      "duration_min": 30.0,
+      "tb": 74,
+      "hake_n": 57.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        19.0,
+        56.0,
+        57.0
+      ],
+      "raised": [
+        19.0,
+        56.0,
+        57.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2015|6|2|MOL|163.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 134.5,
+      "lat": 41.551500000000004,
+      "lon": 2.7981666666666665,
+      "area_km2": 0.0406116,
+      "duration_min": 25.0,
+      "tb": 61,
+      "hake_n": 201.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 30,
+      "measured": [
+        134.0,
+        181.0,
+        201.0
+      ],
+      "raised": [
+        134.0,
+        181.0,
+        201.0
+      ]
+    },
+    "comparison": {
+      "key": "2015|6|2|MOL|164.0000",
+      "year": 2015,
+      "vessel": "MOL",
+      "depth_m": 138.5,
+      "lat": 41.500499999999995,
+      "lon": 2.7319999999999998,
+      "area_km2": 0.0452265,
+      "duration_min": 30.0,
+      "tb": 60,
+      "hake_n": 45.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 22,
+      "measured": [
+        17.0,
+        39.0,
+        45.0
+      ],
+      "raised": [
+        17.0,
+        39.0,
+        45.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|5|12|MOL|72.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 85.5,
+      "lat": 37.62433333333333,
+      "lon": -0.6606666666666666,
+      "area_km2": 0.0489475,
+      "duration_min": 30.0,
+      "tb": 78,
+      "hake_n": 11.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 11,
+      "measured": [
+        0,
+        3.0,
+        11.0
+      ],
+      "raised": [
+        0,
+        3.0,
+        11.0
+      ]
+    },
+    "comparison": {
+      "key": "2016|5|14|MOL|81.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 110.0,
+      "lat": 37.921166666666664,
+      "lon": -0.47683333333333333,
+      "area_km2": 0.047419300000000005,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 7.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 6,
+      "measured": [
+        2.0,
+        6.0,
+        7.0
+      ],
+      "raised": [
+        2.0,
+        6.0,
+        7.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|5|14|MOL|82.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 163.0,
+      "lat": 37.843666666666664,
+      "lon": -0.39866666666666667,
+      "area_km2": 0.0497866,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 161.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 22,
+      "measured": [
+        105.0,
+        156.0,
+        161.0
+      ],
+      "raised": [
+        105.0,
+        156.0,
+        161.0
+      ]
+    },
+    "comparison": {
+      "key": "2016|5|15|MOL|84.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 140.5,
+      "lat": 38.029333333333334,
+      "lon": -0.32316666666666666,
+      "area_km2": 0.0523531,
+      "duration_min": 30.0,
+      "tb": 60,
+      "hake_n": 37.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 22,
+      "measured": [
+        19.0,
+        27.0,
+        37.0
+      ],
+      "raised": [
+        19.0,
+        27.0,
+        37.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|5|16|MOL|89.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 82.5,
+      "lat": 38.21216666666667,
+      "lon": -0.24116666666666667,
+      "area_km2": 0.027387599999999998,
+      "duration_min": 20.0,
+      "tb": 68,
+      "hake_n": 5.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 4,
+      "measured": [
+        1.0,
+        4.0,
+        5.0
+      ],
+      "raised": [
+        1.0,
+        4.0,
+        5.0
+      ]
+    },
+    "comparison": {
+      "key": "2016|5|16|MOL|88.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 88.0,
+      "lat": 38.28066666666667,
+      "lon": -0.23916666666666667,
+      "area_km2": 0.0477816,
+      "duration_min": 30.0,
+      "tb": 47,
+      "hake_n": 6.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 4,
+      "measured": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "raised": [
+        5.0,
+        5.0,
+        6.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|5|17|MOL|94.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 91.5,
+      "lat": 38.361,
+      "lon": -0.03966666666666666,
+      "area_km2": 0.047226,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 29.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 14,
+      "measured": [
+        16.0,
+        28.0,
+        29.0
+      ],
+      "raised": [
+        16.0,
+        28.0,
+        29.0
+      ]
+    },
+    "comparison": {
+      "key": "2016|5|17|MOL|95.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 108.5,
+      "lat": 38.30983333333334,
+      "lon": 0.082,
+      "area_km2": 0.0464505,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 145.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 14,
+      "measured": [
+        132.0,
+        145.0,
+        145.0
+      ],
+      "raised": [
+        132.0,
+        145.0,
+        145.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|5|27|MOL|133.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 81.0,
+      "lat": 39.87983333333333,
+      "lon": 0.3398333333333333,
+      "area_km2": 0.045559199999999994,
+      "duration_min": 30.0,
+      "tb": 61,
+      "hake_n": 25.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 11,
+      "measured": [
+        13.0,
+        23.0,
+        25.0
+      ],
+      "raised": [
+        13.0,
+        23.0,
+        25.0
+      ]
+    },
+    "comparison": {
+      "key": "2016|5|27|MOL|134.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 83.0,
+      "lat": 39.88966666666667,
+      "lon": 0.4718333333333333,
+      "area_km2": 0.048834300000000004,
+      "duration_min": 30.0,
+      "tb": 53,
+      "hake_n": 59.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        42.0,
+        56.0,
+        59.0
+      ],
+      "raised": [
+        42.0,
+        56.0,
+        59.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|5|28|MOL|139.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 91.0,
+      "lat": 40.01116666666667,
+      "lon": 0.8713333333333334,
+      "area_km2": 0.0443456,
+      "duration_min": 30.0,
+      "tb": 63,
+      "hake_n": 50.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 22,
+      "measured": [
+        33.0,
+        44.0,
+        50.0
+      ],
+      "raised": [
+        33.0,
+        44.0,
+        50.0
+      ]
+    },
+    "comparison": {
+      "key": "2016|5|29|MOL|145.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 87.0,
+      "lat": 40.3215,
+      "lon": 0.9546666666666667,
+      "area_km2": 0.048834300000000004,
+      "duration_min": 30.0,
+      "tb": 42,
+      "hake_n": 39.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 21,
+      "measured": [
+        17.0,
+        28.0,
+        37.0
+      ],
+      "raised": [
+        18.256743256743256,
+        30.069930069930074,
+        39.73526473526474
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|5|28|MOL|140.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 108.0,
+      "lat": 40.030833333333334,
+      "lon": 0.9731666666666666,
+      "area_km2": 0.044752,
+      "duration_min": 30.0,
+      "tb": 57,
+      "hake_n": 315.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        49.0,
+        114.0,
+        122.0
+      ],
+      "raised": [
+        126.08358208955224,
+        293.33731343283574,
+        313.9223880597014
+      ]
+    },
+    "comparison": {
+      "key": "2016|5|29|MOL|146.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 96.0,
+      "lat": 40.30866666666667,
+      "lon": 1.1228333333333333,
+      "area_km2": 0.0455456,
+      "duration_min": 30.0,
+      "tb": 50,
+      "hake_n": 168.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 23,
+      "measured": [
+        108.0,
+        162.0,
+        168.0
+      ],
+      "raised": [
+        108.0,
+        162.0,
+        168.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2016|6|3|MOL|167.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 137.5,
+      "lat": 41.54783333333333,
+      "lon": 2.7976666666666667,
+      "area_km2": 0.0505648,
+      "duration_min": 30.0,
+      "tb": 56,
+      "hake_n": 218.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 43,
+      "measured": [
+        83.0,
+        176.0,
+        218.0
+      ],
+      "raised": [
+        83.0,
+        176.0,
+        218.0
+      ]
+    },
+    "comparison": {
+      "key": "2016|6|3|MOL|168.0000",
+      "year": 2016,
+      "vessel": "MOL",
+      "depth_m": 139.5,
+      "lat": 41.5,
+      "lon": 2.731333333333333,
+      "area_km2": 0.0526405,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 244.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 23,
+      "measured": [
+        114.0,
+        148.0,
+        155.0
+      ],
+      "raised": [
+        178.1501766784452,
+        231.28268551236746,
+        242.22173144876317
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|14|MOL|78.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 95.5,
+      "lat": 37.94883333333333,
+      "lon": -0.5086666666666667,
+      "area_km2": 0.048867,
+      "duration_min": 30.0,
+      "tb": 48,
+      "hake_n": 15.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 10,
+      "measured": [
+        1.0,
+        7.0,
+        15.0
+      ],
+      "raised": [
+        1.0,
+        7.0,
+        15.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|14|MOL|79.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 110.5,
+      "lat": 37.927,
+      "lon": -0.4765,
+      "area_km2": 0.050327199999999996,
+      "duration_min": 30.0,
+      "tb": 48,
+      "hake_n": 15.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 12,
+      "measured": [
+        9.0,
+        11.0,
+        15.0
+      ],
+      "raised": [
+        9.0,
+        11.0,
+        15.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|14|MOL|80.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 165.5,
+      "lat": 37.8475,
+      "lon": -0.3955,
+      "area_km2": 0.0514716,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 15.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 12,
+      "measured": [
+        7.0,
+        12.0,
+        15.0
+      ],
+      "raised": [
+        7.0,
+        12.0,
+        15.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|15|MOL|82.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 141.5,
+      "lat": 38.03733333333333,
+      "lon": -0.31633333333333336,
+      "area_km2": 0.054171,
+      "duration_min": 30.0,
+      "tb": 39,
+      "hake_n": 62.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 26,
+      "measured": [
+        24.0,
+        54.0,
+        63.0
+      ],
+      "raised": [
+        24.0,
+        54.0,
+        63.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|16|MOL|88.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 82.5,
+      "lat": 38.214166666666664,
+      "lon": -0.24100000000000002,
+      "area_km2": 0.0500346,
+      "duration_min": 30.0,
+      "tb": 75,
+      "hake_n": 86.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 34,
+      "measured": [
+        30.0,
+        58.0,
+        86.0
+      ],
+      "raised": [
+        30.0,
+        58.0,
+        86.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|16|MOL|87.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 87.5,
+      "lat": 38.278666666666666,
+      "lon": -0.23916666666666667,
+      "area_km2": 0.0507085,
+      "duration_min": 30.0,
+      "tb": 42,
+      "hake_n": 50.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 30,
+      "measured": [
+        27.0,
+        33.0,
+        51.0
+      ],
+      "raised": [
+        27.0,
+        33.0,
+        51.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|17|MOL|93.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 91.5,
+      "lat": 38.36416666666666,
+      "lon": -0.037000000000000005,
+      "area_km2": 0.0502818,
+      "duration_min": 30.0,
+      "tb": 39,
+      "hake_n": 266.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 39,
+      "measured": [
+        138.0,
+        238.0,
+        266.0
+      ],
+      "raised": [
+        138.0,
+        238.0,
+        266.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|17|MOL|94.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 109.0,
+      "lat": 38.308166666666665,
+      "lon": 0.0755,
+      "area_km2": 0.0497268,
+      "duration_min": 30.0,
+      "tb": 24,
+      "hake_n": 87.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 20,
+      "measured": [
+        50.0,
+        84.0,
+        87.0
+      ],
+      "raised": [
+        50.0,
+        84.0,
+        87.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|21|MOL|107.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 86.0,
+      "lat": 38.9545,
+      "lon": 0.12933333333333333,
+      "area_km2": 0.0515375,
+      "duration_min": 30.0,
+      "tb": 40,
+      "hake_n": 18.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 15,
+      "measured": [
+        2.0,
+        8.0,
+        18.0
+      ],
+      "raised": [
+        2.0,
+        8.0,
+        18.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|21|MOL|108.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 98.5,
+      "lat": 38.906333333333336,
+      "lon": 0.20916666666666667,
+      "area_km2": 0.052429,
+      "duration_min": 30.0,
+      "tb": 38,
+      "hake_n": 68.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        42.0,
+        65.0,
+        68.0
+      ],
+      "raised": [
+        42.0,
+        65.0,
+        68.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|21|MOL|109.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 89.0,
+      "lat": 38.838166666666666,
+      "lon": 0.25266666666666665,
+      "area_km2": 0.053485,
+      "duration_min": 30.0,
+      "tb": 45,
+      "hake_n": 84.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 35,
+      "measured": [
+        19.0,
+        61.0,
+        84.0
+      ],
+      "raised": [
+        19.0,
+        61.0,
+        84.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|22|MOL|114.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 112.0,
+      "lat": 38.98433333333333,
+      "lon": 0.19499999999999998,
+      "area_km2": 0.051336,
+      "duration_min": 30.0,
+      "tb": 39,
+      "hake_n": 457.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 22,
+      "measured": [
+        110.0,
+        145.0,
+        149.0
+      ],
+      "raised": [
+        337.2735507246377,
+        444.58786231884056,
+        456.85235507246375
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|24|MOL|122.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 116.0,
+      "lat": 39.28916666666667,
+      "lon": -0.026333333333333334,
+      "area_km2": 0.054131,
+      "duration_min": 30.0,
+      "tb": 50,
+      "hake_n": 133.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        109.0,
+        127.0,
+        133.0
+      ],
+      "raised": [
+        109.0,
+        127.0,
+        133.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|23|MOL|118.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 122.5,
+      "lat": 39.107166666666664,
+      "lon": 0.11349999999999999,
+      "area_km2": 0.0520775,
+      "duration_min": 32.0,
+      "tb": 46,
+      "hake_n": 446.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 25,
+      "measured": [
+        137.0,
+        153.0,
+        160.0
+      ],
+      "raised": [
+        381.2387791741473,
+        425.7630161579894,
+        445.2423698384204
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|24|MOL|125.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 130.0,
+      "lat": 39.454166666666666,
+      "lon": 0.017666666666666667,
+      "area_km2": 0.053630300000000006,
+      "duration_min": 30.0,
+      "tb": 36,
+      "hake_n": 260.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        149.0,
+        190.0,
+        191.0
+      ],
+      "raised": [
+        203.07868020304568,
+        258.9593908629442,
+        260.3223350253807
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|24|MOL|124.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 114.0,
+      "lat": 39.419333333333334,
+      "lon": -0.03233333333333333,
+      "area_km2": 0.0462384,
+      "duration_min": 30.0,
+      "tb": 36,
+      "hake_n": 87.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        65.0,
+        85.0,
+        87.0
+      ],
+      "raised": [
+        65.0,
+        85.0,
+        87.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|25|MOL|127.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 80.0,
+      "lat": 39.58383333333334,
+      "lon": -0.012833333333333334,
+      "area_km2": 0.050625699999999996,
+      "duration_min": 30.0,
+      "tb": 53,
+      "hake_n": 28.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        8.0,
+        19.0,
+        28.0
+      ],
+      "raised": [
+        8.0,
+        19.0,
+        28.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|24|MOL|123.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 86.5,
+      "lat": 39.368,
+      "lon": -0.09233333333333334,
+      "area_km2": 0.0492625,
+      "duration_min": 30.0,
+      "tb": 47,
+      "hake_n": 64.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        36.0,
+        59.0,
+        64.0
+      ],
+      "raised": [
+        36.0,
+        59.0,
+        64.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|27|MOL|132.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 83.0,
+      "lat": 39.88633333333333,
+      "lon": 0.4668333333333334,
+      "area_km2": 0.0495404,
+      "duration_min": 30.0,
+      "tb": 35,
+      "hake_n": 22.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 16,
+      "measured": [
+        3.0,
+        16.0,
+        22.0
+      ],
+      "raised": [
+        3.0,
+        16.0,
+        22.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|27|MOL|131.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 80.5,
+      "lat": 39.877500000000005,
+      "lon": 0.3346666666666666,
+      "area_km2": 0.0470496,
+      "duration_min": 30.0,
+      "tb": 50,
+      "hake_n": 24.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        4.0,
+        19.0,
+        24.0
+      ],
+      "raised": [
+        4.0,
+        19.0,
+        24.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|28|MOL|137.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 91.5,
+      "lat": 40.010666666666665,
+      "lon": 0.8681666666666668,
+      "area_km2": 0.0459135,
+      "duration_min": 30.0,
+      "tb": 38,
+      "hake_n": 28.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 16,
+      "measured": [
+        15.0,
+        24.0,
+        28.0
+      ],
+      "raised": [
+        15.0,
+        24.0,
+        28.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|29|MOL|143.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 87.0,
+      "lat": 40.3195,
+      "lon": 0.9508333333333333,
+      "area_km2": 0.0496121,
+      "duration_min": 30.0,
+      "tb": 30,
+      "hake_n": 34.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 18,
+      "measured": [
+        17.0,
+        30.0,
+        34.0
+      ],
+      "raised": [
+        17.0,
+        30.0,
+        34.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|5|28|MOL|138.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 107.5,
+      "lat": 40.02633333333333,
+      "lon": 0.9725,
+      "area_km2": 0.051556199999999996,
+      "duration_min": 30.0,
+      "tb": 51,
+      "hake_n": 249.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        164.0,
+        240.0,
+        249.0
+      ],
+      "raised": [
+        164.0,
+        240.0,
+        249.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|5|29|MOL|144.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 96.0,
+      "lat": 40.31066666666666,
+      "lon": 1.1233333333333335,
+      "area_km2": 0.0509515,
+      "duration_min": 30.0,
+      "tb": 34,
+      "hake_n": 31.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 21,
+      "measured": [
+        13.0,
+        25.0,
+        31.0
+      ],
+      "raised": [
+        13.0,
+        25.0,
+        31.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2017|6|1|MOL|159.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 133.5,
+      "lat": 41.974,
+      "lon": 3.283166666666667,
+      "area_km2": 0.0492682,
+      "duration_min": 30.0,
+      "tb": 76,
+      "hake_n": 25.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 19,
+      "measured": [
+        9.0,
+        14.0,
+        25.0
+      ],
+      "raised": [
+        9.0,
+        14.0,
+        25.0
+      ]
+    },
+    "comparison": {
+      "key": "2017|6|1|MOL|158.0000",
+      "year": 2017,
+      "vessel": "MOL",
+      "depth_m": 120.0,
+      "lat": 42.12266666666666,
+      "lon": 3.375,
+      "area_km2": 0.0533324,
+      "duration_min": 30.0,
+      "tb": 47,
+      "hake_n": 28.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 16,
+      "measured": [
+        12.0,
+        25.0,
+        28.0
+      ],
+      "raised": [
+        12.0,
+        25.0,
+        28.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2018|5|16|MOL|71.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 115.0,
+      "lat": 37.7245,
+      "lon": -0.5295,
+      "area_km2": 0.0483372,
+      "duration_min": 30.0,
+      "tb": 61,
+      "hake_n": 30.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 16,
+      "measured": [
+        25.0,
+        29.0,
+        31.0
+      ],
+      "raised": [
+        25.0,
+        29.0,
+        31.0
+      ]
+    },
+    "comparison": {
+      "key": "2018|5|18|MOL|78.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 110.5,
+      "lat": 37.92583333333334,
+      "lon": -0.47383333333333333,
+      "area_km2": 0.047419300000000005,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 57.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 21,
+      "measured": [
+        43.0,
+        52.0,
+        57.0
+      ],
+      "raised": [
+        43.0,
+        52.0,
+        57.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2018|5|30|MOL|126.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 91.0,
+      "lat": 40.013333333333335,
+      "lon": 0.8725,
+      "area_km2": 0.0463229,
+      "duration_min": 30.0,
+      "tb": 43,
+      "hake_n": 48.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 22,
+      "measured": [
+        20.0,
+        39.0,
+        48.0
+      ],
+      "raised": [
+        20.0,
+        39.0,
+        48.0
+      ]
+    },
+    "comparison": {
+      "key": "2018|5|30|MOL|124.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 95.0,
+      "lat": 39.83083333333333,
+      "lon": 0.7068333333333333,
+      "area_km2": 0.0446958,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 60.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        20.0,
+        46.0,
+        60.0
+      ],
+      "raised": [
+        20.0,
+        46.0,
+        60.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2018|5|30|MOL|127.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 110.0,
+      "lat": 40.03633333333333,
+      "lon": 0.9834999999999999,
+      "area_km2": 0.047454800000000005,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 201.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 29,
+      "measured": [
+        10.0,
+        39.0,
+        158.0
+      ],
+      "raised": [
+        12.713120830244627,
+        49.58117123795403,
+        200.8673091178652
+      ]
+    },
+    "comparison": {
+      "key": "2018|5|31|MOL|132.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 87.0,
+      "lat": 40.3205,
+      "lon": 0.9545,
+      "area_km2": 0.0469896,
+      "duration_min": 30.0,
+      "tb": 24,
+      "hake_n": 6.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 6,
+      "measured": [
+        0,
+        1.0,
+        6.0
+      ],
+      "raised": [
+        0,
+        1.002004008016032,
+        6.012024048096191
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2018|6|3|MOL|148.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 127.5,
+      "lat": 41.96116666666667,
+      "lon": 3.282,
+      "area_km2": 0.0438681,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 169.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 33,
+      "measured": [
+        74.0,
+        148.0,
+        169.0
+      ],
+      "raised": [
+        74.0,
+        148.0,
+        169.0
+      ]
+    },
+    "comparison": {
+      "key": "2018|6|3|MOL|149.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 122.0,
+      "lat": 42.10466666666666,
+      "lon": 3.359833333333333,
+      "area_km2": 0.047730699999999994,
+      "duration_min": 30.0,
+      "tb": 34,
+      "hake_n": 32.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        5.0,
+        24.0,
+        32.0
+      ],
+      "raised": [
+        5.0,
+        24.0,
+        32.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2018|6|5|MOL|154.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 105.0,
+      "lat": 41.54133333333333,
+      "lon": 2.9243333333333332,
+      "area_km2": 0.045156800000000004,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 13.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 11,
+      "measured": [
+        1.0,
+        8.0,
+        13.0
+      ],
+      "raised": [
+        1.0,
+        8.0,
+        13.0
+      ]
+    },
+    "comparison": {
+      "key": "2018|6|3|MOL|146.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 129.5,
+      "lat": 41.72883333333333,
+      "lon": 3.2511666666666663,
+      "area_km2": 0.0446958,
+      "duration_min": 30.0,
+      "tb": 57,
+      "hake_n": 127.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 24,
+      "measured": [
+        33.0,
+        122.0,
+        127.0
+      ],
+      "raised": [
+        33.0,
+        122.0,
+        127.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2018|6|6|MOL|158.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 139.0,
+      "lat": 41.55333333333333,
+      "lon": 2.8011666666666666,
+      "area_km2": 0.0521451,
+      "duration_min": 30.0,
+      "tb": 48,
+      "hake_n": 101.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 27,
+      "measured": [
+        3.0,
+        51.0,
+        101.0
+      ],
+      "raised": [
+        3.0,
+        51.0,
+        101.0
+      ]
+    },
+    "comparison": {
+      "key": "2018|6|6|MOL|159.0000",
+      "year": 2018,
+      "vessel": "MOL",
+      "depth_m": 139.5,
+      "lat": 41.50116666666666,
+      "lon": 2.7321666666666666,
+      "area_km2": 0.0513174,
+      "duration_min": 30.0,
+      "tb": 33,
+      "hake_n": 18.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 14,
+      "measured": [
+        4.0,
+        15.0,
+        18.0
+      ],
+      "raised": [
+        4.0,
+        15.0,
+        18.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2019|5|17|MOL|75.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 115.5,
+      "lat": 37.723499999999994,
+      "lon": -0.5306666666666666,
+      "area_km2": 0.0548212,
+      "duration_min": 30.0,
+      "tb": 64,
+      "hake_n": 20.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 9,
+      "measured": [
+        17.0,
+        17.0,
+        20.0
+      ],
+      "raised": [
+        17.0,
+        17.0,
+        20.0
+      ]
+    },
+    "comparison": {
+      "key": "2019|5|19|MOL|82.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 110.0,
+      "lat": 37.927,
+      "lon": -0.4735,
+      "area_km2": 0.0506292,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 9.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 8,
+      "measured": [
+        4.0,
+        4.0,
+        9.0
+      ],
+      "raised": [
+        4.0,
+        4.0,
+        9.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2019|5|31|MOL|130.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 95.0,
+      "lat": 39.8285,
+      "lon": 0.7033333333333334,
+      "area_km2": 0.0489475,
+      "duration_min": 30.0,
+      "tb": 62,
+      "hake_n": 70.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 18,
+      "measured": [
+        53.0,
+        67.0,
+        70.0
+      ],
+      "raised": [
+        53.0,
+        67.0,
+        70.0
+      ]
+    },
+    "comparison": {
+      "key": "2019|5|30|MOL|127.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 84.0,
+      "lat": 39.8865,
+      "lon": 0.4671666666666667,
+      "area_km2": 0.0528633,
+      "duration_min": 30.0,
+      "tb": 43,
+      "hake_n": 3.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 3,
+      "measured": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "raised": [
+        2.0,
+        2.0,
+        3.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2019|5|31|MOL|132.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 91.5,
+      "lat": 40.010666666666665,
+      "lon": 0.8706666666666667,
+      "area_km2": 0.050559599999999996,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 22.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 16,
+      "measured": [
+        11.0,
+        15.0,
+        22.0
+      ],
+      "raised": [
+        11.0,
+        15.0,
+        22.0
+      ]
+    },
+    "comparison": {
+      "key": "2019|6|1|MOL|138.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 88.0,
+      "lat": 40.321000000000005,
+      "lon": 0.9551666666666667,
+      "area_km2": 0.053248699999999996,
+      "duration_min": 30.0,
+      "tb": 33,
+      "hake_n": 33.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 14,
+      "measured": [
+        23.0,
+        33.0,
+        33.0
+      ],
+      "raised": [
+        23.0,
+        33.0,
+        33.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2019|5|31|MOL|133.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 109.0,
+      "lat": 40.032666666666664,
+      "lon": 0.9795,
+      "area_km2": 0.0504897,
+      "duration_min": 30.0,
+      "tb": 57,
+      "hake_n": 159.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 20,
+      "measured": [
+        125.0,
+        155.0,
+        159.0
+      ],
+      "raised": [
+        125.0,
+        155.0,
+        159.0
+      ]
+    },
+    "comparison": {
+      "key": "2019|6|1|MOL|139.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 96.0,
+      "lat": 40.31016666666667,
+      "lon": 1.1260000000000001,
+      "area_km2": 0.0492682,
+      "duration_min": 30.0,
+      "tb": 42,
+      "hake_n": 43.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 18,
+      "measured": [
+        33.0,
+        39.0,
+        43.0
+      ],
+      "raised": [
+        33.0,
+        39.0,
+        43.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2019|6|5|MOL|156.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 104.5,
+      "lat": 41.54216666666666,
+      "lon": 2.9211666666666667,
+      "area_km2": 0.0481084,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 2.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 2,
+      "measured": [
+        0,
+        0,
+        2.0
+      ],
+      "raised": [
+        0,
+        0,
+        2.0
+      ]
+    },
+    "comparison": {
+      "key": "2019|6|4|MOL|152.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 129.5,
+      "lat": 41.72966666666666,
+      "lon": 3.2514999999999996,
+      "area_km2": 0.052079,
+      "duration_min": 30.0,
+      "tb": 61,
+      "hake_n": 111.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 21,
+      "measured": [
+        78.0,
+        107.0,
+        111.0
+      ],
+      "raised": [
+        78.0,
+        107.0,
+        111.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2019|6|6|MOL|160.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 138.5,
+      "lat": 41.55316666666666,
+      "lon": 2.8006666666666664,
+      "area_km2": 0.061393800000000005,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 73.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 25,
+      "measured": [
+        15.0,
+        56.0,
+        73.0
+      ],
+      "raised": [
+        15.0,
+        56.0,
+        73.0
+      ]
+    },
+    "comparison": {
+      "key": "2019|6|6|MOL|161.0000",
+      "year": 2019,
+      "vessel": "MOL",
+      "depth_m": 139.5,
+      "lat": 41.501333333333335,
+      "lon": 2.7325,
+      "area_km2": 0.0552822,
+      "duration_min": 30.0,
+      "tb": 48,
+      "hake_n": 52.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 21,
+      "measured": [
+        14.0,
+        47.0,
+        52.0
+      ],
+      "raised": [
+        14.0,
+        47.0,
+        52.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2020|5|31|MOL|5.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 95.5,
+      "lat": 39.83133333333333,
+      "lon": 0.7073333333333333,
+      "area_km2": 0.049931699999999996,
+      "duration_min": 30.0,
+      "tb": 65,
+      "hake_n": 43.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 12,
+      "measured": [
+        39.0,
+        41.0,
+        43.0
+      ],
+      "raised": [
+        39.0,
+        41.0,
+        43.0
+      ]
+    },
+    "comparison": {
+      "key": "2020|5|30|MOL|1.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 80.5,
+      "lat": 39.87116666666667,
+      "lon": 0.31216666666666665,
+      "area_km2": 0.050785,
+      "duration_min": 30.0,
+      "tb": 62,
+      "hake_n": 4.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 4,
+      "measured": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "raised": [
+        1.0,
+        1.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2020|5|31|MOL|7.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 106.5,
+      "lat": 40.0415,
+      "lon": 0.9888333333333333,
+      "area_km2": 0.060974,
+      "duration_min": 30.0,
+      "tb": 43,
+      "hake_n": 250.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 32,
+      "measured": [
+        161.0,
+        249.0,
+        250.0
+      ],
+      "raised": [
+        161.0,
+        249.0,
+        250.0
+      ]
+    },
+    "comparison": {
+      "key": "2020|6|1|MOL|13.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 88.5,
+      "lat": 40.31816666666667,
+      "lon": 0.953,
+      "area_km2": 0.050922,
+      "duration_min": 30.0,
+      "tb": 43,
+      "hake_n": 12.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 11,
+      "measured": [
+        5.0,
+        10.0,
+        12.0
+      ],
+      "raised": [
+        5.0,
+        10.0,
+        12.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2020|5|31|MOL|8.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 91.5,
+      "lat": 40.021499999999996,
+      "lon": 0.8805,
+      "area_km2": 0.0525136,
+      "duration_min": 30.0,
+      "tb": 52,
+      "hake_n": 17.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 10,
+      "measured": [
+        13.0,
+        13.0,
+        17.0
+      ],
+      "raised": [
+        13.0,
+        13.0,
+        17.0
+      ]
+    },
+    "comparison": {
+      "key": "2020|6|10|MOL|55.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 84.0,
+      "lat": 39.88583333333334,
+      "lon": 0.4666666666666667,
+      "area_km2": 0.04932,
+      "duration_min": 30.0,
+      "tb": 41,
+      "hake_n": 10.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 10,
+      "measured": [
+        4.0,
+        6.0,
+        10.0
+      ],
+      "raised": [
+        4.0,
+        6.0,
+        10.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2020|6|1|MOL|14.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 96.5,
+      "lat": 40.310833333333335,
+      "lon": 1.1245,
+      "area_km2": 0.051264,
+      "duration_min": 30.0,
+      "tb": 47,
+      "hake_n": 21.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 11,
+      "measured": [
+        8.0,
+        20.0,
+        21.0
+      ],
+      "raised": [
+        8.0,
+        20.0,
+        21.0
+      ]
+    },
+    "comparison": {
+      "key": "2020|6|2|MOL|19.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 85.5,
+      "lat": 40.598333333333336,
+      "lon": 1.1073333333333333,
+      "area_km2": 0.0499848,
+      "duration_min": 30.0,
+      "tb": 46,
+      "hake_n": 16.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 12,
+      "measured": [
+        11.0,
+        14.0,
+        16.0
+      ],
+      "raised": [
+        11.0,
+        14.0,
+        16.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2020|6|5|MOL|31.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 140.5,
+      "lat": 41.55366666666667,
+      "lon": 2.8013333333333335,
+      "area_km2": 0.059276,
+      "duration_min": 30.0,
+      "tb": 47,
+      "hake_n": 152.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 40,
+      "measured": [
+        37.0,
+        114.0,
+        152.0
+      ],
+      "raised": [
+        37.0,
+        114.0,
+        152.0
+      ]
+    },
+    "comparison": {
+      "key": "2020|6|5|MOL|32.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 140.0,
+      "lat": 41.5015,
+      "lon": 2.7329999999999997,
+      "area_km2": 0.0569415,
+      "duration_min": 30.0,
+      "tb": 55,
+      "hake_n": 96.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 24,
+      "measured": [
+        20.0,
+        91.0,
+        96.0
+      ],
+      "raised": [
+        20.0,
+        91.0,
+        96.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2020|6|7|MOL|39.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 105.5,
+      "lat": 41.543,
+      "lon": 2.920166666666667,
+      "area_km2": 0.050283,
+      "duration_min": 30.0,
+      "tb": 50,
+      "hake_n": 0,
+      "hake_record": false,
+      "star": true,
+      "length_rows": 0,
+      "measured": [
+        0,
+        0,
+        0
+      ],
+      "raised": [
+        0,
+        0,
+        0
+      ]
+    },
+    "comparison": {
+      "key": "2020|6|4|MOL|26.0000",
+      "year": 2020,
+      "vessel": "MOL",
+      "depth_m": 128.5,
+      "lat": 41.71366666666666,
+      "lon": 3.241166666666667,
+      "area_km2": 0.0434004,
+      "duration_min": 25.0,
+      "tb": 53,
+      "hake_n": 110.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 15,
+      "measured": [
+        76.0,
+        109.0,
+        110.0
+      ],
+      "raised": [
+        76.0,
+        109.0,
+        110.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|5|22|MOL|108.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 116.0,
+      "lat": 38.80916666666667,
+      "lon": 0.341,
+      "area_km2": 0.0510415,
+      "duration_min": 30.0,
+      "tb": 39,
+      "hake_n": 143.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 29,
+      "measured": [
+        59.0,
+        122.0,
+        143.0
+      ],
+      "raised": [
+        59.0,
+        122.0,
+        143.0
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|22|MOL|107.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 98.5,
+      "lat": 38.91016666666667,
+      "lon": 0.2075,
+      "area_km2": 0.0507085,
+      "duration_min": 30.0,
+      "tb": 41,
+      "hake_n": 25.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 17,
+      "measured": [
+        2.0,
+        11.0,
+        25.0
+      ],
+      "raised": [
+        2.0,
+        11.0,
+        25.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|5|23|MOL|109.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 128.0,
+      "lat": 38.8695,
+      "lon": 0.3433333333333334,
+      "area_km2": 0.0545415,
+      "duration_min": 30.0,
+      "tb": 44,
+      "hake_n": 144.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 16,
+      "measured": [
+        97.0,
+        142.0,
+        144.0
+      ],
+      "raised": [
+        97.0,
+        142.0,
+        144.0
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|23|MOL|110.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 111.0,
+      "lat": 38.984833333333334,
+      "lon": 0.19233333333333333,
+      "area_km2": 0.052782,
+      "duration_min": 30.0,
+      "tb": 45,
+      "hake_n": 39.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 17,
+      "measured": [
+        10.0,
+        33.0,
+        39.0
+      ],
+      "raised": [
+        10.0,
+        33.0,
+        39.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|5|27|MOL|126.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 95.0,
+      "lat": 39.8275,
+      "lon": 0.7013333333333333,
+      "area_km2": 0.0536154,
+      "duration_min": 30.0,
+      "tb": 56,
+      "hake_n": 866.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 22,
+      "measured": [
+        86.0,
+        169.0,
+        174.0
+      ],
+      "raised": [
+        427.7036048064086,
+        840.487316421896,
+        865.3538050734314
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|26|MOL|122.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 80.5,
+      "lat": 39.87133333333334,
+      "lon": 0.31183333333333335,
+      "area_km2": 0.052901300000000005,
+      "duration_min": 30.0,
+      "tb": 59,
+      "hake_n": 107.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 27,
+      "measured": [
+        18.0,
+        94.0,
+        107.0
+      ],
+      "raised": [
+        18.0,
+        94.0,
+        107.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|5|27|MOL|128.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 109.0,
+      "lat": 40.0325,
+      "lon": 0.9791666666666666,
+      "area_km2": 0.0547266,
+      "duration_min": 30.0,
+      "tb": 55,
+      "hake_n": 656.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 26,
+      "measured": [
+        95.0,
+        198.0,
+        209.0
+      ],
+      "raised": [
+        298.59036985345426,
+        622.3251919050944,
+        656.8988136775996
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|28|MOL|134.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 88.0,
+      "lat": 40.31816666666667,
+      "lon": 0.9516666666666667,
+      "area_km2": 0.0539821,
+      "duration_min": 30.0,
+      "tb": 36,
+      "hake_n": 20.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 12,
+      "measured": [
+        10.0,
+        19.0,
+        20.0
+      ],
+      "raised": [
+        10.0,
+        19.0,
+        20.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|5|27|MOL|129.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 91.5,
+      "lat": 40.010999999999996,
+      "lon": 0.8704999999999999,
+      "area_km2": 0.0533376,
+      "duration_min": 30.0,
+      "tb": 59,
+      "hake_n": 287.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        27.0,
+        187.0,
+        205.0
+      ],
+      "raised": [
+        37.784082535003684,
+        261.689756816507,
+        286.87914517317614
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|26|MOL|123.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 84.0,
+      "lat": 39.88433333333333,
+      "lon": 0.4653333333333334,
+      "area_km2": 0.0545415,
+      "duration_min": 30.0,
+      "tb": 56,
+      "hake_n": 261.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 27,
+      "measured": [
+        16.0,
+        153.0,
+        179.0
+      ],
+      "raised": [
+        23.228010247651582,
+        222.11784799316825,
+        259.8633646456021
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|5|28|MOL|135.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 96.0,
+      "lat": 40.313,
+      "lon": 1.1271666666666667,
+      "area_km2": 0.052079,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 206.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        82.0,
+        196.0,
+        206.0
+      ],
+      "raised": [
+        82.0,
+        196.0,
+        206.0
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|29|MOL|140.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 84.5,
+      "lat": 40.598,
+      "lon": 1.1076666666666666,
+      "area_km2": 0.0510415,
+      "duration_min": 30.0,
+      "tb": 41,
+      "hake_n": 10.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 10,
+      "measured": [
+        5.0,
+        6.0,
+        10.0
+      ],
+      "raised": [
+        5.0,
+        6.0,
+        10.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|5|31|MOL|150.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 126.5,
+      "lat": 41.962,
+      "lon": 3.282166666666667,
+      "area_km2": 0.0470105,
+      "duration_min": 30.0,
+      "tb": 73,
+      "hake_n": 19.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 9,
+      "measured": [
+        16.0,
+        18.0,
+        19.0
+      ],
+      "raised": [
+        16.0,
+        18.0,
+        19.0
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|31|MOL|151.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 121.5,
+      "lat": 42.10433333333334,
+      "lon": 3.3594999999999997,
+      "area_km2": 0.052421,
+      "duration_min": 30.0,
+      "tb": 54,
+      "hake_n": 160.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 18,
+      "measured": [
+        115.0,
+        157.0,
+        160.0
+      ],
+      "raised": [
+        115.0,
+        157.0,
+        160.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2021|6|3|MOL|160.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 138.5,
+      "lat": 41.554500000000004,
+      "lon": 2.8018333333333336,
+      "area_km2": 0.053126,
+      "duration_min": 30.0,
+      "tb": 71,
+      "hake_n": 221.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 26,
+      "measured": [
+        83.0,
+        135.0,
+        148.0
+      ],
+      "raised": [
+        124.31285231116122,
+        202.195603156708,
+        221.66629086809465
+      ]
+    },
+    "comparison": {
+      "key": "2021|5|31|MOL|148.0000",
+      "year": 2021,
+      "vessel": "MOL",
+      "depth_m": 128.5,
+      "lat": 41.73116666666667,
+      "lon": 3.2526666666666673,
+      "area_km2": 0.0490639,
+      "duration_min": 30.0,
+      "tb": 59,
+      "hake_n": 331.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 22,
+      "measured": [
+        98.0,
+        188.0,
+        196.0
+      ],
+      "raised": [
+        165.77114427860695,
+        318.00995024875624,
+        331.54228855721396
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2022|5|27|MOL|87.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 146.5,
+      "lat": 38.0925,
+      "lon": -0.24100000000000002,
+      "area_km2": 0.05556,
+      "duration_min": 30.0,
+      "tb": 45,
+      "hake_n": 17.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 12,
+      "measured": [
+        2.0,
+        12.0,
+        17.0
+      ],
+      "raised": [
+        2.0,
+        12.0,
+        17.0
+      ]
+    },
+    "comparison": {
+      "key": "2022|5|27|MOL|86.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 140.0,
+      "lat": 38.02166666666667,
+      "lon": -0.328,
+      "area_km2": 0.0565595,
+      "duration_min": 30.0,
+      "tb": 40,
+      "hake_n": 25.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        5.0,
+        19.0,
+        25.0
+      ],
+      "raised": [
+        5.0092936802973975,
+        19.03531598513011,
+        25.046468401486983
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2022|6|1|MOL|110.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 128.5,
+      "lat": 38.86816666666667,
+      "lon": 0.3443333333333333,
+      "area_km2": 0.0550044,
+      "duration_min": 30.0,
+      "tb": 34,
+      "hake_n": 171.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 28,
+      "measured": [
+        90.0,
+        161.0,
+        171.0
+      ],
+      "raised": [
+        90.0,
+        161.0,
+        171.0
+      ]
+    },
+    "comparison": {
+      "key": "2022|5|31|MOL|109.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 117.0,
+      "lat": 38.80733333333333,
+      "lon": 0.34199999999999997,
+      "area_km2": 0.0521451,
+      "duration_min": 30.0,
+      "tb": 35,
+      "hake_n": 31.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        10.0,
+        25.0,
+        31.0
+      ],
+      "raised": [
+        10.01085776330076,
+        25.027144408251896,
+        31.033659066232353
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2022|6|6|MOL|130.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 96.0,
+      "lat": 39.82866666666666,
+      "lon": 0.7031666666666666,
+      "area_km2": 0.0548925,
+      "duration_min": 30.0,
+      "tb": 43,
+      "hake_n": 78.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 24,
+      "measured": [
+        7.0,
+        67.0,
+        78.0
+      ],
+      "raised": [
+        7.0,
+        67.0,
+        78.0
+      ]
+    },
+    "comparison": {
+      "key": "2022|6|5|MOL|128.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 86.0,
+      "lat": 39.882666666666665,
+      "lon": 0.46366666666666667,
+      "area_km2": 0.054448800000000006,
+      "duration_min": 30.0,
+      "tb": 45,
+      "hake_n": 9.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 9,
+      "measured": [
+        0,
+        2.0,
+        9.0
+      ],
+      "raised": [
+        0,
+        2.0,
+        9.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2022|6|6|MOL|132.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 92.5,
+      "lat": 40.01,
+      "lon": 0.8696666666666667,
+      "area_km2": 0.05704,
+      "duration_min": 30.0,
+      "tb": 49,
+      "hake_n": 62.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 21,
+      "measured": [
+        3.0,
+        40.0,
+        62.0
+      ],
+      "raised": [
+        3.0,
+        40.0,
+        62.0
+      ]
+    },
+    "comparison": {
+      "key": "2022|6|6|MOL|134.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 80.5,
+      "lat": 40.16016666666667,
+      "lon": 0.7394999999999999,
+      "area_km2": 0.0518692,
+      "duration_min": 30.0,
+      "tb": 32,
+      "hake_n": 58.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 19,
+      "measured": [
+        30.0,
+        52.0,
+        58.0
+      ],
+      "raised": [
+        30.0,
+        52.0,
+        58.0
+      ]
+    }
+  },
+  {
+    "survey": "MEDITS",
+    "star": {
+      "key": "2022|6|6|MOL|133.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 109.5,
+      "lat": 40.03033333333334,
+      "lon": 0.9768333333333333,
+      "area_km2": 0.055737,
+      "duration_min": 30.0,
+      "tb": 55,
+      "hake_n": 161.0,
+      "hake_record": true,
+      "star": true,
+      "length_rows": 28,
+      "measured": [
+        6.0,
+        126.0,
+        161.0
+      ],
+      "raised": [
+        6.0,
+        126.0,
+        161.0
+      ]
+    },
+    "comparison": {
+      "key": "2022|6|7|MOL|138.0000",
+      "year": 2022,
+      "vessel": "MOL",
+      "depth_m": 89.0,
+      "lat": 40.31733333333333,
+      "lon": 0.9508333333333333,
+      "area_km2": 0.0536154,
+      "duration_min": 30.0,
+      "tb": 29,
+      "hake_n": 42.0,
+      "hake_record": true,
+      "star": false,
+      "length_rows": 20,
+      "measured": [
+        19.0,
+        37.0,
+        42.0
+      ],
+      "raised": [
+        19.0,
+        37.0,
+        42.0
+      ]
+    }
+  }
+]

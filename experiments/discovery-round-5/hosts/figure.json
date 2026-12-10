@@ -1,0 +1,16 @@
+{
+ "source": "https://archive.org/download/biostor-129277/biostor-129277.pdf",
+ "page": "printed p. 224, Figure 2C, PDF page 3",
+ "render": "pdftoppm -f 3 -l 3 -scale-to 2300 -singlefile -png source.pdf figure2",
+ "canvas_pixels": [1732,2300],
+ "coordinate_origin": "upper left corner of full page",
+ "individual_shell_length_mm": 9.9,
+ "teeth": [
+   {"row":1,"side_in_drawing":"left","denticles":true,"apical_tip_xy":[304,658],"base_xy":[236,890]},
+   {"row":1,"side_in_drawing":"right","denticles":true,"apical_tip_xy":[359,681],"base_xy":[289,891]},
+   {"row":7,"side_in_drawing":"left","denticles":true,"apical_tip_xy":[456,663],"base_xy":[385,886]},
+   {"row":7,"side_in_drawing":"right","denticles":true,"apical_tip_xy":[517,714],"base_xy":[456,886]},
+   {"row":28,"side_in_drawing":"left","denticles":false,"apical_tip_xy":[661,564],"base_xy":[566,886]},
+   {"row":28,"side_in_drawing":"right","denticles":false,"apical_tip_xy":[735,577],"base_xy":[649,889]}
+ ]
+}

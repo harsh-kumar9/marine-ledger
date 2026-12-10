@@ -1,0 +1,8 @@
+{
+  "holdout-independent-6652.json": "https://api.gbif.org/v1/occurrence/search?eventDate=1997-12-15&decimalLatitude=-25.950000%2C-25.750000&decimalLongitude=-45.883333%2C-45.683333&limit=300",
+  "holdout-independent-6659.json": "https://api.gbif.org/v1/occurrence/search?eventDate=1998-01-09&decimalLatitude=-24.433333%2C-24.233333&decimalLongitude=-43.866667%2C-43.666667&limit=300",
+  "holdout-independent-6661.json": "https://api.gbif.org/v1/occurrence/search?eventDate=1998-01-09&decimalLatitude=-24.216667%2C-24.016667&decimalLongitude=-45.950000%2C-45.750000&limit=300",
+  "holdout-independent-6666.json": "https://api.gbif.org/v1/occurrence/search?eventDate=1998-01-10&decimalLatitude=-24.383333%2C-24.183333&decimalLongitude=-44.300000%2C-44.100000&limit=300",
+  "holdout-independent-6678.json": "https://api.gbif.org/v1/occurrence/search?eventDate=1998-01-12&decimalLatitude=-24.866667%2C-24.666667&decimalLongitude=-45.283333%2C-45.083333&limit=300",
+  "holdout-independent-6681.json": "https://api.gbif.org/v1/occurrence/search?eventDate=1998-01-12&decimalLatitude=-25.283333%2C-25.083333&decimalLongitude=-45.033333%2C-44.833333&limit=300"
+}

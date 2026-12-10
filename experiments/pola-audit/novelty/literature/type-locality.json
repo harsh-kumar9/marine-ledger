@@ -1,0 +1,24 @@
+{
+  "ship": "RV Cornide de Saavedra",
+  "event": "DEEPER 0409 BT04",
+  "date": "2009-04-04",
+  "locality": "Algarrobo (Avempace) Bank, Alboran Sea",
+  "Gofas_2014_pdf_pages_printed": [539, 545, 546],
+  "track": [
+    {"point":"start","latitude":"36°21.08′ N","original_longitude":"03°58.58′ E","proposed_longitude":"03°58.58′ W","depth_m":349,"geodesic_spherical_distance_km":712.01},
+    {"point":"end","latitude":"36°21.06′ N","original_longitude":"03°58.07′ E","proposed_longitude":"03°58.07′ W","depth_m":365,"geodesic_spherical_distance_km":710.49}
+  ],
+  "affected_holotypes": [
+    {"name":"Melanella scarifata Gofas & Rueda, 2014","aphia":827459,"accession":"MNCN 15.05/60139","museum_inventory_pdf_page":57,"source_pdf_page_printed":545},
+    {"name":"Graphis pruinosa Gofas & Rueda, 2014","aphia":827460,"accession":"MNCN 15.05/60140H","associated_paratypes":"MNCN 15.05/60140P, seven specimens","museum_inventory_pdf_page":101,"source_pdf_page_printed":546}
+  ],
+  "separate_treatment":{"species":"Alexandromenia avempacensis Pedrouzo & Cobo, 2014","original_doi":"10.1080/00222933.2014.959576","published_station":"DEEPER 0409–BT04","start":"36°21.1′ N, 03°58.6′ W, 349 m","end":"36°21.1′ N, 03°58.1′ W, 365 m","basis":"Open Plazi transcription of original type treatment; same voyage with overlapping authors; independently checked against 2015 typeset catalogue and p. 539 station map.","museum_inventory_pdf_page":149},
+  "printed_propagation": [
+    {"work":"Graellsia 2015, DOI 10.3989/graellsia.2015.v71.152","pdf_pages":[6,8,9],"result":"Third species listed west; both gastropod entries repeat east."},
+    {"work":"Giacobbe & Renda 2020, DOI 10.11606/1807-0205/2020.60.59","pdf_pages":[5],"result":"Table 1 transmits the east endpoint for two empty Opaliopsis atlantis shells."},
+    {"work":"Antit et al. 2024, DOI 10.3389/fmars.2024.1451567","pdf_pages":[15],"result":"Discussion quotes the same east endpoint for the western Mediterranean comparison haul."}
+  ],
+  "registry":{"snapshot":"2026-11-25","free_text":"Both current WoRMS species pages give the east endpoints under Type locality.","structured":"Both record Spain – Demarcación Marina del Estrecho y Alborán, holotype; decimal latitude and longitude are null.","GBIF":"No occurrences in the two worldwide species queries using gastropod taxon keys 7789133 and 7494479. Both exact unprefixed accession searches also return zero. Graphis requires Animalia/Mollusca to resolve the homonym."},
+  "priority":"No explicit earlier reconciliation located in the documented searches. A western locality and rounded endpoints are already published for the separate third species. No claim of global publication priority. The proposed change repairs the coordinate hemisphere, with the original named bank and accession assignments preserved.",
+  "unverified":"No specimen ticket or raw vessel navigation for the tow was obtained. The museum inventory pages verify accession assignment, not coordinate fields."
+}

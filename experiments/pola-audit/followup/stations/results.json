@@ -1,0 +1,1055 @@
+[
+  {
+    "page": 4,
+    "station": 1,
+    "printed_E": "19:48:20",
+    "printed_N": "39:23",
+    "event": "Pola_Ionian Sea_1890-08-14_station1",
+    "verbatim": "39° 23' 0\", 19° 48' 20\"",
+    "provider_E": 19.805556,
+    "provider_N": 39.383333,
+    "occurrence_ids": [
+      "Pola_Mollusca_1",
+      "Pola_Mollusca_2",
+      "Pola_Mollusca_3",
+      "Pola_Mollusca_4",
+      "Pola_Mollusca_5",
+      "Pola_Mollusca_6",
+      "Pola_Mollusca_7",
+      "Pola_Mollusca_8",
+      "Pola_Mollusca_9",
+      "Pola_Mollusca_10",
+      "Pola_Mollusca_11",
+      "Pola_Mollusca_12",
+      "Pola_Mollusca_13",
+      "Pola_Mollusca_14",
+      "Pola_Mollusca_15",
+      "Pola_Mollusca_16",
+      "Pola_Mollusca_17",
+      "Pola_Mollusca_18",
+      "Pola_Mollusca_19"
+    ],
+    "km": 0.0001,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 4,
+    "station": 9,
+    "printed_E": "22:4:36",
+    "printed_N": "36:38:55",
+    "event": "Pola_Ionian Sea_1890-08-24_station9",
+    "verbatim": "36° 38' 55\", 22° 4' 36\"",
+    "provider_E": 22.076667,
+    "provider_N": 36.648611,
+    "occurrence_ids": [
+      "Pola_Mollusca_20",
+      "Pola_Mollusca_21",
+      "Pola_Mollusca_22",
+      "Pola_Mollusca_23",
+      "Pola_Mollusca_24",
+      "Pola_Mollusca_25"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 4,
+    "station": 19,
+    "printed_E": "22:54:50",
+    "printed_N": "35:56",
+    "event": "Pola_Aegean Sea_1890-08-28_station19",
+    "verbatim": "35° 56' 0\", 22° 54' 50\"",
+    "provider_E": 22.913889,
+    "provider_N": 35.933333,
+    "occurrence_ids": [
+      "Pola_Mollusca_26"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 5,
+    "station": 27,
+    "printed_E": "22:22:56",
+    "printed_N": "33:11:18",
+    "event": "Pola_Surt, Khalīj_1890-08-31_station27",
+    "verbatim": "33° 11' 18\", 22° 22' 56\"",
+    "provider_E": 22.382222,
+    "provider_N": 33.188333,
+    "occurrence_ids": [
+      "Pola_Mollusca_27",
+      "Pola_Mollusca_28",
+      "Pola_Mollusca_29"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 5,
+    "station": 36,
+    "printed_E": "19:58:30",
+    "printed_N": "32:46:40",
+    "event": "Pola_Surt, Khalīj_1890-09-02_station36",
+    "verbatim": "32° 46' 40\", 19° 58' 30\"",
+    "provider_E": 19.975,
+    "provider_N": 32.777778,
+    "occurrence_ids": [
+      "Pola_Mollusca_30",
+      "Pola_Mollusca_31",
+      "Pola_Mollusca_32",
+      "Pola_Mollusca_33",
+      "Pola_Mollusca_34",
+      "Pola_Mollusca_35",
+      "Pola_Mollusca_36",
+      "Pola_Mollusca_37",
+      "Pola_Mollusca_38",
+      "Pola_Mollusca_39",
+      "Pola_Mollusca_40",
+      "Pola_Mollusca_41",
+      "Pola_Mollusca_42",
+      "Pola_Mollusca_43",
+      "Pola_Mollusca_44",
+      "Pola_Mollusca_45",
+      "Pola_Mollusca_46",
+      "Pola_Mollusca_47",
+      "Pola_Mollusca_48"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 5,
+    "station": 37,
+    "printed_E": "19:49:57",
+    "printed_N": "32:25:14",
+    "event": "Pola_Surt, Khalīj_1890-09-06_station37",
+    "verbatim": "32° 25' 14\", 19° 49' 57\"",
+    "provider_E": 19.8325,
+    "provider_N": 32.420556,
+    "occurrence_ids": [
+      "Pola_Mollusca_49",
+      "Pola_Mollusca_50",
+      "Pola_Mollusca_51",
+      "Pola_Mollusca_52",
+      "Pola_Mollusca_53",
+      "Pola_Mollusca_54",
+      "Pola_Mollusca_55",
+      "Pola_Mollusca_56",
+      "Pola_Mollusca_57"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 5,
+    "station": 62,
+    "printed_E": "23:34",
+    "printed_N": "35:48",
+    "event": "Pola_Aegean Sea_1891-07-30_station62",
+    "verbatim": "35° 48' 0\", 23° 34' 0\"",
+    "provider_E": 23.566667,
+    "provider_N": 35.8,
+    "occurrence_ids": [
+      "Pola_Mollusca_58",
+      "Pola_Mollusca_59",
+      "Pola_Mollusca_60",
+      "Pola_Mollusca_61",
+      "Pola_Mollusca_62",
+      "Pola_Mollusca_63",
+      "Pola_Mollusca_64",
+      "Pola_Mollusca_65",
+      "Pola_Mollusca_66",
+      "Pola_Mollusca_67"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 5,
+    "station": 64,
+    "printed_E": "22:56",
+    "printed_N": "35:59",
+    "event": "Pola_Aegean Sea_1891-07-31_station64",
+    "verbatim": "35° 59' 0\", 22° 56' 0\"",
+    "provider_E": 22.933333,
+    "provider_N": 35.983333,
+    "occurrence_ids": [
+      "Pola_Mollusca_68",
+      "Pola_Mollusca_69",
+      "Pola_Mollusca_70",
+      "Pola_Mollusca_71",
+      "Pola_Mollusca_72",
+      "Pola_Mollusca_73",
+      "Pola_Mollusca_74",
+      "Pola_Mollusca_75"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 5,
+    "station": 70,
+    "printed_E": "24:23",
+    "printed_N": "35:39",
+    "event": "Pola_Aegean Sea_1891-08-02_station70",
+    "verbatim": "35° 39' 0\", 24° 23' 0\"",
+    "provider_E": 24.383333,
+    "provider_N": 35.65,
+    "occurrence_ids": [
+      "Pola_Mollusca_76"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 6,
+    "station": 73,
+    "printed_E": "25:24",
+    "printed_N": "36:26",
+    "event": "Pola_Aegean Sea_1891-08-08_station73",
+    "verbatim": "36° 26', 25° 24'",
+    "provider_E": 25.4,
+    "provider_N": 36.433333,
+    "occurrence_ids": [
+      "Pola_Mollusca_77"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 6,
+    "station": 82,
+    "printed_E": "29:8",
+    "printed_N": "32:30",
+    "event": "Pola_Levant_1891-08-17_station82",
+    "verbatim": "32° 30' 0\", 29° 8' 0\"",
+    "provider_E": 29.133333,
+    "provider_N": 32.5,
+    "occurrence_ids": [
+      "Pola_Mollusca_78",
+      "Pola_Mollusca_79",
+      "Pola_Mollusca_80",
+      "Pola_Mollusca_81",
+      "Pola_Mollusca_82",
+      "Pola_Mollusca_83",
+      "Pola_Mollusca_84",
+      "Pola_Mollusca_85",
+      "Pola_Mollusca_86"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 6,
+    "station": 103,
+    "printed_E": "18:44",
+    "printed_N": "39:54",
+    "event": "Pola_Ionian Sea_1892-08-19_station103",
+    "verbatim": "39° 54' 0\", 18° 44' 0\"",
+    "provider_E": 18.733333,
+    "provider_N": 39.9,
+    "occurrence_ids": [
+      "Pola_Mollusca_87",
+      "Pola_Mollusca_88",
+      "Pola_Mollusca_89",
+      "Pola_Mollusca_90",
+      "Pola_Mollusca_91",
+      "Pola_Mollusca_92",
+      "Pola_Mollusca_93",
+      "Pola_Mollusca_94",
+      "Pola_Mollusca_95"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 6,
+    "station": 194,
+    "printed_E": "23:6",
+    "printed_N": "36:3",
+    "event": "Pola_Aegean Sea_1893-07-22_station194",
+    "verbatim": "36° 3' 0\", 23° 6' 0\"",
+    "provider_E": 23.1,
+    "provider_N": 36.05,
+    "occurrence_ids": [
+      "Pola_Mollusca_96",
+      "Pola_Mollusca_97",
+      "Pola_Mollusca_98",
+      "Pola_Mollusca_99",
+      "Pola_Mollusca_100",
+      "Pola_Mollusca_101",
+      "Pola_Mollusca_102",
+      "Pola_Mollusca_103",
+      "Pola_Mollusca_104",
+      "Pola_Mollusca_105",
+      "Pola_Mollusca_106",
+      "Pola_Mollusca_107",
+      "Pola_Mollusca_108",
+      "Pola_Mollusca_109",
+      "Pola_Mollusca_110",
+      "Pola_Mollusca_111",
+      "Pola_Mollusca_112",
+      "Pola_Mollusca_113",
+      "Pola_Mollusca_114"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 6,
+    "station": 197,
+    "printed_E": "23:11",
+    "printed_N": "35:45",
+    "event": "Pola_Aegean Sea_1893-07-26_station197",
+    "verbatim": "35° 45' 0\", 23° 11' 0\"",
+    "provider_E": 26.183333,
+    "provider_N": 35.75,
+    "occurrence_ids": [
+      "Pola_Mollusca_115"
+    ],
+    "km": 270.7181,
+    "status": "over one nautical mile"
+  },
+  {
+    "page": 6,
+    "station": 199,
+    "printed_E": "23:50",
+    "printed_N": "36:9",
+    "event": "Pola_Aegean Sea_1893-07-27_station199",
+    "verbatim": "36° 9' 0\", 23° 50' 0\"",
+    "provider_E": 23.833333,
+    "provider_N": 36.15,
+    "occurrence_ids": [
+      "Pola_Mollusca_116",
+      "Pola_Mollusca_117",
+      "Pola_Mollusca_118"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 7,
+    "station": 200,
+    "printed_E": "24:11",
+    "printed_N": "36:23",
+    "event": "Pola_Aegean Sea_1893-07-27_station200",
+    "verbatim": "36° 23', 24° 11'",
+    "provider_E": 24.183333,
+    "provider_N": 36.383333,
+    "occurrence_ids": [
+      "Pola_Mollusca_119"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 7,
+    "station": 204,
+    "printed_E": "24:2",
+    "printed_N": "36:25",
+    "event": "Pola_Aegean Sea_1893-07-28_station204",
+    "verbatim": "36° 25', 24° 2'",
+    "provider_E": 24.033333,
+    "provider_N": 36.416667,
+    "occurrence_ids": [
+      "Pola_Mollusca_120",
+      "Pola_Mollusca_121",
+      "Pola_Mollusca_122"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 7,
+    "station": 208,
+    "printed_E": "24:28",
+    "printed_N": "37:0",
+    "event": "Pola_Aegean Sea_1893-07-31_station208",
+    "verbatim": "37° 0' 0\", 24° 28' 0\"",
+    "provider_E": 24.466667,
+    "provider_N": 37.0,
+    "occurrence_ids": [
+      "Pola_Mollusca_123",
+      "Pola_Mollusca_124",
+      "Pola_Mollusca_125"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 7,
+    "station": 209,
+    "printed_E": "24:29",
+    "printed_N": "36:59",
+    "event": "Pola_Aegean Sea_1893-07-31_station209",
+    "verbatim": "36° 59' , 24° 29'",
+    "provider_E": 24.483333,
+    "provider_N": 36.983333,
+    "occurrence_ids": [
+      "Pola_Mollusca_126",
+      "Pola_Mollusca_127",
+      "Pola_Mollusca_128",
+      "Pola_Mollusca_129",
+      "Pola_Mollusca_130"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 7,
+    "station": 210,
+    "printed_E": "24:43",
+    "printed_N": "37:12",
+    "event": "Pola_Aegean Sea_1893-08-01_station210",
+    "verbatim": "37° 12' 0\", 24° 43' 0\"",
+    "provider_E": 24.716667,
+    "provider_N": 37.2,
+    "occurrence_ids": [
+      "Pola_Mollusca_131",
+      "Pola_Mollusca_132",
+      "Pola_Mollusca_133",
+      "Pola_Mollusca_134"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 7,
+    "station": 213,
+    "printed_E": "26:29",
+    "printed_N": "36:47",
+    "event": "Pola_Aegean Sea_1893-08-12_station213",
+    "verbatim": "36° 47', 26° 29'",
+    "provider_E": 26.483333,
+    "provider_N": 36.783333,
+    "occurrence_ids": [
+      "Pola_Mollusca_135",
+      "Pola_Mollusca_136",
+      "Pola_Mollusca_137",
+      "Pola_Mollusca_138",
+      "Pola_Mollusca_139",
+      "Pola_Mollusca_140",
+      "Pola_Mollusca_141",
+      "Pola_Mollusca_142",
+      "Pola_Mollusca_143",
+      "Pola_Mollusca_144",
+      "Pola_Mollusca_145",
+      "Pola_Mollusca_146",
+      "Pola_Mollusca_147",
+      "Pola_Mollusca_148",
+      "Pola_Mollusca_149",
+      "Pola_Mollusca_150",
+      "Pola_Mollusca_151",
+      "Pola_Mollusca_152",
+      "Pola_Mollusca_153"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 7,
+    "station": 214,
+    "printed_E": "26:43",
+    "printed_N": "36:37",
+    "status": "no provider event"
+  },
+  {
+    "page": 7,
+    "station": 227,
+    "printed_E": "26:58",
+    "printed_N": "37:37",
+    "event": "Pola_Aegean Sea_1893-08-22_station227",
+    "verbatim": "37° 37' 0\", 26° 58' 0\"",
+    "provider_E": 26.966667,
+    "provider_N": 37.616667,
+    "occurrence_ids": [
+      "Pola_Mollusca_154",
+      "Pola_Mollusca_155",
+      "Pola_Mollusca_156",
+      "Pola_Mollusca_157",
+      "Pola_Mollusca_158",
+      "Pola_Mollusca_159",
+      "Pola_Mollusca_160",
+      "Pola_Mollusca_161"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 8,
+    "station": 229,
+    "printed_E": "26:43",
+    "printed_N": "37:54",
+    "event": "Pola_Aegean Sea_1893-08-24_station229",
+    "verbatim": "37° 54' 0\", 26° 43' 0\"",
+    "provider_E": 26.716667,
+    "provider_N": 37.9,
+    "occurrence_ids": [
+      "Pola_Mollusca_162"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 8,
+    "station": 237,
+    "printed_E": "25:13",
+    "printed_N": "40:17",
+    "event": "Pola_Aegean Sea_1893-08-31_station237",
+    "verbatim": "40° 17', 25° 13'",
+    "provider_E": 25.216667,
+    "provider_N": 40.283333,
+    "occurrence_ids": [
+      "Pola_Mollusca_163",
+      "Pola_Mollusca_164"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 21,
+    "station": 238,
+    "printed_E": "15:27:7",
+    "printed_N": "42:2:40",
+    "event": "Pola_Adriatic Sea_1894-06-03_station238",
+    "verbatim": "42° 2' 40\", 15° 27' 7\"",
+    "provider_E": 15.451944,
+    "provider_N": 42.044444,
+    "occurrence_ids": [
+      "Pola_Mollusca_165"
+    ],
+    "km": 0.0001,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 21,
+    "station": 239,
+    "printed_E": "Ebenda",
+    "printed_N": "Ebenda",
+    "event": "Pola_Adriatic Sea_1894-06-03_station239",
+    "verbatim": "42° 2' 40\", 15° 27' 7\"",
+    "provider_E": 15.451944,
+    "provider_N": 42.044444,
+    "occurrence_ids": [
+      "Pola_Mollusca_166",
+      "Pola_Mollusca_167",
+      "Pola_Mollusca_168",
+      "Pola_Mollusca_169",
+      "Pola_Mollusca_170",
+      "Pola_Mollusca_171"
+    ],
+    "status": "locality reference"
+  },
+  {
+    "page": 21,
+    "station": 240,
+    "printed_E": "15:22:37",
+    "printed_N": "42:9",
+    "event": "Pola_Adriatic Sea_1894-06-04_station240",
+    "verbatim": "42° 9' 0\", 15° 22' 37\"",
+    "provider_E": 15.376944,
+    "provider_N": 42.15,
+    "occurrence_ids": [
+      "Pola_Mollusca_172",
+      "Pola_Mollusca_173",
+      "Pola_Mollusca_174"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 21,
+    "station": 243,
+    "printed_E": "15:40:50",
+    "printed_N": "42:11:40",
+    "event": "Pola_Adriatic Sea_1894-06-05_station243",
+    "verbatim": "42° 11' 40\", 15° 40' 50\"",
+    "provider_E": 15.680556,
+    "provider_N": 42.194444,
+    "occurrence_ids": [
+      "Pola_Mollusca_175",
+      "Pola_Mollusca_176",
+      "Pola_Mollusca_177",
+      "Pola_Mollusca_178",
+      "Pola_Mollusca_179",
+      "Pola_Mollusca_180",
+      "Pola_Mollusca_181",
+      "Pola_Mollusca_182"
+    ],
+    "km": 0.0001,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 22,
+    "station": 247,
+    "printed_E": "15:50:42",
+    "printed_N": "42:13:20",
+    "event": "Pola_Adriatic Sea_1894-06-06_station247",
+    "verbatim": "42° 13' 20\", 15° 50' 42\"",
+    "provider_E": 15.845,
+    "provider_N": 42.222222,
+    "occurrence_ids": [
+      "Pola_Mollusca_183",
+      "Pola_Mollusca_184",
+      "Pola_Mollusca_185",
+      "Pola_Mollusca_186",
+      "Pola_Mollusca_187",
+      "Pola_Mollusca_188"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 22,
+    "station": 251,
+    "printed_E": "16:1:42",
+    "printed_N": "42:23:24",
+    "event": "Pola_Adriatic Sea_1894-06-08_station251",
+    "verbatim": "42° 23' 24\", 16° 1' 42\"",
+    "provider_E": 16.028333,
+    "provider_N": 42.39,
+    "occurrence_ids": [
+      "Pola_Mollusca_189",
+      "Pola_Mollusca_190",
+      "Pola_Mollusca_191",
+      "Pola_Mollusca_192",
+      "Pola_Mollusca_193",
+      "Pola_Mollusca_194",
+      "Pola_Mollusca_195"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 22,
+    "station": 255,
+    "printed_E": "16:9:15",
+    "printed_N": "42:34:18",
+    "event": "Pola_Adriatic Sea_1894-06-09_station255",
+    "verbatim": "42° 34 18\", 16° 9' 15\"",
+    "provider_E": 16.154167,
+    "provider_N": 42.571667,
+    "occurrence_ids": [
+      "Pola_Mollusca_196",
+      "Pola_Mollusca_197"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 22,
+    "station": 259,
+    "printed_E": "16:20:45",
+    "printed_N": "42:23:40",
+    "event": "Pola_Adriatic Sea_1894-06-10_station259",
+    "verbatim": "42° 23' 40\", 16° 20' 45\"",
+    "provider_E": 16.345833,
+    "provider_N": 42.394444,
+    "occurrence_ids": [
+      "Pola_Mollusca_198",
+      "Pola_Mollusca_199",
+      "Pola_Mollusca_200"
+    ],
+    "km": 0.0001,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 22,
+    "station": 260,
+    "printed_E": "16:21:50",
+    "printed_N": "42:23:3",
+    "event": "Pola_Adriatic Sea_1894-06-10_station260",
+    "verbatim": "42° 23' 3\", 16° 21' 50\"",
+    "provider_E": 16.363889,
+    "provider_N": 42.384167,
+    "occurrence_ids": [
+      "Pola_Mollusca_201",
+      "Pola_Mollusca_202",
+      "Pola_Mollusca_203",
+      "Pola_Mollusca_204",
+      "Pola_Mollusca_205",
+      "Pola_Mollusca_206",
+      "Pola_Mollusca_207",
+      "Pola_Mollusca_208"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 22,
+    "station": 261,
+    "printed_E": "16:12:42",
+    "printed_N": "42:23:8",
+    "event": "Pola_Adriatic Sea_1894-06-10_station261",
+    "verbatim": "42° 23' 8\", 16° 12' 42\"",
+    "provider_E": 16.211667,
+    "provider_N": 42.385556,
+    "occurrence_ids": [
+      "Pola_Mollusca_209",
+      "Pola_Mollusca_210"
+    ],
+    "km": 0.0001,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 22,
+    "station": 267,
+    "printed_E": "15:22:37",
+    "printed_N": "42:9:0",
+    "event": "Pola_Adriatic Sea_1894-06-15_station267",
+    "verbatim": "42° 9' 0\", 15° 22' 37\"",
+    "provider_E": 15.376944,
+    "provider_N": 42.15,
+    "occurrence_ids": [
+      "Pola_Mollusca_211",
+      "Pola_Mollusca_212",
+      "Pola_Mollusca_213",
+      "Pola_Mollusca_214",
+      "Pola_Mollusca_215",
+      "Pola_Mollusca_216",
+      "Pola_Mollusca_217",
+      "Pola_Mollusca_218",
+      "Pola_Mollusca_219",
+      "Pola_Mollusca_220",
+      "Pola_Mollusca_221"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 271,
+    "printed_E": "15:27:7",
+    "printed_N": "42:2:0",
+    "event": "Pola_Adriatic Sea_1894-06-16_station271",
+    "verbatim": "42° 2' 0\", 15° 27' 7\"",
+    "provider_E": 15.451944,
+    "provider_N": 42.033333,
+    "occurrence_ids": [
+      "Pola_Mollusca_222",
+      "Pola_Mollusca_223",
+      "Pola_Mollusca_224",
+      "Pola_Mollusca_225",
+      "Pola_Mollusca_226",
+      "Pola_Mollusca_227",
+      "Pola_Mollusca_228",
+      "Pola_Mollusca_229",
+      "Pola_Mollusca_230",
+      "Pola_Mollusca_231"
+    ],
+    "km": 0.0001,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 274,
+    "printed_E": "16:27:50",
+    "printed_N": "42:31:44",
+    "event": "Pola_Adriatic Sea_1894-06-17_station274",
+    "verbatim": "42° 31' 44\", 16° 27' 50\"",
+    "provider_E": 16.463889,
+    "provider_N": 42.528889,
+    "occurrence_ids": [
+      "Pola_Mollusca_232",
+      "Pola_Mollusca_233",
+      "Pola_Mollusca_234",
+      "Pola_Mollusca_235",
+      "Pola_Mollusca_236"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 279,
+    "printed_E": "16:21:10",
+    "printed_N": "42:47:0",
+    "event": "Pola_Adriatic Sea_1894-06-18_station279",
+    "verbatim": "42° 47' 0\", 16° 21' 10\"",
+    "provider_E": 16.352778,
+    "provider_N": 42.783333,
+    "occurrence_ids": [
+      "Pola_Mollusca_237",
+      "Pola_Mollusca_238",
+      "Pola_Mollusca_239"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 283,
+    "printed_E": "16:3:24",
+    "printed_N": "42:58:24",
+    "event": "Pola_Adriatic Sea_1894-06-21_station283",
+    "verbatim": "42.58'24\", 16. 3'24\"",
+    "provider_E": 16.056667,
+    "provider_N": 42.973333,
+    "occurrence_ids": [
+      "Pola_Mollusca_240",
+      "Pola_Mollusca_241",
+      "Pola_Mollusca_242"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 284,
+    "printed_E": "16:0:10",
+    "printed_N": "43:2:24",
+    "event": "Pola_Adriatic Sea_1894-06-21_station284",
+    "verbatim": "43° 2' 24\", 16° 0' 10\"",
+    "provider_E": 16.002778,
+    "provider_N": 43.04,
+    "occurrence_ids": [
+      "Pola_Mollusca_243",
+      "Pola_Mollusca_244",
+      "Pola_Mollusca_245",
+      "Pola_Mollusca_246",
+      "Pola_Mollusca_247",
+      "Pola_Mollusca_248"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 285,
+    "printed_E": "15:43:10",
+    "printed_N": "42:58:20",
+    "event": "Pola_Adriatic Sea_1894-06-21_station285",
+    "verbatim": "42°58'20'', 15°43'10''",
+    "provider_E": 15.719444,
+    "provider_N": 42.972222,
+    "occurrence_ids": [
+      "Pola_Mollusca_249",
+      "Pola_Mollusca_250",
+      "Pola_Mollusca_251",
+      "Pola_Mollusca_252",
+      "Pola_Mollusca_253",
+      "Pola_Mollusca_254"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 292,
+    "printed_E": "16:17:42",
+    "printed_N": "42:24:44",
+    "event": "Pola_Adriatic Sea_1894-06-23_station292",
+    "verbatim": "42° 24' 44\", 16° 17' 42\"",
+    "provider_E": 16.295,
+    "provider_N": 42.412222,
+    "occurrence_ids": [
+      "Pola_Mollusca_255",
+      "Pola_Mollusca_256",
+      "Pola_Mollusca_257",
+      "Pola_Mollusca_258",
+      "Pola_Mollusca_259",
+      "Pola_Mollusca_260",
+      "Pola_Mollusca_261",
+      "Pola_Mollusca_262",
+      "Pola_Mollusca_263",
+      "Pola_Mollusca_264"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 293,
+    "printed_E": "16:21:59",
+    "printed_N": "42:23:0",
+    "event": "Pola_Adriatic Sea_1894-06-23_station293",
+    "verbatim": "42° 23' 0\", 16° 21' 59\"",
+    "provider_E": 16.366389,
+    "provider_N": 42.383333,
+    "occurrence_ids": [
+      "Pola_Mollusca_265",
+      "Pola_Mollusca_266",
+      "Pola_Mollusca_267",
+      "Pola_Mollusca_268"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 23,
+    "station": 298,
+    "printed_E": "16:59:27",
+    "printed_N": "42:9:0",
+    "event": "Pola_Adriatic Sea_1894-06-25_station298",
+    "verbatim": "42° 9' 0\", 16° 59' 27\"",
+    "provider_E": 16.990833,
+    "provider_N": 42.15,
+    "occurrence_ids": [
+      "Pola_Mollusca_269",
+      "Pola_Mollusca_270",
+      "Pola_Mollusca_271",
+      "Pola_Mollusca_272",
+      "Pola_Mollusca_273",
+      "Pola_Mollusca_274",
+      "Pola_Mollusca_275",
+      "Pola_Mollusca_276"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 301,
+    "printed_E": "17:51:30",
+    "printed_N": "42:11:0",
+    "event": "Pola_Adriatic Sea_1894-06-26_station301",
+    "verbatim": "42° 11' 0\", 17° 51' 30\"",
+    "provider_E": 17.858333,
+    "provider_N": 42.183333,
+    "occurrence_ids": [
+      "Pola_Mollusca_277"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 315,
+    "printed_E": "18:51:30",
+    "printed_N": "40:40:20",
+    "event": "Pola_Adriatic Sea_1894-07-01_station315",
+    "verbatim": "40° 40' 20\", 18° 51' 30\"",
+    "provider_E": 18.858333,
+    "provider_N": 40.672222,
+    "occurrence_ids": [
+      "Pola_Mollusca_278",
+      "Pola_Mollusca_279"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 316,
+    "printed_E": "18:58:0",
+    "printed_N": "40:32:45",
+    "event": "Pola_Adriatic Sea_1894-07-02_station316",
+    "verbatim": "40° 32' 45\", 18° 38' 0\"",
+    "provider_E": 18.633333,
+    "provider_N": 40.545833,
+    "occurrence_ids": [
+      "Pola_Mollusca_280"
+    ],
+    "km": 28.1652,
+    "status": "over one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 318,
+    "printed_E": "19:3:40",
+    "printed_N": "40:13:10",
+    "event": "Pola_Adriatic Sea_1894-07-09_station318",
+    "verbatim": "40° 13' 10\", 19° 3' 40\"",
+    "provider_E": 19.061111,
+    "provider_N": 40.219444,
+    "occurrence_ids": [
+      "Pola_Mollusca_281",
+      "Pola_Mollusca_282"
+    ],
+    "km": 0.0001,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 365,
+    "printed_E": "19:3..18:31",
+    "printed_N": "40:46:6..40:36:0",
+    "event": "Pola_Adriatic Sea_1894-07-18_station365",
+    "verbatim": "Zwischen 40° 46' 6\" u 40° 36' 0\", Zwischen 19° 3' 0\" u 18° 31' 0\"",
+    "provider_E": 18.783333,
+    "provider_N": 40.684167,
+    "occurrence_ids": [
+      "Pola_Mollusca_283",
+      "Pola_Mollusca_284"
+    ],
+    "status": "track endpoints"
+  },
+  {
+    "page": 24,
+    "station": 378,
+    "printed_E": "17:35:7",
+    "printed_N": "41:36:8",
+    "event": "Pola_Adriatic Sea_1894-07-20_station378",
+    "verbatim": "41° 36' 8\", 17° 35' 7\"",
+    "provider_E": 17.585278,
+    "provider_N": 41.602222,
+    "occurrence_ids": [
+      "Pola_Mollusca_285",
+      "Pola_Mollusca_286"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 379,
+    "printed_E": "17:30:5",
+    "printed_N": "41:41",
+    "event": "Pola_Adriatic Sea_1894-07-23_station379",
+    "verbatim": "41° 41' 0\", 17° 30' 5\"",
+    "provider_E": 17.501389,
+    "provider_N": 41.68333333,
+    "occurrence_ids": [
+      "Pola_Mollusca_287"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 385,
+    "printed_E": "17:38",
+    "printed_N": "41:37",
+    "event": "Pola_Adriatic Sea_1894-07-25_station385",
+    "verbatim": "41° 37, 17° 38",
+    "provider_E": 17.633333,
+    "provider_N": 41.616667,
+    "occurrence_ids": [
+      "Pola_Mollusca_288",
+      "Pola_Mollusca_289"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 389,
+    "printed_E": "18:5:40",
+    "printed_N": "41:42",
+    "event": "Pola_Adriatic Sea_1894-07-25_station389",
+    "verbatim": "41° 42' 0\", 18° 5' 40\"",
+    "provider_E": 18.094444,
+    "provider_N": 41.7,
+    "occurrence_ids": [
+      "Pola_Mollusca_290"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  },
+  {
+    "page": 24,
+    "station": 399,
+    "printed_E": "17:28:40",
+    "printed_N": "42:32:20",
+    "event": "Pola_Adriatic Sea_1894-07-25_station399",
+    "verbatim": "42° 32' 20\", 17° 28' 40\"",
+    "provider_E": 17.477778,
+    "provider_N": 42.538889,
+    "occurrence_ids": [
+      "Pola_Mollusca_291",
+      "Pola_Mollusca_292"
+    ],
+    "km": 0.0,
+    "status": "within one nautical mile"
+  }
+]

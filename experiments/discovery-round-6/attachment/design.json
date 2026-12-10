@@ -1,0 +1,6 @@
+{
+  "question": "Does a second independently collected specimen identified under the modern Caryophyllia antillarum concept have a documented physical attachment to a named octocoral?",
+  "acceptance": "Require specimen-level original material or a published illustration/observation explicitly recording physical contact, a separate collection event from MNRJ 6442/7469, and an identified octocoral at least to genus. Keep both names, vouchers, locality, basis of identification, direction of attachment and living status separate. Co-occurrence, epizoic barnacles, and a historical pre-revision combination alone do not qualify.",
+  "surfaces": "Cairns and Wells original material and synonyms, later regional monographs, national records for REVIZEE longline set 25, USNM/MNHN/other museum collections, public GBIF text and labels. No live OBIS.",
+  "comparators": "First compare Caryophyllia berteriana, which has a closely related name history. Then look for another explicitly named Caryophyllia species in the original primary material showing physical settlement on octocoral. A comparator informs mechanism but does not replicate the target."
+}

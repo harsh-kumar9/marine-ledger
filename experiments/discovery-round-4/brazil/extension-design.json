@@ -1,0 +1,6 @@
+{
+  "trigger": "The 2009 study assigned one coral to Caryophyllia sp. at station 57. MNRJ 6342 matched the station and carried a species-level determination dated 2005.",
+  "prediction": "At least one of the other three stations listed as Caryophyllia sp. in the same Table II has a surviving catalogue record with a species-level identification.",
+  "stations": [19, 33, 46],
+  "inclusion": "Search every Caryophyllia descendant in GBIF within 0.03 degrees of each published station. Require station coordinates, date, collection depth and consistent specimen count or explicit voucher identity for a promotion. Nearby specimens without event identity do not qualify. A species already listed at the same station cannot resolve the unidentified individual by itself."
+}

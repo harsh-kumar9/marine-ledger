@@ -1,0 +1,280 @@
+{
+  "basis": "Historical name usages and duplicate-search aliases; specimen-level identifications unresolved.",
+  "station": 243,
+  "table_page": 22,
+  "table_page_url": "https://www.biodiversitylibrary.org/page/32372949",
+  "station_table_page_sha256": "917c3dd969cea9d09ffda1e82ae1f856bd0f6b31470b14125988f3b7dc44bb65",
+  "records": [
+    {
+      "station_table_label": "Pleurobranchus plumula Flem.",
+      "account_number": 33,
+      "account_heading": "Pleurobranchus plumula Flem.",
+      "account_page": 29,
+      "account_url": "https://www.biodiversitylibrary.org/page/32372914",
+      "registry_lookup": "Berthella plumula",
+      "historical_lookup_aphia_id": 140812,
+      "registry_lookup_authority": "(Montagu, 1803)",
+      "accepted_name": "Berthella plumula",
+      "accepted_authority": "(Montagu, 1803)",
+      "accepted_aphia_id": 140812,
+      "accepted_gbif_key": 2302622,
+      "registry_files": [
+        "registry/worms-berthella-plumula.json",
+        "registry/gbif-berthella-plumula.json",
+        "registry/worms-pleurobranchus-plumula.json",
+        "registry/gbif-pleurobranchus-plumula.json",
+        "registry/worms-berthella-perforata.json",
+        "registry/gbif-berthella-perforata.json"
+      ],
+      "finding": "GBIF treats the historical binomen as a synonym without an author. WoRMS has no exact result for that string. Jeffreys (1869, p. 11) associated the combination with Montagu's Bulla plumula. Fleming's credit in Sturany remains unresolved. Ghanimi et al. split Mediterranean B. perforata from B. plumula. Later phylogeny included some Mediterranean specimens under B. plumula. Search both species and the genus-level provider spelling Pleurobranchus. Present identity unresolved.",
+      "alternative_modern_mapping": {
+        "name": "Berthella perforata",
+        "authority": "(R. A. Philippi, 1844)",
+        "aphia_id": 1446148,
+        "gbif_key": 10916147
+      },
+      "gbif_historical_synonym_key": 7958758,
+      "literature": [
+        "https://www.vliz.be/imisdocs/publications/222914.pdf",
+        "https://epub.ub.uni-muenchen.de/90247/",
+        "https://doi.org/10.1093/zoolinnean/zlad162"
+      ]
+    },
+    {
+      "station_table_label": "Euplocamus croceus Phil.",
+      "account_number": 36,
+      "account_heading": "Euplocamus croceus Phil.",
+      "account_page": 29,
+      "account_url": "https://www.biodiversitylibrary.org/page/32372914",
+      "registry_lookup": "Euplocamus croceus",
+      "historical_lookup_aphia_id": 527201,
+      "registry_lookup_authority": "R. A. Philippi, 1836",
+      "accepted_name": "Kaloplocamus ramosus",
+      "accepted_authority": "(Cantraine, 1835)",
+      "accepted_aphia_id": 141710,
+      "accepted_gbif_key": 2291839,
+      "registry_files": [
+        "registry/worms-euplocamus-croceus.json",
+        "registry/gbif-kaloplocamus-ramosus.json"
+      ],
+      "finding": "Philippi's croceus is indexed as a synonym of Cantraine's ramosus. Account 36 lists one live-marked specimen per station, including 243."
+    },
+    {
+      "station_table_label": "Corbula gibba Phil.",
+      "account_number": 41,
+      "account_heading": "Corbula gibba Oliv.",
+      "account_page": 30,
+      "account_url": "https://www.biodiversitylibrary.org/page/32372915",
+      "registry_lookup": "Corbula gibba",
+      "historical_lookup_aphia_id": 139410,
+      "registry_lookup_authority": "(Olivi, 1792)",
+      "accepted_name": "Varicorbula gibba",
+      "accepted_authority": "(Olivi, 1792)",
+      "accepted_aphia_id": 378492,
+      "accepted_gbif_key": 2288891,
+      "registry_files": [
+        "registry/worms-corbula-gibba.json",
+        "registry/gbif-varicorbula-gibba.json"
+      ],
+      "finding": "The station table prints Phil., but account 41 prints Oliv. and specifically lists station *243. The accepted mapping follows that account and the Olivi record in WoRMS. Preserve the author conflict."
+    },
+    {
+      "station_table_label": "Venus ovata Penn.",
+      "account_number": 47,
+      "account_heading": "Venus ovata Pennant",
+      "account_page": 30,
+      "account_url": "https://www.biodiversitylibrary.org/page/32372915",
+      "registry_lookup": "Venus ovata",
+      "historical_lookup_aphia_id": 152002,
+      "registry_lookup_authority": "Pennant, 1777",
+      "accepted_name": "Timoclea ovata",
+      "accepted_authority": "(Pennant, 1777)",
+      "accepted_aphia_id": 141929,
+      "accepted_gbif_key": 2287622,
+      "registry_files": [
+        "registry/worms-venus-ovata.json",
+        "registry/gbif-timoclea-ovata.json"
+      ],
+      "finding": "Penn. expands to Pennant in account 47 and in WoRMS."
+    },
+    {
+      "station_table_label": "Cardium minimum Phil.",
+      "account_number": 48,
+      "account_heading": "Cardium minimum Phil.",
+      "account_page": 30,
+      "account_url": "https://www.biodiversitylibrary.org/page/32372915",
+      "registry_lookup": "Cardium minimum",
+      "historical_lookup_aphia_id": 466744,
+      "registry_lookup_authority": "R. A. Philippi, 1836",
+      "accepted_name": "Papillicardium minimum",
+      "accepted_authority": "(R. A. Philippi, 1836)",
+      "accepted_aphia_id": 1417307,
+      "accepted_gbif_key": 10999086,
+      "registry_files": [
+        "registry/worms-cardium-minimum.json",
+        "registry/gbif-papillicardium-minimum.json"
+      ],
+      "finding": "Phil. corresponds to Philippi; account 48 has one live-marked specimen at 243. Parvicardium minimum is an additional historical search spelling."
+    },
+    {
+      "station_table_label": "Pecten inflexus Poli",
+      "account_number": 58,
+      "account_heading": "Pecten inflexus Poli",
+      "account_page": 31,
+      "account_url": "https://www.biodiversitylibrary.org/page/32372916",
+      "registry_lookup": "Ostrea inflexa",
+      "historical_lookup_aphia_id": 394334,
+      "registry_lookup_authority": "Poli, 1795",
+      "accepted_name": "Pseudamussium clavatum",
+      "accepted_authority": "(Poli, 1795)",
+      "accepted_aphia_id": 140716,
+      "accepted_gbif_key": 4373809,
+      "registry_files": [
+        "registry/worms-ostrea-inflexa.json",
+        "registry/gbif-pseudamussium-clavatum.json"
+      ],
+      "finding": "Account 58 gives a live-marked specimen at *243 and another at *271. Use Poli's Ostrea inflexa; the von Hagenow junior homonym (1640979, accepted fossil 1638676) in the provider's station 271 row is a distinct name. Search other spelling Pseudamussium clavatum and historic Pecten inflexus, inspecting the author.",
+      "homonym_source": "../authority/sources/id-1640979.json"
+    },
+    {
+      "station_table_label": "» testae Bivona",
+      "account_number": 61,
+      "account_heading": "Pecten testae Bivona",
+      "account_page": 32,
+      "account_url": "https://www.biodiversitylibrary.org/page/32372917",
+      "registry_lookup": "Pecten testae",
+      "historical_lookup_aphia_id": 246021,
+      "registry_lookup_authority": "R. A. Philippi, 1836",
+      "accepted_name": "Palliolum incomparabile",
+      "accepted_authority": "(Risso, 1826)",
+      "accepted_aphia_id": 140708,
+      "accepted_gbif_key": 4373844,
+      "registry_files": [
+        "registry/worms-pecten-testae.json",
+        "registry/gbif-palliolum-incomparabile.json",
+        "registry/gbif-pecten-testae.json"
+      ],
+      "finding": "The station table uses a ditto for Pecten. Source account 61 explicitly attributes testae to Bivona, and identifies figures 48–49 on plate II as the station 243 specimen. Current WoRMS credits Philippi, whereas the GBIF synonym credits Bivona e Bernardi. Locard's monograph (1888) cites Bivona in Philippi. Both registry usages resolve to Palliolum incomparabile.",
+      "gbif_historical_synonym_key": 4373846,
+      "literature": [
+        "https://www.persee.fr/doc/linly_1160-6398_1888_num_34_1_3998?pageId=T3_281"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "file": "registry/worms-pleurobranchus-plumula.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pleurobranchus%20plumula?like=false&marine_only=false",
+      "http_status": 204,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "registry/worms-berthella-plumula.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Berthella%20plumula?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "1ac4e0743e8577579b9ba15ac7141ea775ac3d4af8ac00d6d3cd6e8fc8d77313"
+    },
+    {
+      "file": "registry/worms-euplocamus-croceus.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Euplocamus%20croceus?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "ae5ed9c50288c2ca4cf54e389bef4775fe2f8d4397ddd36bdd8e79b004554671"
+    },
+    {
+      "file": "registry/worms-corbula-gibba.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Corbula%20gibba?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "2d50862ba0f97bc941171f6634e15ced64d9ec25e619be91f0e2faf3dfcf346f"
+    },
+    {
+      "file": "registry/worms-venus-ovata.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Venus%20ovata?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "763e30f560daa3254120231414b907b53259821ce72004552420d0d49115e92c"
+    },
+    {
+      "file": "registry/worms-cardium-minimum.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cardium%20minimum?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "4b0f9a5391d670e7702a03ab610c34473649dae7e5ddcdef72c871d858125622"
+    },
+    {
+      "file": "registry/worms-ostrea-inflexa.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ostrea%20inflexa?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "3a3b6f47c6a3c614ceff309d784f48d789b7782df00ae6544a5b9c439c4e3b54"
+    },
+    {
+      "file": "registry/worms-pecten-testae.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pecten%20testae?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "decb5e0616c7854bdb0b1b83520a47e4d941bbc560fae1118ef7fa2e6f9ecb83"
+    },
+    {
+      "file": "registry/gbif-berthella-plumula.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Berthella%20plumula&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "5e1dc6f22d32a4c244ec4b254c3f199e8504b6860111bf79c1ce51863a806399"
+    },
+    {
+      "file": "registry/gbif-kaloplocamus-ramosus.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Kaloplocamus%20ramosus&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "1a2e086632a18dbe95cdb69b3b19c684ae367e95cd20922c42ecdd03cdc44069"
+    },
+    {
+      "file": "registry/gbif-varicorbula-gibba.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Varicorbula%20gibba&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "f34f9d80285325acdb96b3819004ca966d9573f15d5379afed2d7af98088082f"
+    },
+    {
+      "file": "registry/gbif-timoclea-ovata.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Timoclea%20ovata&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "4134be95f8c08cf40274d7ca7d2fa3ffa01a421585383abfac242251e88ac6e5"
+    },
+    {
+      "file": "registry/gbif-papillicardium-minimum.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Papillicardium%20minimum&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "ef3e7e08d71aab7a0a05442e525ce449c5f25d7136504f7893cad5eeb39d5c85"
+    },
+    {
+      "file": "registry/gbif-pseudamussium-clavatum.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Pseudamussium%20clavatum&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "58abab1bbe44abfc7d8172f3517110db255f8e577a61f4ce0aaee070818f5be3"
+    },
+    {
+      "file": "registry/gbif-palliolum-incomparabile.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Palliolum%20incomparabile&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "a01c78ce943aedd6a144b5f4bc8a0d2365321ae8634b2981c42bd6b286d1724a"
+    },
+    {
+      "file": "registry/gbif-pleurobranchus-plumula.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Pleurobranchus%20plumula&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "dc59a5ebb5b80c23bfda6481273d626ad6b7ca476f7a6c7acd45bd7b42290ec1"
+    },
+    {
+      "file": "registry/gbif-pecten-testae.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Pecten%20testae&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "2f686fed484f314e6f7d93801faea1c048e3dc4998fccae1f8dea4fa1268940c"
+    },
+    {
+      "file": "registry/worms-berthella-perforata.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Berthella%20perforata?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "b30412335f9e51f08d9d1f7ab1ffb3fdf6e2e28f0d52d853e39af1c01cdbe04f"
+    },
+    {
+      "file": "registry/gbif-berthella-perforata.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Berthella%20perforata&kingdom=Animalia&phylum=Mollusca&strict=true&verbose=true",
+      "http_status": 200,
+      "sha256": "5788b4a47017fa6ca2b03307356eaa40fb950c54c811a7d4771214b7a3d64214"
+    }
+  ]
+}

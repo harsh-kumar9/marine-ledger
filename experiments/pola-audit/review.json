@@ -1,0 +1,24 @@
+{
+  "scope": "All named taxon–station pairs in the existing scan-reviewed Sturany pages 10–15, eastern Mediterranean section, 1896. Both baseline and transfer pages are previously read.",
+  "reviewed_matches": [
+    {"name": "Pleurotoma macra", "station": 19, "id": "Pola_Mollusca_26", "verbatim": "Pleurotoma (Mangelia) macra Watson"},
+    {"name": "Dentalium agile", "station": 197, "id": "Pola_Mollusca_115", "verbatim": "Detalium (Antalis) agile Sars"},
+    {"name": "Siphonodentalium quinquangulare", "station": 9, "id": "Pola_Mollusca_21", "verbatim": "Siphonodentalium quinquagulare Forb."},
+    {"name": "Siphonodentalium quinquangulare", "station": 213, "id": "Pola_Mollusca_146", "verbatim": "Siphonodentalium quinquagulare Forb."}
+  ],
+  "table_reviews": [
+    {"name": "Syndosmya longicallis", "station": 197, "table_page_id": 32372965, "table_entry": "*Syndosmya longicallis Scacchi.", "account_station_token": "*197", "taxon_lookup": "Abra longicallus", "status_at_collection": "reported_alive"},
+    {"name": "Syndosmya longicallis", "station": 214, "table_page_id": 32372964, "table_entry": "*Syndosmya longicallis Scacchi.", "account_station_token": "*214", "taxon_lookup": "Abra longicallus", "status_at_collection": "reported_alive"},
+    {"name": "Syndosmya longicallis", "station": 237, "table_page_id": 32372963, "table_entry": "Syndosmya longicallis Scacchi.", "account_station_token": "237", "taxon_lookup": "Abra longicallus", "status_at_collection": "unspecified"},
+    {"name": "Dentalium agile", "station": 214, "table_page_id": 32372964, "table_entry": "Dentalium (Antalis) agile Sars.", "account_station_token": "214", "taxon_lookup": "Antalis agilis", "status_at_collection": "unspecified"}
+  ],
+  "stations": {
+    "197": {"date": "1893-07-26", "longitude_dms_e": [23,11,0], "latitude_dms_n": [35,45,0], "sturany_depth_m": 608, "locality": "Zwischen Cerigo und Candia (Creta)", "sample_count": null},
+    "214": {"date": "1893-08-12", "longitude_dms_e": [26,43,0], "latitude_dms_n": [36,37,0], "sturany_depth_m": 533, "locality": "Östlich von Stampaglia, Sporaden", "oberwimmer_page_id": 32373003, "oberwimmer_depth_m": 192, "sample_count": null},
+    "237": {"date": "1893-08-31", "longitude_dms_e": [25,13,0], "latitude_dms_n": [40,17,0], "sturany_depth_m": 588, "locality": "Südwestlich von Samotraki (Äg. M.)", "sample_count": null}
+  },
+  "review_notes": [
+    "Investigator and skeptic independently inspected the six-page scan cohort and the 292 frozen OBIS records. Each identified the same four name variants, four residual pairs and the same star patterns on the residuals. Neither proposed a new species identification. The coordinator read the station-table rows and legend and checked the original publisher archive.",
+    "Both reviewers independently examined the Defrancia account and records 68 and 102. They agreed that the phylum was wrong and that no. 1244 is comparison material. The modern specimen identities remain unresolved."
+  ]
+}

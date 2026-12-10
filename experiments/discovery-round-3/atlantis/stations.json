@@ -1,0 +1,756 @@
+{
+  "station_source": "INVEMAR station appendix, PDF pages 14\u201315, MARCORAL rows",
+  "coral_source": "Reyes et al. 2009, printed p. 6, MARCORAL material of Caryophyllia berteriana",
+  "stations": [
+    {
+      "station": "C1",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.815000000000001,
+      "lon": -76.2075,
+      "depth": "108-147",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "C2",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.78138888888889,
+      "lon": -76.22500000000001,
+      "depth": "123-151",
+      "pdf_page": 14,
+      "cup_coral": true
+    },
+    {
+      "station": "C3",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.773888888888889,
+      "lon": -76.23166666666667,
+      "depth": "117-154",
+      "pdf_page": 14,
+      "cup_coral": true
+    },
+    {
+      "station": "C4",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.88861111111111,
+      "lon": -76.18222222222222,
+      "depth": "113-160",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D1",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.851944444444444,
+      "lon": -76.18444444444445,
+      "depth": "101-102",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D3",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.814722222222223,
+      "lon": -76.20777777777778,
+      "depth": "210-217",
+      "pdf_page": 14,
+      "cup_coral": true
+    },
+    {
+      "station": "D4",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.811111111111112,
+      "lon": -76.21888888888888,
+      "depth": "264-285",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D6",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.788333333333334,
+      "lon": -76.24222222222222,
+      "depth": "300",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D9",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.747777777777777,
+      "lon": -76.26388888888889,
+      "depth": "311",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D10",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.757777777777777,
+      "lon": -76.25027777777778,
+      "depth": "264-271",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D11",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.773888888888889,
+      "lon": -76.2363888888889,
+      "depth": "200-202",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D12",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.785,
+      "lon": -76.2213888888889,
+      "depth": "182-184",
+      "pdf_page": 14,
+      "cup_coral": true
+    },
+    {
+      "station": "D13",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.801388888888889,
+      "lon": -76.21027777777778,
+      "depth": "121-122",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D14",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.812777777777779,
+      "lon": -76.19861111111112,
+      "depth": "102",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D15",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.825833333333334,
+      "lon": -76.1863888888889,
+      "depth": "100",
+      "pdf_page": 14,
+      "cup_coral": true
+    },
+    {
+      "station": "D16",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.838611111111112,
+      "lon": -76.17194444444445,
+      "depth": "98",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D17",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.825,
+      "lon": -76.15972222222223,
+      "depth": "95",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D18",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.830277777777777,
+      "lon": -76.1738888888889,
+      "depth": "94",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D19",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.801111111111112,
+      "lon": -76.18583333333333,
+      "depth": "95",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D20",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.788055555555555,
+      "lon": -76.19888888888889,
+      "depth": "98",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D21",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.776666666666667,
+      "lon": -76.21361111111112,
+      "depth": "102",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D22",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.7625,
+      "lon": -76.22444444444444,
+      "depth": "101",
+      "pdf_page": 14,
+      "cup_coral": false
+    },
+    {
+      "station": "D23",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.747777777777777,
+      "lon": -76.24805555555555,
+      "depth": "191-197",
+      "pdf_page": 15,
+      "cup_coral": true
+    },
+    {
+      "station": "D24",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.73472222222222,
+      "lon": -76.25083333333333,
+      "depth": "174-177",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D28",
+      "sector": "AMP-CRSB-A",
+      "lat": 9.777500000000002,
+      "lon": -76.23083333333334,
+      "depth": "178-180",
+      "pdf_page": 15,
+      "cup_coral": true
+    },
+    {
+      "station": "D30",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.893333333333333,
+      "lon": -76.18277777777779,
+      "depth": "197",
+      "pdf_page": 15,
+      "cup_coral": true
+    },
+    {
+      "station": "D31",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.881944444444445,
+      "lon": -76.18833333333333,
+      "depth": "225",
+      "pdf_page": 15,
+      "cup_coral": true
+    },
+    {
+      "station": "D32",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.864166666666666,
+      "lon": -76.18777777777778,
+      "depth": "184",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D33",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.862499999999999,
+      "lon": -76.17611111111111,
+      "depth": "98",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D34",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.881666666666668,
+      "lon": -76.16861111111112,
+      "depth": "121",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D35",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.900277777777777,
+      "lon": -76.16944444444445,
+      "depth": "106",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D36",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.900277777777777,
+      "lon": -76.15083333333334,
+      "depth": "105",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D37",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.881388888888889,
+      "lon": -76.15083333333334,
+      "depth": "107",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D38",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.862777777777778,
+      "lon": -76.15055555555556,
+      "depth": "101",
+      "pdf_page": 15,
+      "cup_coral": true
+    },
+    {
+      "station": "D46",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.900277777777777,
+      "lon": -76.18138888888889,
+      "depth": "262-265",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D55",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.021944444444445,
+      "lon": -76.03694444444444,
+      "depth": "151",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D56",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.035555555555556,
+      "lon": -76.02638888888889,
+      "depth": "157",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D57",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.04861111111111,
+      "lon": -76.01194444444444,
+      "depth": "159",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D58",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.060555555555556,
+      "lon": -76.02527777777777,
+      "depth": "172-173",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D59",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.04888888888889,
+      "lon": -76.03805555555556,
+      "depth": "148-151",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D60",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.035277777777777,
+      "lon": -76.05138888888888,
+      "depth": "139",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D67",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.048333333333334,
+      "lon": -76.06527777777778,
+      "depth": "220-231",
+      "pdf_page": 15,
+      "cup_coral": true
+    },
+    {
+      "station": "D68",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.061666666666667,
+      "lon": -76.05222222222221,
+      "depth": "252-270",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D69",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.073611111111111,
+      "lon": -76.03861111111111,
+      "depth": "154-159",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D72",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.055000000000001,
+      "lon": -76.04166666666667,
+      "depth": "72-73",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D74",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.073611111111111,
+      "lon": -76.03416666666666,
+      "depth": "75",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D75",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.041666666666666,
+      "lon": -76.06,
+      "depth": "100",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "D76",
+      "sector": "Costa Afuera-Rosario-C",
+      "lat": 10.05888888888889,
+      "lon": -76.33749999999999,
+      "depth": "120-127",
+      "pdf_page": 15,
+      "cup_coral": false
+    },
+    {
+      "station": "E246",
+      "sector": "Costa Afuera-San Bernardo-B",
+      "lat": 9.882777777777779,
+      "lon": -76.1538888888889,
+      "depth": "107",
+      "pdf_page": 15,
+      "cup_coral": false
+    }
+  ],
+  "museum_points": [
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.74781036377,
+      "lon": -76.2640151978,
+      "rows": 6,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.75767993927,
+      "lon": -76.2502975464,
+      "rows": 2,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.76242446899,
+      "lon": -76.2244949341,
+      "rows": 21,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.77390861511,
+      "lon": -76.2316360474,
+      "rows": 56,
+      "target_lots": [
+        [
+          "MOL-6046",
+          4
+        ]
+      ]
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.77392101288,
+      "lon": -76.2364349365,
+      "rows": 6,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.77656745911,
+      "lon": -76.2135162354,
+      "rows": 65,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.7813501358,
+      "lon": -76.2248916626,
+      "rows": 48,
+      "target_lots": [
+        [
+          "MOL-6045",
+          1
+        ]
+      ]
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.78495693207,
+      "lon": -76.2214279175,
+      "rows": 36,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.78797149658,
+      "lon": -76.1988983154,
+      "rows": 42,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.80119514465,
+      "lon": -76.1858444214,
+      "rows": 62,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.80136108398,
+      "lon": -76.2103347778,
+      "rows": 16,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.81117630005,
+      "lon": -76.2188186646,
+      "rows": 6,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.81473827362,
+      "lon": -76.2079162598,
+      "rows": 51,
+      "target_lots": [
+        [
+          "MOL-6043",
+          1
+        ]
+      ]
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.82509803772,
+      "lon": -76.1598434448,
+      "rows": 40,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.82575893402,
+      "lon": -76.1863098145,
+      "rows": 39,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.83022212982,
+      "lon": -76.1740264893,
+      "rows": 62,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.83869457245,
+      "lon": -76.1719970703,
+      "rows": 66,
+      "target_lots": []
+    },
+    {
+      "sector": "amp-crsb-a",
+      "lat": 9.85186004639,
+      "lon": -76.1845626831,
+      "rows": 33,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.021938324,
+      "lon": -76.0370407104,
+      "rows": 3,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0351819992,
+      "lon": -76.0514831543,
+      "rows": 13,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0357208252,
+      "lon": -76.0264892578,
+      "rows": 3,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0417900085,
+      "lon": -76.0600204468,
+      "rows": 6,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0483169556,
+      "lon": -76.0654373169,
+      "rows": 7,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0485219955,
+      "lon": -76.011932373,
+      "rows": 10,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.048915863,
+      "lon": -76.0381774902,
+      "rows": 7,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0589313507,
+      "lon": -76.0374298096,
+      "rows": 32,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0604553223,
+      "lon": -76.0251693726,
+      "rows": 2,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0616102219,
+      "lon": -76.052192688,
+      "rows": 8,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0735530853,
+      "lon": -76.0343170166,
+      "rows": 2,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-rosario-c",
+      "lat": 10.0736055374,
+      "lon": -76.0385818481,
+      "rows": 10,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.86258220673,
+      "lon": -76.1762084961,
+      "rows": 30,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.86277770996,
+      "lon": -76.1505355835,
+      "rows": 52,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.86424446106,
+      "lon": -76.1879272461,
+      "rows": 59,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.88132095337,
+      "lon": -76.1507720947,
+      "rows": 40,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.88171291351,
+      "lon": -76.1686477661,
+      "rows": 30,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.88209342957,
+      "lon": -76.1884689331,
+      "rows": 53,
+      "target_lots": [
+        [
+          "MOL-6044",
+          4
+        ]
+      ]
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.88289260864,
+      "lon": -76.1537857056,
+      "rows": 6,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.89325523376,
+      "lon": -76.1828918457,
+      "rows": 1,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.9001750946,
+      "lon": -76.1693649292,
+      "rows": 24,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.90028572083,
+      "lon": -76.1508255005,
+      "rows": 33,
+      "target_lots": []
+    },
+    {
+      "sector": "costa afuera-san bernardo-b",
+      "lat": 9.90029621124,
+      "lon": -76.1813430786,
+      "rows": 29,
+      "target_lots": []
+    }
+  ]
+}

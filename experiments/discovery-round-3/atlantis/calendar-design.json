@@ -1,0 +1,5 @@
+{
+  "origin": "The four Colombian snail lots disagreed with the independently published cruise calendar. A complete count of the legacy export showed 33,436 of 33,436 nonblank eventDate values on July 2, with original month and day blank in every one. This anomaly was known before evaluating other reissued museum lots.",
+  "transfer_test": "Use all legacy INVEMAR/MHNMC MOL-number lots and the separate Makuriwa museum release. Require a unique normalized catalogue number in each, the same scientific binomial, the same event year, and an explicit single day in the newer source. Report all surviving day/month values and the number that corroborate July 2. Keep differences in names and year, ambiguous keys and non-day precision outside this test. Report a spatially concordant subset where both points are available.",
+  "limits": "Both archives describe the same museum. Independent dated voyage publications anchor the four target lots. Neither repeated exports nor lots from one station are separate confirmations of field work."
+}

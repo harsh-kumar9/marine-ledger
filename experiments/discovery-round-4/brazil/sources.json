@@ -1,0 +1,162 @@
+{
+  "case-campos-all.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2004-12-18&decimalLatitude=-22.344708%2C-22.284708&decimalLongitude=-40.229708%2C-40.169708&limit=300",
+    "sha256": "21901516b1b301222261a40ed4db9a5ec99032c5cc483b683fd02d12a29ed981"
+  },
+  "case-campos-cnidaria.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2004-12-18&decimalLatitude=-22.344708%2C-22.284708&decimalLongitude=-40.229708%2C-40.169708&limit=300&taxonKey=43",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "case-canopus-all.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2005-11-01%2C2005-11-30&decimalLatitude=-2.270277%2C-2.210277&decimalLongitude=-38.410555%2C-38.350555&limit=300",
+    "sha256": "3e277e06d6c9beae21f2be357cc37c2f550379e60a5fcede49de99006f5279f9"
+  },
+  "case-canopus-cnidaria.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2005-11-01%2C2005-11-30&decimalLatitude=-2.270277%2C-2.210277&decimalLongitude=-38.410555%2C-38.350555&limit=300&taxonKey=43",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "case-canopus-denver-all.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2005-11-01%2C2005-11-30&decimalLatitude=-2.196667%2C-2.136667&decimalLongitude=-38.363333%2C-38.303333&limit=300",
+    "sha256": "9a3b5114230010ca4b99e8e8a3a9c34b965d05c3e7c3d0ffcc906fcdc746d8a9"
+  },
+  "case-canopus-denver-cnidaria.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2005-11-01%2C2005-11-30&decimalLatitude=-2.196667%2C-2.136667&decimalLongitude=-38.363333%2C-38.303333&limit=300&taxonKey=43",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "case-itajai-all.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2004-02-01%2C2004-02-29&decimalLatitude=-26.675805%2C-26.615805&decimalLongitude=-46.895055%2C-46.835055&limit=300",
+    "sha256": "62c2f76b2aa365952891908ef25736e19cc1a002dbd7ac82c208c23dbab62ebb"
+  },
+  "case-itajai-cnidaria.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2004-02-01%2C2004-02-29&decimalLatitude=-26.675805%2C-26.615805&decimalLongitude=-46.895055%2C-46.835055&limit=300&taxonKey=43",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "case-pernambuco-all.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2000-11-18&decimalLatitude=-8.805000%2C-8.745000&decimalLongitude=-34.788333%2C-34.728333&limit=300",
+    "sha256": "892d8b2c2dca7ca45e2a798393685b38a6cac71eb96ba342aa2ee33842f89bdb"
+  },
+  "case-pernambuco-cnidaria.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?eventDate=2000-11-18&decimalLatitude=-8.805000%2C-8.745000&decimalLongitude=-34.788333%2C-34.728333&limit=300&taxonKey=43",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "coral-name.json": {
+    "replay_url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Caryophyllia%20berteriana?like=false&marine_only=true",
+    "sha256": "8544aeb62c0992929569dfcfa66c46bd40b0386f86afe87ebd221802fa1221c9"
+  },
+  "coral-synonyms.json": {
+    "replay_url": "https://www.marinespecies.org/rest/AphiaSynonymsByAphiaID/286731",
+    "sha256": "f2c5c54244e364206cfeb7e90218562e6e5addcc7a306dd5f0e7255da2bf6ad4"
+  },
+  "etopo-41w.json": {
+    "replay_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A+-41.17875%2C+%22y%22%3A+-27.586483%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+    "sha256": "9f313542cad996ba2c604d6f9f6126df67ec78ad903b225b17b80058e9079952"
+  },
+  "etopo-47w.json": {
+    "replay_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A+-47.17875%2C+%22y%22%3A+-27.586483%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+    "sha256": "ac4f60dadcd6ba338eaa74bca95a44bb2544ed863779b7af6e2ec2db2bddc125"
+  },
+  "extension-station19.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-24.548000,-24.488000&decimalLongitude=-44.930000,-44.870000&taxonKey=2259152&limit=300",
+    "sha256": "82e017c56b416cc192271aa9c0a1c93335238841297e622521d09ab9b351025b"
+  },
+  "extension-station33.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-24.936667,-24.876667&decimalLongitude=-44.463333,-44.403333&taxonKey=2259152&limit=300",
+    "sha256": "7ddd82b5bd2c921ccdbcff73984d3508aa72cb143165a565b932bf63c2dd06c8"
+  },
+  "extension-station46.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-25.955667,-25.895667&decimalLongitude=-45.659833,-45.599833&taxonKey=2259152&limit=300",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "gbif-6220.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&catalogNumber=6220&limit=300",
+    "sha256": "b4aa3a569a24bb870ad6a330c5af210c6417c2fa5b28ee45ac3e8d8e1fbf0aa9"
+  },
+  "gbif-6341-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/6581591345/verbatim",
+    "sha256": "a7780514c8372154fb8c25b049106e1aca1abc96534c14bdcb2ca9429d000331"
+  },
+  "gbif-6342-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/6581586978/verbatim",
+    "sha256": "909f7de6ebf53e8e12e2bd05fa3f6fbc3c700ff621d3a014533717e8b9da8f60"
+  },
+  "gbif-6500-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/6581591503/verbatim",
+    "sha256": "7d0edcb9db7468350b953146662a1dad279efdea2c58112756564cb3e9fa2583"
+  },
+  "gbif-anemone-box.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2257570&decimalLatitude=-35%2C6&decimalLongitude=-55%2C-27&limit=300",
+    "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+  },
+  "gbif-collection-jun29.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&eventDate=2002-06-29&limit=300",
+    "sha256": "655a77210cf486e082f23324b94e66c502d6eebf737454c4cc72de87bcabc1ec"
+  },
+  "gbif-collection-sep14.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&eventDate=2002-09-14&limit=300",
+    "sha256": "b56d2ab54cca8bcc53d5faca58ce43559f4961f5dd25b1c39e5545a4caecc89e"
+  },
+  "gbif-coral-box.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2259218&decimalLatitude=-35%2C6&decimalLongitude=-55%2C-27&limit=300",
+    "sha256": "8504eae6c14672fc16f19ac379f45c3c1b6c6cd1653465826dd872dda65b77c7"
+  },
+  "gbif-coral-name.json": {
+    "replay_url": "https://api.gbif.org/v1/species/match?name=Caryophyllia%20berteriana",
+    "sha256": "ca37fe8083df1f0f2780a687281ca20782d8ceeebe1b1120b029785c3e69f373"
+  },
+  "gbif-coral-synonym-box.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?scientificName=Caryophyllia+formosa&decimalLatitude=-35%2C6&decimalLongitude=-55%2C-27&limit=300",
+    "sha256": "8504eae6c14672fc16f19ac379f45c3c1b6c6cd1653465826dd872dda65b77c7"
+  },
+  "gbif-mussismilia-deep.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2260322&datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&depth=100%2C5000&limit=300",
+    "sha256": "384c1fda48610b3dffe9423bdc412a6b1171beba5fadb8ff99a6201386feffae"
+  },
+  "gbif-sep14-catches.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-27.59%2C-27.58&decimalLongitude=-41.19%2C-41.17&eventDate=2002-09-14&limit=300",
+    "sha256": "b56d2ab54cca8bcc53d5faca58ce43559f4961f5dd25b1c39e5545a4caecc89e"
+  },
+  "kitahara-2008-stations.json": {
+    "replay_url": "https://revistas.usp.br/paz/article/download/33742/36480/39552",
+    "sha256": "70b5b2a9adfcb1c77c25621abd85cfc838390d9e2c5aed7873db10dde3faa493"
+  },
+  "kitahara-2009-caryophyllia.json": {
+    "replay_url": "https://www.scielo.br/j/isz/a/7FrR8w4FJSnkyqD9vJNLmZb/?format=pdf",
+    "sha256": "cfb9414d5a07780ade131cc9e608aec7e00130f4e11c47a255031f86abb22a25"
+  },
+  "kitahara-2009-station61.json": {
+    "replay_url": "https://www.scielo.br/j/isz/a/7FrR8w4FJSnkyqD9vJNLmZb/?format=pdf",
+    "sha256": "f199fec72eb7cbc23dab6281bc158539b25a8e566741626581c464914edaf1d2"
+  },
+  "snail-13615-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1435845984/verbatim",
+    "sha256": "d52ecf937e087f381a0b11fb9436d84a5d08c29d7572680eeb4d374a5ef3d7ef"
+  },
+  "snail-13616-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1435845990/verbatim",
+    "sha256": "f85b2852819d9b599797bff3c6b09df76b0a6fc24e923fed6607d70f636a7f88"
+  },
+  "snail-13617-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1435845996/verbatim",
+    "sha256": "98bdf8535d58205086749d6b6ebff685e14d8643ffcaddf6cc95edef9bfea296"
+  },
+  "snail-15499-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1435833370/verbatim",
+    "sha256": "cdb4e4834ea687089484951d89533dd1499a607d744ddcefbe322e1d928d1a8d"
+  },
+  "snail-19978-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1435847099/verbatim",
+    "sha256": "fe4cb83d4c4fba8987f704f919ea6fe0e75400c51284859ce4d6ce6c136cd27e"
+  },
+  "snail-28185-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1435849033/verbatim",
+    "sha256": "3e80ac58bf84f5bbed242f0f974077f555cdb1b8ab32ea6638d59c59dbe9608e"
+  },
+  "snail-32386-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1435834803/verbatim",
+    "sha256": "d39d0fb5d96b7c310c85b370b4a8710324da00bc4c03d2807884fb6cfa44c291"
+  },
+  "snail-dmns-30758-verbatim.json": {
+    "replay_url": "https://api.gbif.org/v1/occurrence/1946076706/verbatim",
+    "sha256": "86ce342330adc17ceb0203e7231e8ec9cffeb14ac10b78a7828bf21e3c7792d7"
+  }
+}

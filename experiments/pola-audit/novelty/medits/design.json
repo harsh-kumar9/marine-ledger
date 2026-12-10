@@ -1,0 +1,12 @@
+{
+  "question": "Does Leptometra phalangium appear relatively deeper toward the eastern Mediterranean, as a cross-basin extrapolation of the historical Aegean slope catches?",
+  "frozen_before_full_catch_file": true,
+  "prior_exposure": "Greek GSA 22 catch totals for 2019–21 and the historical Pola records were known. Italian GSA 16 shelf peak as published by Fiorentino et al. was known.",
+  "selection": "Public JRC 2025 MEDBSsurvey release, MEDITS only. Station keys include country, GSA, survey, year, vessel, month, day and haul number. Valid trawls, 80–500 m mean of start/end depth, positive tow duration and nonempty catch records. Use haul-level positive named captures (LEPRPHA; positive number or positive weight).",
+  "periods": ["2008–2015", "2016 through final available survey year"],
+  "comparison": "Summarize valid sets by country/GSA and period: depth of captures and surveyed hauls by fixed 80–<120, 120–<200, 200–<350, 350–500 m bins. Require 10 hauls per bin and two occupied survey years per period for formal unit comparisons; flag fewer than five Star-positive hauls per period as too sparse to estimate a depth pattern.",
+  "regions": "Western Mediterranean GSA 1–11; Central GSA 12–20; Eastern GSA 21–27. Prefer same-country west versus east/central contrasts with a common period and adequate coverage. Greek-only comparisons cannot separate national recording practice from geography.",
+  "estimand": "Slope versus shelf ratio of haul-level occurrence fractions, standardized to equal weight for each of the two finer depth bins on each side of 200 m. Separately compare medians of positive haul depths with surveyed-depth distributions. Rank regional contrasts only if direction replicates across periods.",
+  "controls": "Sensitivity restrict to hauls positive for a nonfocal echinoderm, compare nominal MEDITS 30- and 60-minute tows, and collapse repeated visits to spatial cells of one tenth degree in each period. Broad catch inventory tracks potential recording differences. Limited within-country or cross-period data leaves basin inference open.",
+  "novelty_rule": "Check whether primary literature already reports the same region, taxon and contrast. A difference in archived trawl catches is conditional on detection and does not establish abundance, causal drivers, distribution changes or priority."
+}

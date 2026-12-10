@@ -1,0 +1,653 @@
+{
+  "167487": {
+    "gbif_key": 4508872302,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "f7936f63ca0518051a15cf1fccc7735f7409c5a66c0c80cd66cde1a3a0d0f9df",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:167487"
+  },
+  "167899": {
+    "gbif_key": 4508873301,
+    "current": "Caryophyllia zopyros Cairns, 1979",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "7d57cbbab4f2d0071ae27f249eedee82f04c4de1ce2f7cb98508f3f2f5e9ac3e",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:167899"
+  },
+  "167903": {
+    "gbif_key": 4510801301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "357fdedce69733e9c6e9692118be86c04be8a30c52345a50112e1f45a3cfad1f",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:167903"
+  },
+  "167905": {
+    "gbif_key": 4510804302,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "dff2ad9c8d4b4fd3279f86ea0c7d14619a390455455fabfec2e1af893f4504d5",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:167905"
+  },
+  "168096": {
+    "gbif_key": 4510812302,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "b95a1de93e1176d515b118ed839b87f57669081bed6ceefb829fceecbe9a2d2e",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168096"
+  },
+  "168097": {
+    "gbif_key": 4510803303,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "7f857ab466e8fffff59056991ba370127244aa48a0627c43efce347299e60de9",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168097"
+  },
+  "168098": {
+    "gbif_key": 4510809303,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "a9ffdfe709be14e4499e9f474fd859c6bc7bf6e7dda878035f272da19a2a359a",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168098"
+  },
+  "168099": {
+    "gbif_key": 4510805301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "6a874e4fb06ca02e4f90fcd976a9b3152e3d8ba231944324f11c04c5db6a7c1d",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168099"
+  },
+  "168100": {
+    "gbif_key": 4510799303,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "550a9af4e3a4d9513e4a1a45a600939c8c01418370034d434745c17563745747",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168100"
+  },
+  "168101": {
+    "gbif_key": 4510802303,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "1e250be962515259e4002b6f05c018cb7ffcf2b40c4406b9236cf374b81eb166",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168101"
+  },
+  "168102": {
+    "gbif_key": 4510811302,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "3e6e4e1225224630d1d16805c9aada93bc5474323fd3c86a5e38c0001d38b601",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168102"
+  },
+  "168104": {
+    "gbif_key": 5177746301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "40f10b40ea25020697a8724af59bf0843091a89a6119861cc659c67fdcb8d844",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168104"
+  },
+  "168105": {
+    "gbif_key": 4510808304,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "5747caa4b8d590a14638866a0272da1e7ca9374a381d7a78407d0661bd70507e",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168105"
+  },
+  "168106": {
+    "gbif_key": 4510801304,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "33ead9516bf47e8ed36e14e8013bf31423d123f39c7b489786aec23fb5648547",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168106"
+  },
+  "168107": {
+    "gbif_key": 4510800302,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "08f693e08b017f32772f6f365acd5697ee32779b954456bb8aa17eec97518b32",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168107"
+  },
+  "168108": {
+    "gbif_key": 4510804305,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "140a5239757ed4cebd93bf278d3dfa598973e941f2f633fa644bddc719d45418",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168108"
+  },
+  "168109": {
+    "gbif_key": 4510807303,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "ef53af919d1ac504517f5c0c02d9d484ee8de1ef2cdc714817e4aff4430b4a56",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168109"
+  },
+  "168110": {
+    "gbif_key": 4510810307,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "35a4ea591f58cce1725e3ec49c435d42b5637923696ae23174bf74334f786b58",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168110"
+  },
+  "168111": {
+    "gbif_key": 4510806302,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "f57e9b9f2789c1b780e6ccf7dbb1d7b6857f863b79cd2b59efd78194fe79064c",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168111"
+  },
+  "168113": {
+    "gbif_key": 4510801305,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "9de18e52ca5fe1d389758f7930b6a58e375280c223027a88d621ecde4f11a71d",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168113"
+  },
+  "168114": {
+    "gbif_key": 4510800303,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "5e9496c4f6180a89dc5db9ae229bd420464ad823f1c2ba2daa27c1f1b1d5f823",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168114"
+  },
+  "168117": {
+    "gbif_key": 4510812303,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "005fb1436acb76e5f736a91c55f1d188eeb93b5715df3d1787cbb6238c9268d7",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:168117"
+  },
+  "169237": {
+    "gbif_key": 4602489304,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "020493aa265a4a7e72bf4e2935aea6c70b3848b1f65974eb6e256f2be22bfcb0",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169237"
+  },
+  "169241": {
+    "gbif_key": 4606144302,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "fea5c846d7d71ac835d8b21f7c8255929737a5911767cee29b1cf051aabd72df",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169241"
+  },
+  "169242": {
+    "gbif_key": 4606142301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "220e10813238204e90fd73610fb6644d4c4f32d70a68cfa44b91830230f3a4b1",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169242"
+  },
+  "169256": {
+    "gbif_key": 4846468301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "fae806e6ee8edc4dc40ebc0315829f7466fe2df62e433ef59a8d7b157b824159",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169256"
+  },
+  "169257": {
+    "gbif_key": 4846480301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "3e45708293f75d45885e6ad3002340b646264acd05244a20575cc7830f14191c",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169257"
+  },
+  "169258": {
+    "gbif_key": 4846479301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "67d926a942e666a5ce6d200667fc6474edc6404dfb16e50c96ce659bb3ef7f46",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169258"
+  },
+  "169259": {
+    "gbif_key": 4846475301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "ad84d1a07c759afb07f0d91c5b10fbc5b41211078cf8414a0eed3e7162d55690",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169259"
+  },
+  "169278": {
+    "gbif_key": 4846478301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "fa2af3c12bae2105dd79fda7ca8875c1fb2d974e89b3214edf07a86d132a2ae6",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169278"
+  },
+  "169283": {
+    "gbif_key": 4862911821,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "9be2a6c1598153c1105d51086bd381882c26402de96c38e8938ae7e0e1acc14d",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169283"
+  },
+  "169910": {
+    "gbif_key": 4846475304,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "16883a2ecd8e5e6d3958164a10b06278d361531176004f15cfe546a9a4abd61c",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:169910"
+  },
+  "171548": {
+    "gbif_key": 5068706301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "29a9101c8d3e4b6c61353e252172ca1bc0fa66a7325774086ca81651383fa82b",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:171548"
+  },
+  "171888": {
+    "gbif_key": 5185211301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "e6ccba1e3cca756b91eaefe35d8aed5ede2cf3660e4577b0477b352e7dd21215",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:171888"
+  },
+  "171889": {
+    "gbif_key": 5185231301,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "5e5f8b749374cb859b92ca462c56e9b2eab8561ddcaf19c95f81ebfd28469938",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:171889"
+  },
+  "171891": {
+    "gbif_key": 5830192337,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "9c86cfa627d808ce4d7a62c343029bafb1f7677e39d961f8ea108687367df6da",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:171891"
+  },
+  "172736": {
+    "gbif_key": 5185213301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "74cbaee41b84bbea45199f47fb1584edd52d549d4b2e7a2a5f545876aa1a703d",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:172736"
+  },
+  "172743": {
+    "gbif_key": 5185209301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "49f898a9b9dd0c8aa9f3984ce65897428b3c30dc515160f6aa8f622e5578b640",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:172743"
+  },
+  "172744": {
+    "gbif_key": 5185182301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "aafa788371afbb0cd2009708499f5141fba1112963bfa9062901d8a778e0a55f",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:172744"
+  },
+  "172745": {
+    "gbif_key": 5185198302,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "8079f6e8beaa597e189192645092d250c6b10a6cbd0c24f12b15c1831e7db771",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:172745"
+  },
+  "172746": {
+    "gbif_key": 5185230301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "93850077ec5bef9d6df183708839e18cdc0e6a654e48d3949a2fb3d03bbb007c",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:172746"
+  },
+  "172747": {
+    "gbif_key": 5185223301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "9dda821644ca04e93da50c8ec23b8f575e671dd7a59868d4151dce2d6c6216ad",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:172747"
+  },
+  "172748": {
+    "gbif_key": 5185193301,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "5481d3e2f6ad3239e7e69155f5f871bac62d35716f0690c52821a7b59d6b6a88",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:172748"
+  },
+  "173341": {
+    "gbif_key": 5830193329,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "3a63a5b539c019056379bea215e42ed61eb0c30187762acc180be5d182e5ac56",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:173341"
+  },
+  "173342": {
+    "gbif_key": 5830193238,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "c3edc64008151084de8b73e1ec6a7d33eea5d5d1bfc9b11cb2cea1c02673f051",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:173342"
+  },
+  "173343": {
+    "gbif_key": 5830193201,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "b4be810573498bc4ee2e9cd5afaa8720b1ced9fa60b5c0ce6de166b779865183",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:173343"
+  },
+  "173344": {
+    "gbif_key": 5830193539,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "b969431d78e7217c0c4f882bb37d277f3f811419183439a14d9792b86d9a3fbd",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:173344"
+  },
+  "173345": {
+    "gbif_key": 5830193570,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "7bc1a3c92ed969b0796f55b8ff249b1f0e17941e8fec84fd7379782e278e68f6",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:173345"
+  },
+  "CNID-2756": {
+    "gbif_key": 699114351,
+    "current": "Caryophyllia formosa Pourtalès, 1867",
+    "dated_type_designations": [
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia formosa"
+      }
+    ],
+    "previous": [],
+    "sha256_html": "279bb7747ce8b3c17db09a2e19da6ac7c9495a99f143888233faa6fc3076d25a",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-2756"
+  },
+  "CNID-2786": {
+    "gbif_key": 699114548,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Lectotype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [],
+    "sha256_html": "a3158c8bef3ddf8bd6934a0b76810dbae790fe7c4f8df565f5226d6d573c705c",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-2786"
+  },
+  "CNID-3332": {
+    "gbif_key": 4510805330,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "622986c5cc973b00081fede803a7e3c3660ff45cf75ede4b3c735a1279fd71c6",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-3332"
+  },
+  "CNID-3478": {
+    "gbif_key": 4510809326,
+    "current": "Caryophyllia zopyros Cairns, 1979",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "e0d4f6165452073ec6242138a888c7c2bc7b60ea2f6ef8c81f092e0f086b40ee",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-3478"
+  },
+  "CNID-3573": {
+    "gbif_key": 4508873319,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "2184fc706e670cf6ae0b8f6a283b38642b2c375ab04a1e11406c05e205d62576",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-3573"
+  },
+  "CNID-3715": {
+    "gbif_key": 4510806331,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "3bd31139f1009c7440a0631339aa7369b6f79276f0f6cd98b0921df28ddf4e1f",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-3715"
+  },
+  "CNID-5429": {
+    "gbif_key": 5830197397,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "02098723ab1caec79a0ba179f274e05ef2cb49c76e925d148d2cacec0dcbbacb",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5429"
+  },
+  "CNID-5432-a": {
+    "gbif_key": 699129241,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia Lamarck, 1801"
+    ],
+    "sha256_html": "d837074abd2ecd570700965e4f739ea6bdfa5c5cf44c99749e40952b0d41ff69",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5432-a"
+  },
+  "CNID-5432-b": {
+    "gbif_key": 699114550,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Paralectotype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [],
+    "sha256_html": "e8beb652978f63cfc9da1d1a85d328b35e143104c3be391214dc92fd4ee222e8",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5432-b"
+  },
+  "CNID-5432-c": {
+    "gbif_key": 699119428,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Holotype",
+        "name": "Caryophyllia barbadensis"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia barbadensis Cairns, 1979"
+    ],
+    "sha256_html": "79e9e5e0ce000952ec99db8e8f6d95bc709d2e1117b1d7cb2a19a4fabc98e5d9",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5432-c"
+  },
+  "CNID-5434": {
+    "gbif_key": 4510804330,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "49efef6640652bb079b4ba26995b2e5599e4b7ca5e4cef4fc1b22be528ffed62",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5434"
+  },
+  "CNID-5477": {
+    "gbif_key": 4499833379,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "8e2160572984321aff6df2e21ca14da36643e96d790682c2e023311ee30b6672",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5477"
+  },
+  "CNID-5477-b": {
+    "gbif_key": 699118718,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Paratype",
+        "name": "Caryophyllia zopyros"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia zopyros Cairns, 1979"
+    ],
+    "sha256_html": "79f765afbddfdd4a59bfabdd9368814eb17d1000e349240b38ad224057ef753a",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5477-b"
+  },
+  "CNID-5477-c": {
+    "gbif_key": 699118719,
+    "current": "Caryophyllia zopyros Cairns, 1979",
+    "dated_type_designations": [
+      {
+        "kind": "Paratype",
+        "name": "Caryophyllia zopyros"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874"
+    ],
+    "sha256_html": "9f4acbc14a970f930f349e6db39485bc67a242dd1995ca17eb822bdea51f5d75",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5477-c"
+  },
+  "CNID-5477-d": {
+    "gbif_key": 699118720,
+    "current": "Caryophyllia zopyros Cairns, 1979",
+    "dated_type_designations": [
+      {
+        "kind": "Holotype",
+        "name": "Caryophyllia zopyros"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874"
+    ],
+    "sha256_html": "db0094a45ded9b6e8f4809e26fbd2320a8c0c029d649f4bd38bc214db1b42c60",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5477-d"
+  },
+  "CNID-5477-e": {
+    "gbif_key": 699118721,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Paratype",
+        "name": "Caryophyllia zopyros"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia zopyros Cairns, 1979"
+    ],
+    "sha256_html": "99359eb90447819afbd78c869cd1e7d4d0d5238ecad980e42d7c8f731d05882e",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5477-e"
+  },
+  "CNID-5477-f": {
+    "gbif_key": 699118856,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Paratype",
+        "name": "Caryophyllia barbadensis"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia barbadensis Cairns, 1979"
+    ],
+    "sha256_html": "3ccf54f58abaf50e05c6268854533145b1f47a82ad1f06c14024c04fea27bb64",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5477-f"
+  },
+  "CNID-5477-g": {
+    "gbif_key": 699118166,
+    "current": "Caryophyllia ( Caryophyllia ) antillarum Pourtalès, 1874",
+    "dated_type_designations": [
+      {
+        "kind": "Paratype",
+        "name": "Caryophyllia barbadensis"
+      },
+      {
+        "kind": "Syntype",
+        "name": "Caryophyllia ( Caryophyllia ) antillarum"
+      }
+    ],
+    "previous": [
+      "Caryophyllia barbadensis Cairns, 1979"
+    ],
+    "sha256_html": "1dd03557e499a17f3c8f1311f8957ff3e989aaf0e0053c0488f76782af520e86",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5477-g"
+  },
+  "CNID-5489": {
+    "gbif_key": 699127978,
+    "current": "Caryophyllia formosa Pourtalès, 1867",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "0e92c8c2ba5c71f9d5033657dffb6748fbdc025e40b6a843aceb03363fbbc600",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5489"
+  },
+  "CNID-5613": {
+    "gbif_key": 4510808332,
+    "current": "Caryophyllia ( Caryophyllia ) berteriana Duchassaing, 1850",
+    "dated_type_designations": [],
+    "previous": [],
+    "sha256_html": "2f1a0dee29df3f2da205482bc8a54cde7f9c105b2b450cf91f57f9685122b22c",
+    "provider": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-5613"
+  }
+}

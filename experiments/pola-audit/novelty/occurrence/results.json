@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "124226": {
+      "9c627568-827d-4617-8cfc-6c67ecad4b95": 47,
+      "667606f1-8da3-4d40-b3d5-f90e2eca251f": 5,
+      "270f3e70-ff9b-411d-b170-2bc914d83f26": 3,
+      "268ca554-d8be-442c-993d-35d2e0a3e224": 1,
+      "a5f015fd-b53f-43f6-a8b6-f725775e4845": 1,
+      "77ba3247-6bd7-41fa-bbb3-0a875d71e56b": 2,
+      "4948203e-5c4f-4454-9e49-074f408afb9b": 5
+    },
+    "141434": {
+      "e3b7d014-2ea6-44a4-ab17-19da017db40f": 2,
+      "c3efe827-3ad4-41ed-abd4-e299215e2295": 3,
+      "b41cd728-afdc-4b9c-ba42-43c265253ff5": 2,
+      "4948203e-5c4f-4454-9e49-074f408afb9b": 7,
+      "e0de7c96-c16f-4815-b4f4-2d2a24e497dc": 17,
+      "94461e91-4b45-4fbf-843c-95511c8613fc": 6,
+      "d2fe1f97-a9a8-4911-bb47-2c764ce64fb0": 4,
+      "9cb316f2-fba6-4d6b-bd38-fe3ce02ced82": 4,
+      "206ac9f1-3749-4809-81c9-8dd9c984c274": 1,
+      "276b09b1-0e57-4128-a8b1-c15998da3081": 1,
+      "7e2053af-4cbc-4dca-ab94-6733ca52e4ad": 2,
+      "779da843-9e8f-41e9-bae3-e8c2ba582530": 1,
+      "5173de13-ca01-44e0-bb59-9b9dfda40266": 1
+    }
+  },
+  "common_dataset_ids": [
+    "4948203e-5c4f-4454-9e49-074f408afb9b"
+  ],
+  "same_source_event_or_exact_position_candidates": []
+}

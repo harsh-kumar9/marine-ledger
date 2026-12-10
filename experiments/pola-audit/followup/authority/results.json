@@ -1,0 +1,77 @@
+{
+  "population": "Provider archive occurrences joined to event.waterBody == Adriatic Sea",
+  "denominator": 128,
+  "previously_seeded_rows": 1,
+  "fresh_rows": 127,
+  "represented_source_accounts": 59,
+  "dispositions": {
+    "direct author agreement": 98,
+    "historical authority reconciled": 16,
+    "genus rank only": 7,
+    "wrong genus and family": 1,
+    "qualified usage unresolved": 3,
+    "probable fresh name collision, verbatim conflicts": 1,
+    "confirmed fresh name collision": 1,
+    "confirmed seeded name collision": 1
+  },
+  "cross_phylum_controls_outside_denominator": [
+    {
+      "occurrenceID": "Pola_Mollusca_68",
+      "eventID": "Pola_Aegean Sea_1891-07-31_station64",
+      "verbatim": "Defrancia clathrata  M. d. Serres",
+      "selected": "Defrancia Bronn, 1825 (Bryozoa), 111043",
+      "printed": "Defrancia clathrata M. de Serres, p. 10 (Gastropoda), BHL 32372961"
+    },
+    {
+      "occurrenceID": "Pola_Mollusca_102",
+      "eventID": "Pola_Aegean Sea_1893-07-22_station194",
+      "verbatim": "Defrancia clathrata M.d",
+      "selected": "Defrancia Bronn, 1825 (Bryozoa), 111043",
+      "printed": "Defrancia clathrata M. de Serres, p. 10 (Gastropoda), BHL 32372961"
+    }
+  ],
+  "abbreviation_control": "Pola_Mollusca_175",
+  "voucher_accession_found": false,
+  "portal_comparisons_same_provider_records": [
+    {
+      "occurrenceID": "Pola_Mollusca_194",
+      "GBIF": "Cardilia Deshayes, 1835",
+      "GBIF_URL": "https://www.gbif.org/occurrence/4875618592",
+      "OBIS": "Cardilia",
+      "OBIS_AphiaID": 489096,
+      "OBIS_URL": "https://obis.org/occurrence/e2b58a59-0b7f-4c15-b539-db7dd6b58449"
+    },
+    {
+      "occurrenceID": "Pola_Mollusca_230",
+      "GBIF": "Dhondtichlamys subinflexus (Dhondt, 1972)",
+      "GBIF_URL": "https://www.gbif.org/occurrence/4875618481",
+      "OBIS": "Dhondtichlamys subinflexa",
+      "OBIS_AphiaID": 1638676,
+      "OBIS_URL": "https://obis.org/occurrence/5a6de636-f775-4468-ba3e-7a5024e6cc48"
+    },
+    {
+      "occurrenceID": "Pola_Mollusca_236",
+      "GBIF": "Drilliola emendata (Monterosato, 1872)",
+      "GBIF_URL": "https://www.gbif.org/occurrence/4875618490",
+      "OBIS": "Drilliola emendata",
+      "OBIS_AphiaID": 139234,
+      "OBIS_URL": "https://obis.org/occurrence/bf9d25bf-e270-4814-b8ea-eeebe72c0f99"
+    },
+    {
+      "occurrenceID": "Pola_Mollusca_243",
+      "GBIF": "Bittium reticulatum (da Costa, 1778)",
+      "GBIF_URL": "https://www.gbif.org/occurrence/4875618516",
+      "OBIS": "Bittiolum alternatum",
+      "OBIS_AphiaID": 160172,
+      "OBIS_URL": "https://obis.org/occurrence/42c8ff08-45d6-4f61-9ec9-559d8fe9925d"
+    },
+    {
+      "occurrenceID": "Pola_Mollusca_250",
+      "GBIF": "Defrancia gracilis (Gabb, 1866)",
+      "GBIF_URL": "https://www.gbif.org/occurrence/4875618431",
+      "OBIS": "Defrancia gracilis",
+      "OBIS_AphiaID": 1720193,
+      "OBIS_URL": "https://obis.org/occurrence/9410a4dc-f334-49df-be8e-f0118d6b533d"
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "groups": 28,
+  "median_depth_difference_m": -13.5,
+  "max_depth_difference_median_m": 6.0,
+  "n_median_positive": 10,
+  "n_median_negative": 18,
+  "n_max_positive": 15,
+  "n_max_negative": 13,
+  "median_pooled_max_extension_m": 6.0,
+  "primary_p_one_sided": 0.8599708628196133,
+  "secondary_max_median_p_one_sided": 0.5575274823043769,
+  "secondary_n_extending_expected_with_fixed_counts": 15.35958485958486,
+  "secondary_n_extending_p_one_sided": 0.6363533746376776,
+  "balanced_subsampling_draws": 100000,
+  "balanced_subsampling_median_of_max_differences_m": -10.5,
+  "balanced_subsampling_central_95_percent_range_m": [
+    -24.0,
+    7.5
+  ],
+  "total_taxon_cruises": 181,
+  "total_station_pairs": 335,
+  "eligible_occurrences": 122,
+  "eligible_marked": 49,
+  "eligible_stations": 44,
+  "all_stations": 55,
+  "fixed_count_configurations": 159243532156800000000,
+  "contributing_by_cruise": {
+    "1890": {
+      "groups": 2,
+      "median_depth_difference_m": -191.25,
+      "max_depth_difference_median_m": -165.0,
+      "n_median_positive": 0,
+      "n_median_negative": 2,
+      "n_max_positive": 1,
+      "n_max_negative": 1,
+      "median_pooled_max_extension_m": 10.0
+    },
+    "1893": {
+      "groups": 7,
+      "median_depth_difference_m": 19.0,
+      "max_depth_difference_median_m": 68,
+      "n_median_positive": 4,
+      "n_median_negative": 3,
+      "n_max_positive": 4,
+      "n_max_negative": 3,
+      "median_pooled_max_extension_m": 68
+    },
+    "1894": {
+      "groups": 19,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 6,
+      "n_median_negative": 13,
+      "n_max_positive": 10,
+      "n_max_negative": 9,
+      "median_pooled_max_extension_m": 6
+    }
+  },
+  "omit_cruise": {
+    "1890": {
+      "groups": 26,
+      "median_depth_difference_m": -12.0,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 16,
+      "n_max_positive": 14,
+      "n_max_negative": 12,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "1893": {
+      "groups": 21,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 6,
+      "n_median_negative": 15,
+      "n_max_positive": 11,
+      "n_max_negative": 10,
+      "median_pooled_max_extension_m": 6
+    },
+    "1894": {
+      "groups": 9,
+      "median_depth_difference_m": -22.5,
+      "max_depth_difference_median_m": 20,
+      "n_median_positive": 4,
+      "n_median_negative": 5,
+      "n_max_positive": 5,
+      "n_max_negative": 4,
+      "median_pooled_max_extension_m": 20
+    }
+  },
+  "omit_station": {
+    "1": {
+      "groups": 28,
+      "median_depth_difference_m": -12.0,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 11,
+      "n_median_negative": 17,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "9": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 10,
+      "n_median_negative": 17,
+      "n_max_positive": 15,
+      "n_max_negative": 12,
+      "median_pooled_max_extension_m": 6
+    },
+    "36": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 10,
+      "n_median_negative": 17,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "37": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": -1.5,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 14,
+      "median_pooled_max_extension_m": 3.0
+    },
+    "194": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 9,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "197": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "199": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 9,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "204": {
+      "groups": 26,
+      "median_depth_difference_m": -12.0,
+      "max_depth_difference_median_m": 7.5,
+      "n_median_positive": 10,
+      "n_median_negative": 16,
+      "n_max_positive": 15,
+      "n_max_negative": 11,
+      "median_pooled_max_extension_m": 7.5
+    },
+    "208": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "209": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "210": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 8,
+      "n_median_negative": 19,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "213": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "214": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 9,
+      "n_median_negative": 19,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "227": {
+      "groups": 25,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 8,
+      "n_median_negative": 17,
+      "n_max_positive": 13,
+      "n_max_negative": 12,
+      "median_pooled_max_extension_m": 6
+    },
+    "229": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "237": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "238": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "239": {
+      "groups": 27,
+      "median_depth_difference_m": -16.0,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 9,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "243": {
+      "groups": 24,
+      "median_depth_difference_m": -18.0,
+      "max_depth_difference_median_m": 7.5,
+      "n_median_positive": 10,
+      "n_median_negative": 14,
+      "n_max_positive": 14,
+      "n_max_negative": 10,
+      "median_pooled_max_extension_m": 7.5
+    },
+    "247": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 9,
+      "n_median_positive": 9,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 9
+    },
+    "251": {
+      "groups": 28,
+      "median_depth_difference_m": -15.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "255": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "259": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 10,
+      "n_median_negative": 17,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "260": {
+      "groups": 28,
+      "median_depth_difference_m": -12.0,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 11,
+      "n_median_negative": 17,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "267": {
+      "groups": 26,
+      "median_depth_difference_m": -17.5,
+      "max_depth_difference_median_m": 0.0,
+      "n_median_positive": 9,
+      "n_median_negative": 17,
+      "n_max_positive": 13,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 4.5
+    },
+    "271": {
+      "groups": 26,
+      "median_depth_difference_m": -15.5,
+      "max_depth_difference_median_m": 7.5,
+      "n_median_positive": 10,
+      "n_median_negative": 16,
+      "n_max_positive": 15,
+      "n_max_negative": 11,
+      "median_pooled_max_extension_m": 7.5
+    },
+    "274": {
+      "groups": 28,
+      "median_depth_difference_m": -15.5,
+      "max_depth_difference_median_m": -1.5,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 14,
+      "median_pooled_max_extension_m": 3.0
+    },
+    "279": {
+      "groups": 28,
+      "median_depth_difference_m": -12.75,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "283": {
+      "groups": 28,
+      "median_depth_difference_m": -15.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "284": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "285": {
+      "groups": 28,
+      "median_depth_difference_m": -13.75,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 11,
+      "n_median_negative": 17,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "292": {
+      "groups": 26,
+      "median_depth_difference_m": -11.25,
+      "max_depth_difference_median_m": 7.5,
+      "n_median_positive": 11,
+      "n_median_negative": 15,
+      "n_max_positive": 15,
+      "n_max_negative": 11,
+      "median_pooled_max_extension_m": 7.5
+    },
+    "293": {
+      "groups": 27,
+      "median_depth_difference_m": -16,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 9,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "298": {
+      "groups": 25,
+      "median_depth_difference_m": -10.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 10,
+      "n_median_negative": 15,
+      "n_max_positive": 14,
+      "n_max_negative": 11,
+      "median_pooled_max_extension_m": 6
+    },
+    "301": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "315": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "316": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 9,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "318": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": -1.5,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 14,
+      "median_pooled_max_extension_m": 3.0
+    },
+    "365": {
+      "groups": 27,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 9,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6
+    },
+    "378": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "379": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    },
+    "385": {
+      "groups": 27,
+      "median_depth_difference_m": -10.5,
+      "max_depth_difference_median_m": 6,
+      "n_median_positive": 11,
+      "n_median_negative": 16,
+      "n_max_positive": 15,
+      "n_max_negative": 12,
+      "median_pooled_max_extension_m": 6
+    },
+    "389": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": -1.5,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 14,
+      "n_max_negative": 14,
+      "median_pooled_max_extension_m": 3.0
+    },
+    "399": {
+      "groups": 28,
+      "median_depth_difference_m": -13.5,
+      "max_depth_difference_median_m": 6.0,
+      "n_median_positive": 10,
+      "n_median_negative": 18,
+      "n_max_positive": 15,
+      "n_max_negative": 13,
+      "median_pooled_max_extension_m": 6.0
+    }
+  },
+  "using_account_63_condition_at_292": {
+    "groups": 28,
+    "median_depth_difference_m": -12.0,
+    "max_depth_difference_median_m": 7.5,
+    "n_median_positive": 11,
+    "n_median_negative": 17,
+    "n_max_positive": 16,
+    "n_max_negative": 12,
+    "median_pooled_max_extension_m": 7.5
+  },
+  "omit_adriatic_nassa_pooled_prose": {
+    "groups": 27,
+    "median_depth_difference_m": -13.5,
+    "max_depth_difference_median_m": 6,
+    "n_median_positive": 9,
+    "n_median_negative": 18,
+    "n_max_positive": 14,
+    "n_max_negative": 13,
+    "median_pooled_max_extension_m": 6
+  },
+  "explicit_shell_material_examples": {
+    "1893 Lyonsia.aegeensis": [
+      199,
+      213,
+      237
+    ],
+    "1894 Pecten.bruei": [
+      298,
+      385
+    ]
+  },
+  "ledger": [
+    {
+      "year": 1890,
+      "historical_taxon": "Arca.scabra",
+      "marked_n": 1,
+      "unmarked_n": 2,
+      "median_difference_m": -22.5,
+      "maximum_difference_m": 20,
+      "occurrences": [
+        {
+          "station": 1,
+          "depth": 615,
+          "marked": false,
+          "page": 4
+        },
+        {
+          "station": 36,
+          "depth": 680,
+          "marked": true,
+          "page": 5
+        },
+        {
+          "station": 37,
+          "depth": 700,
+          "marked": false,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "year": 1890,
+      "historical_taxon": "Pecten.hoskynsi",
+      "marked_n": 1,
+      "unmarked_n": 2,
+      "median_difference_m": -360.0,
+      "maximum_difference_m": -350,
+      "occurrences": [
+        {
+          "station": 9,
+          "depth": 1050,
+          "marked": true,
+          "page": 4
+        },
+        {
+          "station": 36,
+          "depth": 680,
+          "marked": false,
+          "page": 5
+        },
+        {
+          "station": 37,
+          "depth": 700,
+          "marked": false,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "year": 1893,
+      "historical_taxon": "Aporrhais.serreseanus",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": -716,
+      "maximum_difference_m": -716,
+      "occurrences": [
+        {
+          "station": 204,
+          "depth": 808,
+          "marked": true,
+          "page": 7
+        },
+        {
+          "station": 227,
+          "depth": 92,
+          "marked": false,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "year": 1893,
+      "historical_taxon": "Arca.scabra",
+      "marked_n": 1,
+      "unmarked_n": 2,
+      "median_difference_m": -205.5,
+      "maximum_difference_m": -200,
+      "occurrences": [
+        {
+          "station": 197,
+          "depth": 608,
+          "marked": false,
+          "page": 6
+        },
+        {
+          "station": 204,
+          "depth": 808,
+          "marked": true,
+          "page": 7
+        },
+        {
+          "station": 213,
+          "depth": 597,
+          "marked": false,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "year": 1893,
+      "historical_taxon": "Dentalium.agile",
+      "marked_n": 2,
+      "unmarked_n": 2,
+      "median_difference_m": 101.5,
+      "maximum_difference_m": 267,
+      "occurrences": [
+        {
+          "station": 197,
+          "depth": 608,
+          "marked": true,
+          "page": 6
+        },
+        {
+          "station": 199,
+          "depth": 875,
+          "marked": false,
+          "page": 6
+        },
+        {
+          "station": 213,
+          "depth": 597,
+          "marked": true,
+          "page": 7
+        },
+        {
+          "station": 214,
+          "depth": 533,
+          "marked": false,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "year": 1893,
+      "historical_taxon": "Lyonsia.aegeensis",
+      "marked_n": 1,
+      "unmarked_n": 2,
+      "median_difference_m": -282.5,
+      "maximum_difference_m": -278,
+      "occurrences": [
+        {
+          "station": 199,
+          "depth": 875,
+          "marked": true,
+          "page": 6
+        },
+        {
+          "station": 213,
+          "depth": 597,
+          "marked": false,
+          "page": 7
+        },
+        {
+          "station": 237,
+          "depth": 588,
+          "marked": false,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "year": 1893,
+      "historical_taxon": "Nucula.sulcata",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": 195,
+      "maximum_difference_m": 195,
+      "occurrences": [
+        {
+          "station": 210,
+          "depth": 287,
+          "marked": false,
+          "page": 7
+        },
+        {
+          "station": 227,
+          "depth": 92,
+          "marked": true,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "year": 1893,
+      "historical_taxon": "Pecten.opercularis",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": 68,
+      "maximum_difference_m": 68,
+      "occurrences": [
+        {
+          "station": 194,
+          "depth": 160,
+          "marked": false,
+          "page": 6
+        },
+        {
+          "station": 227,
+          "depth": 92,
+          "marked": true,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "year": 1893,
+      "historical_taxon": "Syndosmya.longicallis",
+      "marked_n": 4,
+      "unmarked_n": 6,
+      "median_difference_m": 19.0,
+      "maximum_difference_m": 267,
+      "occurrences": [
+        {
+          "station": 197,
+          "depth": 608,
+          "marked": true,
+          "page": 6
+        },
+        {
+          "station": 199,
+          "depth": 875,
+          "marked": false,
+          "page": 6
+        },
+        {
+          "station": 204,
+          "depth": 808,
+          "marked": false,
+          "page": 7
+        },
+        {
+          "station": 208,
+          "depth": 414,
+          "marked": false,
+          "page": 7
+        },
+        {
+          "station": 209,
+          "depth": 444,
+          "marked": false,
+          "page": 7
+        },
+        {
+          "station": 210,
+          "depth": 287,
+          "marked": true,
+          "page": 7
+        },
+        {
+          "station": 213,
+          "depth": 597,
+          "marked": true,
+          "page": 7
+        },
+        {
+          "station": 214,
+          "depth": 533,
+          "marked": true,
+          "page": 7
+        },
+        {
+          "station": 229,
+          "depth": 580,
+          "marked": false,
+          "page": 8
+        },
+        {
+          "station": 237,
+          "depth": 588,
+          "marked": false,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Anomia.ephippium",
+      "marked_n": 2,
+      "unmarked_n": 1,
+      "median_difference_m": -17.5,
+      "maximum_difference_m": -68,
+      "occurrences": [
+        {
+          "station": 239,
+          "depth": 70,
+          "marked": true,
+          "page": 21
+        },
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Aporrhais.pes-pelecani",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": 382,
+      "maximum_difference_m": 382,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": true,
+          "page": 21
+        },
+        {
+          "station": 298,
+          "depth": 485,
+          "marked": false,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Arca.lactea",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": -59,
+      "maximum_difference_m": -59,
+      "occurrences": [
+        {
+          "station": 271,
+          "depth": 112,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Calyptraea.chinensis",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": 101,
+      "maximum_difference_m": 101,
+      "occurrences": [
+        {
+          "station": 239,
+          "depth": 70,
+          "marked": true,
+          "page": 21
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": false,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Cardita.aculeata",
+      "marked_n": 4,
+      "unmarked_n": 2,
+      "median_difference_m": -10.5,
+      "maximum_difference_m": -16,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 251,
+          "depth": 129,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 271,
+          "depth": 112,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 283,
+          "depth": 102,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 285,
+          "depth": 133,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Coralliophila.lamellosa",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": -9,
+      "maximum_difference_m": -9,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 21
+        },
+        {
+          "station": 271,
+          "depth": 112,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Corbula.gibba",
+      "marked_n": 2,
+      "unmarked_n": 1,
+      "median_difference_m": 10.0,
+      "maximum_difference_m": 6,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 247,
+          "depth": 111,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Dentalium.agile",
+      "marked_n": 2,
+      "unmarked_n": 5,
+      "median_difference_m": -114.0,
+      "maximum_difference_m": 9,
+      "occurrences": [
+        {
+          "station": 298,
+          "depth": 485,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 315,
+          "depth": 840,
+          "marked": false,
+          "page": 24
+        },
+        {
+          "station": 318,
+          "depth": 932,
+          "marked": true,
+          "page": 24
+        },
+        {
+          "station": 378,
+          "depth": 950,
+          "marked": false,
+          "page": 24
+        },
+        {
+          "station": 379,
+          "depth": 1138,
+          "marked": false,
+          "page": 24
+        },
+        {
+          "station": 385,
+          "depth": 1196,
+          "marked": true,
+          "page": 24
+        },
+        {
+          "station": 389,
+          "depth": 1205,
+          "marked": false,
+          "page": 24
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Fusus.rostratus",
+      "marked_n": 1,
+      "unmarked_n": 12,
+      "median_difference_m": -44.0,
+      "maximum_difference_m": 311,
+      "occurrences": [
+        {
+          "station": 238,
+          "depth": 98,
+          "marked": false,
+          "page": 21
+        },
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 21
+        },
+        {
+          "station": 247,
+          "depth": 111,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 251,
+          "depth": 129,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 255,
+          "depth": 176,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 259,
+          "depth": 174,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 260,
+          "depth": 128,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 274,
+          "depth": 191,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 293,
+          "depth": 131,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 298,
+          "depth": 485,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 399,
+          "depth": 218,
+          "marked": false,
+          "page": 24
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Nassa.limata",
+      "marked_n": 1,
+      "unmarked_n": 8,
+      "median_difference_m": 21.0,
+      "maximum_difference_m": 1085,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 21
+        },
+        {
+          "station": 251,
+          "depth": 129,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 285,
+          "depth": 133,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 293,
+          "depth": 131,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 298,
+          "depth": 485,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 301,
+          "depth": 1216,
+          "marked": false,
+          "page": 24
+        },
+        {
+          "station": 399,
+          "depth": 218,
+          "marked": false,
+          "page": 24
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Natica.fusca",
+      "marked_n": 1,
+      "unmarked_n": 4,
+      "median_difference_m": -335.0,
+      "maximum_difference_m": -294,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 21
+        },
+        {
+          "station": 251,
+          "depth": 129,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 274,
+          "depth": 191,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 298,
+          "depth": 485,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Neaera.cuspidata",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": 6,
+      "maximum_difference_m": 6,
+      "occurrences": [
+        {
+          "station": 247,
+          "depth": 111,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Nucula.sulcata",
+      "marked_n": 4,
+      "unmarked_n": 3,
+      "median_difference_m": -13.5,
+      "maximum_difference_m": 20,
+      "occurrences": [
+        {
+          "station": 239,
+          "depth": 70,
+          "marked": true,
+          "page": 21
+        },
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 251,
+          "depth": 129,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 274,
+          "depth": 191,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 279,
+          "depth": 132,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Pecten.bruei",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": -711,
+      "maximum_difference_m": -711,
+      "occurrences": [
+        {
+          "station": 298,
+          "depth": 485,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 385,
+          "depth": 1196,
+          "marked": true,
+          "page": 24
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Pecten.opercularis",
+      "marked_n": 3,
+      "unmarked_n": 2,
+      "median_difference_m": -13.5,
+      "maximum_difference_m": -16,
+      "occurrences": [
+        {
+          "station": 239,
+          "depth": 70,
+          "marked": true,
+          "page": 21
+        },
+        {
+          "station": 260,
+          "depth": 128,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 271,
+          "depth": 112,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 285,
+          "depth": 133,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Scaphander.lignarius",
+      "marked_n": 4,
+      "unmarked_n": 1,
+      "median_difference_m": -47.0,
+      "maximum_difference_m": -71,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 251,
+          "depth": 129,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 259,
+          "depth": 174,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 260,
+          "depth": 128,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": true,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Syndosmya.longicallis",
+      "marked_n": 2,
+      "unmarked_n": 4,
+      "median_difference_m": -154.5,
+      "maximum_difference_m": 447,
+      "occurrences": [
+        {
+          "station": 247,
+          "depth": 111,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 274,
+          "depth": 191,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 279,
+          "depth": 132,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 298,
+          "depth": 485,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 318,
+          "depth": 932,
+          "marked": false,
+          "page": 24
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Venus.ovata",
+      "marked_n": 3,
+      "unmarked_n": 4,
+      "median_difference_m": -10.0,
+      "maximum_difference_m": -40,
+      "occurrences": [
+        {
+          "station": 243,
+          "depth": 103,
+          "marked": true,
+          "page": 22
+        },
+        {
+          "station": 251,
+          "depth": 129,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 267,
+          "depth": 117,
+          "marked": false,
+          "page": 22
+        },
+        {
+          "station": 284,
+          "depth": 94,
+          "marked": false,
+          "page": 23
+        },
+        {
+          "station": 285,
+          "depth": 133,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 292,
+          "depth": 171,
+          "marked": true,
+          "page": 23
+        },
+        {
+          "station": 293,
+          "depth": 131,
+          "marked": false,
+          "page": 23
+        }
+      ]
+    },
+    {
+      "year": 1894,
+      "historical_taxon": "Xylophaga.dorsalis",
+      "marked_n": 1,
+      "unmarked_n": 1,
+      "median_difference_m": 16,
+      "maximum_difference_m": 16,
+      "occurrences": [
+        {
+          "station": 316,
+          "depth": 760,
+          "marked": true,
+          "page": 24
+        },
+        {
+          "station": 365,
+          "depth": 776,
+          "marked": false,
+          "page": 24
+        }
+      ]
+    }
+  ]
+}

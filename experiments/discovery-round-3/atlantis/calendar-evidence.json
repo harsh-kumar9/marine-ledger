@@ -1,0 +1,8468 @@
+{
+  "rows": 34733,
+  "dated": 33436,
+  "undated": 1297,
+  "event_month_day": {
+    "07-02": 33436
+  },
+  "exact_midyear": {
+    "ordinary": 30086,
+    "leap": 3350
+  },
+  "original_month_or_day_nonblank": 0,
+  "original_year_matches": 33128,
+  "original_year_blank": 308,
+  "distinct_names_with_dates": 4305,
+  "reissue_rows": 3554,
+  "unique_legacy_mollusc_lots": 5671,
+  "unique_reissue_mollusc_lots": 3527,
+  "unique_lots_in_both": 2650,
+  "excluded": {
+    "binomial": 629,
+    "year_or_missing_legacy_date": 613,
+    "date_precision": 2
+  },
+  "comparable": 1406,
+  "matches": [
+    {
+      "lot": 33,
+      "legacy": "1966-07-02",
+      "reissue": "1966-06-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 34,
+      "legacy": "1966-07-02",
+      "reissue": "1966-02-28",
+      "distance_km": 0.00062
+    },
+    {
+      "lot": 35,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 36,
+      "legacy": "1964-07-02",
+      "reissue": "1964-09-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 37,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-10",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 38,
+      "legacy": "1965-07-02",
+      "reissue": "1965-05-30",
+      "distance_km": 0.00021
+    },
+    {
+      "lot": 39,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 40,
+      "legacy": "1969-07-02",
+      "reissue": "1969-10-30",
+      "distance_km": 0.0569
+    },
+    {
+      "lot": 42,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 44,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-22",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 45,
+      "legacy": "1993-07-02",
+      "reissue": "1993-12-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 46,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-18",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 49,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 50,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-05",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 54,
+      "legacy": "1965-07-02",
+      "reissue": "1965-08-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 55,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 57,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 59,
+      "legacy": "1969-07-02",
+      "reissue": "1969-10-30",
+      "distance_km": 0.0569
+    },
+    {
+      "lot": 61,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-09",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 62,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 63,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 64,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-28",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 65,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-12",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 68,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-03",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 69,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 70,
+      "legacy": "1980-07-02",
+      "reissue": "1980-11-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 71,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 72,
+      "legacy": "1965-07-02",
+      "reissue": "1965-08-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 73,
+      "legacy": "1964-07-02",
+      "reissue": "1964-09-30",
+      "distance_km": 0.0569
+    },
+    {
+      "lot": 74,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 75,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 76,
+      "legacy": "1965-07-02",
+      "reissue": "1965-08-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 78,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 80,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-18",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 81,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-14",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 82,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 83,
+      "legacy": "1965-07-02",
+      "reissue": "1965-08-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 88,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-18",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 90,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 91,
+      "legacy": "1976-07-02",
+      "reissue": "1976-06-30",
+      "distance_km": 0.00021
+    },
+    {
+      "lot": 92,
+      "legacy": "1975-07-02",
+      "reissue": "1975-12-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 93,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-28",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 97,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 98,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-12",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 99,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-12",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 100,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 104,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-28",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 105,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 107,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-28",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 108,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-16",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 111,
+      "legacy": "1976-07-02",
+      "reissue": "1976-07-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 112,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 113,
+      "legacy": "1976-07-02",
+      "reissue": "1976-04-17",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 116,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-14",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 119,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 120,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-10",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 121,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 122,
+      "legacy": "1976-07-02",
+      "reissue": "1976-08-21",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 124,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-12",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 126,
+      "legacy": "1993-07-02",
+      "reissue": "1993-12-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 127,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 128,
+      "legacy": "1976-07-02",
+      "reissue": "1976-04-17",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 129,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 131,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-23",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 132,
+      "legacy": "1966-07-02",
+      "reissue": "1966-03-10",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 133,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-22",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 136,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-23",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 139,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 142,
+      "legacy": "1964-07-02",
+      "reissue": "1964-09-27",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 143,
+      "legacy": "1964-07-02",
+      "reissue": "1964-10-30",
+      "distance_km": 0.00034
+    },
+    {
+      "lot": 144,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 146,
+      "legacy": "1966-07-02",
+      "reissue": "1966-05-29",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 148,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 150,
+      "legacy": "1966-07-02",
+      "reissue": "1966-02-28",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 152,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-10",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 153,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-09",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 154,
+      "legacy": "1964-07-02",
+      "reissue": "1964-09-12",
+      "distance_km": 0.0569
+    },
+    {
+      "lot": 156,
+      "legacy": "1964-07-02",
+      "reissue": "1964-09-07",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 157,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 159,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-09",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 160,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 163,
+      "legacy": "1968-07-02",
+      "reissue": "1968-05-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 165,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-16",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 166,
+      "legacy": "1964-07-02",
+      "reissue": "1964-05-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 170,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 171,
+      "legacy": "1969-07-02",
+      "reissue": "1969-10-30",
+      "distance_km": 0.0569
+    },
+    {
+      "lot": 173,
+      "legacy": "1965-07-02",
+      "reissue": "1965-12-06",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 175,
+      "legacy": "1970-07-02",
+      "reissue": "1970-05-30",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 176,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-18",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 177,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-09",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 178,
+      "legacy": "1964-07-02",
+      "reissue": "1964-10-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 180,
+      "legacy": "1965-07-02",
+      "reissue": "1965-12-06",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 181,
+      "legacy": "1964-07-02",
+      "reissue": "1964-05-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 182,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-12",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 183,
+      "legacy": "1967-07-02",
+      "reissue": "1967-09-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 185,
+      "legacy": "1967-07-02",
+      "reissue": "1967-01-01",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 186,
+      "legacy": "1964-07-02",
+      "reissue": "1964-12-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 187,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-07",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 188,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 190,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-25",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 191,
+      "legacy": "1963-07-02",
+      "reissue": "1963-11-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 193,
+      "legacy": "1974-07-02",
+      "reissue": "1974-06-02",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 194,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 195,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 197,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-19",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 198,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 201,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 203,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 204,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 205,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 206,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 207,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 208,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 210,
+      "legacy": "1991-07-02",
+      "reissue": "1991-04-14",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 211,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 213,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 214,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 215,
+      "legacy": "1966-07-02",
+      "reissue": "1966-06-29",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 217,
+      "legacy": "1965-07-02",
+      "reissue": "1965-12-06",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 218,
+      "legacy": "1965-07-02",
+      "reissue": "1965-01-01",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 219,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-14",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 220,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 221,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 222,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 224,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 225,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 226,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 227,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 228,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 229,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 230,
+      "legacy": "1966-07-02",
+      "reissue": "1966-02-28",
+      "distance_km": 0.00062
+    },
+    {
+      "lot": 231,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-29",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 232,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 233,
+      "legacy": "1965-07-02",
+      "reissue": "1965-11-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 234,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 235,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 236,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 237,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 239,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-25",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 240,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-22",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 243,
+      "legacy": "1974-07-02",
+      "reissue": "1974-03-26",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 244,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-12",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 247,
+      "legacy": "1976-07-02",
+      "reissue": "1976-06-30",
+      "distance_km": 0.00021
+    },
+    {
+      "lot": 250,
+      "legacy": "1976-07-02",
+      "reissue": "1976-01-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 253,
+      "legacy": "1973-07-02",
+      "reissue": "1973-04-17",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 254,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 255,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 256,
+      "legacy": "1976-07-02",
+      "reissue": "1976-04-10",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 259,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 260,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 261,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 263,
+      "legacy": "1976-07-02",
+      "reissue": "1976-01-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 264,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-12",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 265,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 266,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 267,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-18",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 268,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-23",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 269,
+      "legacy": "1967-07-02",
+      "reissue": "1967-01-01",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 270,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 271,
+      "legacy": "1964-07-02",
+      "reissue": "1964-09-07",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 272,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-23",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 274,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-25",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 276,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-23",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 277,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-25",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 278,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-09",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 279,
+      "legacy": "1964-07-02",
+      "reissue": "1964-09-20",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 281,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 282,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 284,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-25",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 285,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-18",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 286,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-23",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 288,
+      "legacy": "1964-07-02",
+      "reissue": "1964-10-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 289,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 290,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 291,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 293,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 294,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-22",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 295,
+      "legacy": "1976-07-02",
+      "reissue": "1976-02-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 297,
+      "legacy": "1976-07-02",
+      "reissue": "1976-06-30",
+      "distance_km": 0.00021
+    },
+    {
+      "lot": 299,
+      "legacy": "1976-07-02",
+      "reissue": "1976-05-17",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 300,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 302,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 304,
+      "legacy": "1975-07-02",
+      "reissue": "1975-01-17",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 305,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 309,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-12",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 310,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-10",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 311,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-28",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 312,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-15",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 313,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-28",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 314,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-14",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 315,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-15",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 316,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 317,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 318,
+      "legacy": "1976-07-02",
+      "reissue": "1976-01-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 319,
+      "legacy": "1976-07-02",
+      "reissue": "1976-03-14",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 320,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 321,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 322,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-10",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 323,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 324,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 325,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 326,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 327,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 328,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 329,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 330,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 331,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 332,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 335,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 336,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 337,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 338,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 339,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 340,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-12",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 341,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 342,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 343,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 346,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 347,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 348,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 350,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 352,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 354,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 355,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 356,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 357,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 358,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 359,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 361,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 362,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 363,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 364,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 366,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 367,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 371,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 375,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 376,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 377,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 378,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 379,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 381,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 382,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 384,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 385,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 388,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 389,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 390,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 392,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 394,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-06",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 395,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 396,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 397,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 398,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 399,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 400,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 401,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 6e-05
+    },
+    {
+      "lot": 402,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 403,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 405,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 407,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 410,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 412,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 416,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 6e-05
+    },
+    {
+      "lot": 417,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 418,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-10",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 419,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 420,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 423,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-28",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 425,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 426,
+      "legacy": "1980-07-02",
+      "reissue": "1980-10-31",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 428,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-05",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 429,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 430,
+      "legacy": "1980-07-02",
+      "reissue": "1980-10-02",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 432,
+      "legacy": "1980-07-02",
+      "reissue": "1980-10-31",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 433,
+      "legacy": "1980-07-02",
+      "reissue": "1980-10-31",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 435,
+      "legacy": "1980-07-02",
+      "reissue": "1980-08-30",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 437,
+      "legacy": "1980-07-02",
+      "reissue": "1980-10-12",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 439,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 440,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 441,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-08",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 442,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 443,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 445,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 448,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 449,
+      "legacy": "1980-07-02",
+      "reissue": "1980-01-20",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 450,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 451,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-22",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 452,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-01",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 455,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-25",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 456,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-08",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 457,
+      "legacy": "1980-07-02",
+      "reissue": "1980-11-25",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 460,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-24",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 461,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 463,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-22",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 464,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-01",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 465,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 466,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-14",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 467,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 470,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 472,
+      "legacy": "1980-07-02",
+      "reissue": "1980-10-18",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 474,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 476,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 480,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 481,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 482,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 486,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-19",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 488,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 490,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 491,
+      "legacy": "1980-07-02",
+      "reissue": "1980-10-25",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 497,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 499,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-25",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 500,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 503,
+      "legacy": "1982-07-02",
+      "reissue": "1982-11-04",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 505,
+      "legacy": "1982-07-02",
+      "reissue": "1982-11-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 506,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 507,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 508,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 511,
+      "legacy": "1983-07-02",
+      "reissue": "1983-07-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 512,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-19",
+      "distance_km": 0.0569
+    },
+    {
+      "lot": 514,
+      "legacy": "1983-07-02",
+      "reissue": "1983-07-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 515,
+      "legacy": "1983-07-02",
+      "reissue": "1983-01-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 517,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 519,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 520,
+      "legacy": "1978-07-02",
+      "reissue": "1978-05-01",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 521,
+      "legacy": "1983-07-02",
+      "reissue": "1983-08-09",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 522,
+      "legacy": "1983-07-02",
+      "reissue": "1983-07-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 523,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 1e-05
+    },
+    {
+      "lot": 525,
+      "legacy": "1976-07-02",
+      "reissue": "1976-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 526,
+      "legacy": "1970-07-02",
+      "reissue": "1970-11-21",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 527,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 528,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 529,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 530,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 532,
+      "legacy": "1983-07-02",
+      "reissue": "1983-08-10",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 534,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-09",
+      "distance_km": 6e-05
+    },
+    {
+      "lot": 540,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 541,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 543,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-18",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 544,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 545,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 548,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 564,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-17",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 566,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-02",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 567,
+      "legacy": "1983-07-02",
+      "reissue": "1983-02-28",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 568,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 569,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-03",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 570,
+      "legacy": "1988-07-02",
+      "reissue": "1988-08-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 571,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 574,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 575,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-18",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 576,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 577,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 578,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 582,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 583,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 584,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-09",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 585,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 0.0569
+    },
+    {
+      "lot": 589,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 592,
+      "legacy": "1965-07-02",
+      "reissue": "1965-08-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 594,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 595,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 596,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 598,
+      "legacy": "1980-07-02",
+      "reissue": "1980-07-04",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 599,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-26",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 601,
+      "legacy": "1977-07-02",
+      "reissue": "1977-08-03",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 602,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 604,
+      "legacy": "1980-07-02",
+      "reissue": "1980-07-26",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 605,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 606,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 608,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-02",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 609,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-02",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 610,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 612,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 613,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 614,
+      "legacy": "1989-07-02",
+      "reissue": "1989-04-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 615,
+      "legacy": "1989-07-02",
+      "reissue": "1989-04-30",
+      "distance_km": 1e-05
+    },
+    {
+      "lot": 616,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 617,
+      "legacy": "1988-07-02",
+      "reissue": "1988-05-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 618,
+      "legacy": "1983-07-02",
+      "reissue": "1983-06-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 619,
+      "legacy": "1989-07-02",
+      "reissue": "1989-04-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 620,
+      "legacy": "1989-07-02",
+      "reissue": "1989-05-20",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 623,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 624,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 625,
+      "legacy": "1970-07-02",
+      "reissue": "1970-12-30",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 628,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 629,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 632,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 633,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 635,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 637,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-19",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 638,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-19",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 639,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 641,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 642,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 644,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 647,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 649,
+      "legacy": "1976-07-02",
+      "reissue": "1976-11-10",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 650,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 651,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 652,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 653,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 654,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 655,
+      "legacy": "1983-07-02",
+      "reissue": "1983-02-28",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 656,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 658,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 659,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 662,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 663,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 664,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 665,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 666,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 667,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-21",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 668,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 669,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 670,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 672,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 673,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 674,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 676,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 677,
+      "legacy": "1989-07-02",
+      "reissue": "1989-02-28",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 678,
+      "legacy": "1989-07-02",
+      "reissue": "1989-05-30",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 679,
+      "legacy": "1989-07-02",
+      "reissue": "1989-07-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 680,
+      "legacy": "1987-07-02",
+      "reissue": "1987-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 684,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 685,
+      "legacy": "1964-07-02",
+      "reissue": "1964-10-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 688,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 689,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 690,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 691,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 697,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 698,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 701,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 702,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 704,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 705,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 706,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 707,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 708,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 709,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 710,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 711,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 712,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 713,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-26",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 714,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 715,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 716,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 717,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-02",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 718,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-02",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 719,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 720,
+      "legacy": "1975-07-02",
+      "reissue": "1975-02-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 723,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 724,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 725,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 726,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 727,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 728,
+      "legacy": "1968-07-02",
+      "reissue": "1968-05-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 729,
+      "legacy": "1968-07-02",
+      "reissue": "1968-03-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 731,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 732,
+      "legacy": "1965-07-02",
+      "reissue": "1965-08-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 734,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 736,
+      "legacy": "1964-07-02",
+      "reissue": "1964-08-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 739,
+      "legacy": "1967-07-02",
+      "reissue": "1967-05-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 740,
+      "legacy": "1971-07-02",
+      "reissue": "1971-12-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 743,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 744,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 745,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-07",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 746,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-13",
+      "distance_km": 6e-05
+    },
+    {
+      "lot": 747,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 750,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-15",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 752,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 753,
+      "legacy": "1983-07-02",
+      "reissue": "1983-12-30",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 754,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 755,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 756,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 757,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-14",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 759,
+      "legacy": "1966-07-02",
+      "reissue": "1966-03-11",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 760,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 761,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 762,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 763,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 769,
+      "legacy": "1989-07-02",
+      "reissue": "1989-07-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 770,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-26",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 771,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 772,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 773,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 775,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 776,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 777,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 780,
+      "legacy": "1980-07-02",
+      "reissue": "1980-05-08",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 781,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 782,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 784,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 789,
+      "legacy": "1978-07-02",
+      "reissue": "1978-01-01",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 791,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 792,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 798,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 800,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 801,
+      "legacy": "1980-07-02",
+      "reissue": "1980-06-26",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 806,
+      "legacy": "1980-07-02",
+      "reissue": "1980-03-19",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 809,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-14",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 810,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 813,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-14",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 815,
+      "legacy": "1980-07-02",
+      "reissue": "1980-04-01",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 816,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-18",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 817,
+      "legacy": "1964-07-02",
+      "reissue": "1964-07-09",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 818,
+      "legacy": "1980-07-02",
+      "reissue": "1980-07-04",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 819,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 820,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-19",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 821,
+      "legacy": "1964-07-02",
+      "reissue": "1964-06-19",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 826,
+      "legacy": "1978-07-02",
+      "reissue": "1978-01-15",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 827,
+      "legacy": "1978-07-02",
+      "reissue": "1978-04-15",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 828,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 829,
+      "legacy": "1977-07-02",
+      "reissue": "1977-12-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 830,
+      "legacy": "1978-07-02",
+      "reissue": "1978-10-01",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 831,
+      "legacy": "1978-07-02",
+      "reissue": "1978-04-01",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 832,
+      "legacy": "1978-07-02",
+      "reissue": "1978-01-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 833,
+      "legacy": "1975-07-02",
+      "reissue": "1975-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 834,
+      "legacy": "1978-07-02",
+      "reissue": "1978-01-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 835,
+      "legacy": "1977-07-02",
+      "reissue": "1977-01-04",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 836,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 837,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 838,
+      "legacy": "1978-07-02",
+      "reissue": "1978-02-28",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 839,
+      "legacy": "1977-07-02",
+      "reissue": "1977-01-04",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 840,
+      "legacy": "1977-07-02",
+      "reissue": "1977-01-04",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 841,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 842,
+      "legacy": "1977-07-02",
+      "reissue": "1977-11-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 843,
+      "legacy": "1977-07-02",
+      "reissue": "1977-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 844,
+      "legacy": "1978-07-02",
+      "reissue": "1978-05-30",
+      "distance_km": 0.00015
+    },
+    {
+      "lot": 846,
+      "legacy": "1978-07-02",
+      "reissue": "1978-01-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 847,
+      "legacy": "1978-07-02",
+      "reissue": "1978-05-01",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 848,
+      "legacy": "1977-07-02",
+      "reissue": "1977-12-01",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 849,
+      "legacy": "1965-07-02",
+      "reissue": "1965-07-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 850,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 856,
+      "legacy": "1965-07-02",
+      "reissue": "1965-06-24",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 857,
+      "legacy": "1967-07-02",
+      "reissue": "1967-12-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 860,
+      "legacy": "1974-07-02",
+      "reissue": "1974-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 861,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 862,
+      "legacy": "1979-07-02",
+      "reissue": "1979-07-05",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 864,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 867,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 868,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.05296
+    },
+    {
+      "lot": 869,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 870,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 871,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 874,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 875,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 876,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 877,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 878,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 879,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 882,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 883,
+      "legacy": "1988-07-02",
+      "reissue": "1988-10-24",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 885,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 886,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 887,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 888,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 889,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 890,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 893,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 895,
+      "legacy": "1984-07-02",
+      "reissue": "1984-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 896,
+      "legacy": "1986-07-02",
+      "reissue": "1986-03-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 897,
+      "legacy": "1985-07-02",
+      "reissue": "1985-12-06",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 898,
+      "legacy": "1985-07-02",
+      "reissue": "1985-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 899,
+      "legacy": "1985-07-02",
+      "reissue": "1985-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 900,
+      "legacy": "1985-07-02",
+      "reissue": "1985-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 901,
+      "legacy": "1985-07-02",
+      "reissue": "1985-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 902,
+      "legacy": "1985-07-02",
+      "reissue": "1985-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 903,
+      "legacy": "1985-07-02",
+      "reissue": "1985-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 904,
+      "legacy": "1985-07-02",
+      "reissue": "1985-06-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 905,
+      "legacy": "1986-07-02",
+      "reissue": "1986-10-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 906,
+      "legacy": "1986-07-02",
+      "reissue": "1986-01-18",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 907,
+      "legacy": "1986-07-02",
+      "reissue": "1986-09-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 908,
+      "legacy": "1987-07-02",
+      "reissue": "1987-09-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 919,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 921,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 922,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 923,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 924,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 925,
+      "legacy": "1983-07-02",
+      "reissue": "1983-01-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 926,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 927,
+      "legacy": "1988-07-02",
+      "reissue": "1988-11-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 929,
+      "legacy": "1983-07-02",
+      "reissue": "1983-02-28",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 930,
+      "legacy": "1983-07-02",
+      "reissue": "1983-04-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 932,
+      "legacy": "1982-07-02",
+      "reissue": "1982-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 933,
+      "legacy": "1985-07-02",
+      "reissue": "1985-11-30",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 934,
+      "legacy": "1982-07-02",
+      "reissue": "1982-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 935,
+      "legacy": "1983-07-02",
+      "reissue": "1983-03-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 936,
+      "legacy": "1983-07-02",
+      "reissue": "1983-02-28",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 937,
+      "legacy": "1982-07-02",
+      "reissue": "1982-11-30",
+      "distance_km": 1e-05
+    },
+    {
+      "lot": 938,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 939,
+      "legacy": "1989-07-02",
+      "reissue": "1989-12-02",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 941,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 942,
+      "legacy": "1989-07-02",
+      "reissue": "1989-01-30",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 943,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 944,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 946,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-13",
+      "distance_km": 0.00021
+    },
+    {
+      "lot": 947,
+      "legacy": "1989-07-02",
+      "reissue": "1989-08-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 948,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 949,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 950,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 953,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 954,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 955,
+      "legacy": "1989-07-02",
+      "reissue": "1989-12-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 956,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 957,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 960,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 962,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 963,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 964,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 965,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 966,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 968,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 969,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 972,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 973,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 974,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 975,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 980,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 982,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 983,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 985,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 986,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 988,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 990,
+      "legacy": "1989-07-02",
+      "reissue": "1989-12-30",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 992,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 993,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 994,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 995,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 997,
+      "legacy": "1989-07-02",
+      "reissue": "1989-07-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 998,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 999,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1000,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 1001,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 1005,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 1007,
+      "legacy": "1989-07-02",
+      "reissue": "1989-03-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1008,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1009,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1011,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1013,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1014,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1016,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1017,
+      "legacy": "1989-07-02",
+      "reissue": "1989-03-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1018,
+      "legacy": "1989-07-02",
+      "reissue": "1989-03-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1020,
+      "legacy": "1989-07-02",
+      "reissue": "1989-03-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1021,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1022,
+      "legacy": "1989-07-02",
+      "reissue": "1989-03-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1023,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1025,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1026,
+      "legacy": "1989-07-02",
+      "reissue": "1989-03-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1027,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1029,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1030,
+      "legacy": "1989-07-02",
+      "reissue": "1989-03-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1033,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1037,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1038,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1040,
+      "legacy": "1989-07-02",
+      "reissue": "1989-09-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1041,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1042,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1046,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1047,
+      "legacy": "1988-07-02",
+      "reissue": "1988-12-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1048,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1049,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1050,
+      "legacy": "1989-07-02",
+      "reissue": "1989-06-30",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1051,
+      "legacy": "1991-07-02",
+      "reissue": "1991-03-06",
+      "distance_km": 0.80662
+    },
+    {
+      "lot": 1052,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-16",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1055,
+      "legacy": "1994-07-02",
+      "reissue": "1994-09-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 1056,
+      "legacy": "1994-07-02",
+      "reissue": "1994-09-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1057,
+      "legacy": "1994-07-02",
+      "reissue": "1994-10-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1059,
+      "legacy": "1994-07-02",
+      "reissue": "1994-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 1065,
+      "legacy": "1995-07-02",
+      "reissue": "1995-05-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 1066,
+      "legacy": "1982-07-02",
+      "reissue": "1982-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1067,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 1068,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1069,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1070,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1072,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1075,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 1077,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1078,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 1079,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 1080,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00014
+    },
+    {
+      "lot": 1082,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1083,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1085,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1087,
+      "legacy": "1995-07-02",
+      "reissue": "1995-09-20",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 1088,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1090,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 68.77346
+    },
+    {
+      "lot": 1091,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1092,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1094,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1097,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1098,
+      "legacy": "1995-07-02",
+      "reissue": "1995-03-30",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 1101,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1103,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1104,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1105,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1106,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1107,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1108,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1110,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1111,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1112,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1113,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1114,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1115,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1116,
+      "legacy": "1980-07-02",
+      "reissue": "1980-12-30",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1122,
+      "legacy": "1994-07-02",
+      "reissue": "1994-12-30",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1124,
+      "legacy": "1994-07-02",
+      "reissue": "1994-12-20",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1125,
+      "legacy": "1995-07-02",
+      "reissue": "1995-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1126,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1127,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1128,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1129,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1130,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1131,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1132,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1133,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1134,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1136,
+      "legacy": "1996-07-02",
+      "reissue": "1996-12-30",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1141,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 0.00031
+    },
+    {
+      "lot": 1142,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1143,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1144,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1145,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 1146,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1147,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 1148,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 1e-05
+    },
+    {
+      "lot": 1149,
+      "legacy": "1995-07-02",
+      "reissue": "1995-12-30",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1150,
+      "legacy": "1997-07-02",
+      "reissue": "1997-12-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 1151,
+      "legacy": "1985-07-02",
+      "reissue": "1985-09-30",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1152,
+      "legacy": "1996-07-02",
+      "reissue": "1996-10-30",
+      "distance_km": 0.00019
+    },
+    {
+      "lot": 1153,
+      "legacy": "1983-07-02",
+      "reissue": "1983-02-28",
+      "distance_km": 1.63242
+    },
+    {
+      "lot": 1598,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-24",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 1599,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1600,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 1601,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1602,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1603,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1604,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1605,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1606,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1607,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1608,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1609,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1610,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1611,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1612,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1613,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1614,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1615,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1616,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1617,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1618,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1619,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1620,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1621,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1624,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1625,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1626,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1627,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 1628,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1630,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1631,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1632,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1633,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1634,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1635,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1636,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1637,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1638,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1639,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 1640,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1641,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1642,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1643,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1644,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1645,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1646,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1647,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1648,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1649,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1650,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1651,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1653,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1654,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1655,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1656,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1657,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1658,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1659,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1660,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1661,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1662,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1663,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1664,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1665,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1666,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1667,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1668,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1669,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1671,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1672,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1673,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1674,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1685,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1686,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1687,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1688,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1689,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1690,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1691,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1692,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1693,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1694,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1695,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1696,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1697,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1698,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1699,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1705,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1707,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1708,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1710,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1711,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1712,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 1713,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1714,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1715,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1716,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1717,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1718,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1719,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1720,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1721,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1722,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1723,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1724,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1728,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1729,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1730,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1731,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1732,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1733,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1734,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1735,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1736,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1737,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1738,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1739,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1740,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1741,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1742,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1743,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1744,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1751,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1752,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1753,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1754,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1755,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 1756,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 1757,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1758,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1759,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1760,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1761,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1762,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1763,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1764,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1765,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1774,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1775,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 1776,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1777,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1778,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1779,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1780,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 1781,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 1782,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1783,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1784,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1785,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1786,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1787,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1788,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1789,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1790,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1791,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1792,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1793,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1794,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1795,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1796,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1797,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1798,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1799,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1800,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1801,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1802,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1803,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1804,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1805,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1806,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1807,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1808,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1809,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1810,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1811,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1812,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1814,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1815,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1816,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1817,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1822,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1823,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1830,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1831,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1833,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1834,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1835,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1836,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1837,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1838,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1839,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1840,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1842,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1843,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1844,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1845,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1846,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1847,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1848,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1849,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1850,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1851,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1854,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1855,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1856,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 1857,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1858,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1859,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1860,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 1861,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1862,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1863,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1864,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 1865,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1866,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1867,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1868,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1869,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 1870,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1871,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1872,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1873,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1874,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1875,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1876,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1877,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1878,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1879,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1880,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1881,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1882,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1883,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1884,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1885,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1886,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1887,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1888,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1889,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1890,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1891,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1892,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 1896,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1897,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1898,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1899,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1900,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1901,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1908,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1909,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1910,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1911,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1912,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1913,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1914,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1915,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1916,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1917,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 1918,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1919,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1920,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1921,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1922,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1923,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1924,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1925,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1926,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1927,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1928,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1929,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1930,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 1931,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1932,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1933,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1934,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1935,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1936,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1937,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1938,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1939,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1940,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1941,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1942,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 1943,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1944,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1945,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1946,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1947,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1948,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1949,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 1950,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1951,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1952,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1953,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1954,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1955,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1959,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1964,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1965,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1966,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1967,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1968,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1969,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1970,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 1971,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1972,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1973,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1974,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 1975,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1976,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 1977,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 1979,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 1981,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 1982,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1983,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 1984,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 1990,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 1991,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 1992,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 1993,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 1994,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 1995,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 1996,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 1997,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 1998,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 1999,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2000,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2001,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2002,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 2003,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2004,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2005,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2006,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2007,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2008,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 2009,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2010,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2011,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2012,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2013,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2014,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2015,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2016,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2017,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2018,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2019,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 2020,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2021,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2022,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2023,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 2024,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2025,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 2026,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2027,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 2028,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2029,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2030,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2031,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2032,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2033,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2034,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2035,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2036,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2037,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2038,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2039,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2054,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2055,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2056,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2057,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2058,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2059,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 2060,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 2061,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2062,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 2063,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2064,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2065,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2066,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2067,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 2068,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2069,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2071,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2072,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2073,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 2074,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2075,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2076,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2077,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 2078,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2079,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2080,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2081,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2082,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2083,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 2084,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 2085,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2086,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2087,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 2088,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2089,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2090,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 2091,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2092,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2093,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 2094,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2095,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2096,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2097,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2098,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2099,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00018
+    },
+    {
+      "lot": 2100,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2101,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2102,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2103,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2104,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2105,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 2106,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2107,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2108,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2109,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2110,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2111,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2112,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2113,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2114,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2115,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2116,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2117,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2118,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2119,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 2120,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2121,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2122,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2123,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2124,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2125,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2126,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2127,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2128,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2129,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 2130,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2131,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2132,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2133,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2134,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2135,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2136,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2141,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2142,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2143,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 2144,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2145,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2146,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2147,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2148,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2149,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2150,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00037
+    },
+    {
+      "lot": 2151,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2152,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2153,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2154,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 2155,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2156,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2157,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2158,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2159,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2160,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2161,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2162,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2163,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 2164,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2165,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2166,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2167,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2168,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2169,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2170,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2171,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2172,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2174,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2175,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2176,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2177,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2178,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2179,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2180,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2181,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2182,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2183,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2184,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2185,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 2186,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2187,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2188,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2189,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2190,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2193,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 2194,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2195,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2196,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2197,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2198,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2199,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2200,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2201,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2202,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2203,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-04",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2204,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2205,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2206,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2207,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2208,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2209,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2210,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2211,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2212,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2213,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2214,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2215,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2216,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2217,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2218,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2220,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-06",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2221,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2222,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2223,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2224,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2225,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00022
+    },
+    {
+      "lot": 2226,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2227,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2228,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2229,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-10",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2230,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2231,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00038
+    },
+    {
+      "lot": 2232,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2233,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2234,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2235,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-14",
+      "distance_km": 3e-05
+    },
+    {
+      "lot": 2236,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2237,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2238,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2239,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 9e-05
+    },
+    {
+      "lot": 2240,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2241,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2242,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2243,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2244,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00042
+    },
+    {
+      "lot": 2245,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 2246,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-09",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2247,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2248,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00032
+    },
+    {
+      "lot": 2249,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2250,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2251,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2252,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2253,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2254,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-07",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2255,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-08",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2256,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-15",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2257,
+      "legacy": "1999-07-02",
+      "reissue": "1999-04-13",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2258,
+      "legacy": "2001-07-02",
+      "reissue": "2001-05-01",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 2267,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-02",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2271,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2279,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 2280,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2281,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2286,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2298,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 2299,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 2300,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2301,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2308,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2310,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2311,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2312,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-21",
+      "distance_km": 0.00012
+    },
+    {
+      "lot": 2313,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-22",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 2314,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 2315,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2316,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 2317,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2320,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2321,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2322,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2323,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00034
+    },
+    {
+      "lot": 2324,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00034
+    },
+    {
+      "lot": 2325,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2326,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2327,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 2328,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-22",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 2329,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-22",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 2330,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-25",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 2331,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00034
+    },
+    {
+      "lot": 2332,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00023
+    },
+    {
+      "lot": 2333,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 6e-05
+    },
+    {
+      "lot": 2334,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.00016
+    },
+    {
+      "lot": 2335,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2336,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2337,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00034
+    },
+    {
+      "lot": 2338,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2339,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2340,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-25",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2341,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2342,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00023
+    },
+    {
+      "lot": 2343,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00036
+    },
+    {
+      "lot": 2344,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-01",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2345,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-03",
+      "distance_km": 0.00025
+    },
+    {
+      "lot": 2346,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2347,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2349,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-19",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2350,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-22",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 2351,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2352,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2353,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00034
+    },
+    {
+      "lot": 2354,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00034
+    },
+    {
+      "lot": 2356,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2357,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2358,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-02",
+      "distance_km": 2e-05
+    },
+    {
+      "lot": 2359,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-19",
+      "distance_km": 0.00028
+    },
+    {
+      "lot": 2360,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-22",
+      "distance_km": 0.00013
+    },
+    {
+      "lot": 2361,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-25",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2362,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2365,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2368,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-25",
+      "distance_km": 0.0001
+    },
+    {
+      "lot": 2369,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.00033
+    },
+    {
+      "lot": 2373,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-02",
+      "distance_km": 6e-05
+    },
+    {
+      "lot": 2374,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2375,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 2376,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 2378,
+      "legacy": "1998-07-02",
+      "reissue": "1998-10-03",
+      "distance_km": 0.00017
+    },
+    {
+      "lot": 2380,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-25",
+      "distance_km": 0.00027
+    },
+    {
+      "lot": 2381,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-26",
+      "distance_km": 0.0003
+    },
+    {
+      "lot": 2382,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00023
+    },
+    {
+      "lot": 2383,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-27",
+      "distance_km": 0.00023
+    },
+    {
+      "lot": 2385,
+      "legacy": "1998-07-02",
+      "reissue": "1998-11-22",
+      "distance_km": 0.00035
+    },
+    {
+      "lot": 2386,
+      "legacy": "1998-07-02",
+      "reissue": "1998-12-01",
+      "distance_km": 0.00041
+    },
+    {
+      "lot": 2393,
+      "legacy": "2001-07-02",
+      "reissue": "2001-08-01",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 2399,
+      "legacy": "2001-07-02",
+      "reissue": "2001-07-26",
+      "distance_km": 0.00039
+    },
+    {
+      "lot": 2403,
+      "legacy": "2001-07-02",
+      "reissue": "2001-05-09",
+      "distance_km": 8e-05
+    },
+    {
+      "lot": 2422,
+      "legacy": "2001-07-02",
+      "reissue": "2001-09-14",
+      "distance_km": 4e-05
+    },
+    {
+      "lot": 2426,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2427,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2428,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2431,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2432,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2433,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2434,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2435,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 2436,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2437,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 2439,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 2440,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 2441,
+      "legacy": "2001-07-02",
+      "reissue": "2001-10-18",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2444,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2451,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 5e-05
+    },
+    {
+      "lot": 2545,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2552,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2553,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00029
+    },
+    {
+      "lot": 2555,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 2556,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 2558,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2565,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2566,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2567,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2568,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2571,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2572,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.00026
+    },
+    {
+      "lot": 2573,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2574,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.0002
+    },
+    {
+      "lot": 2575,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-11",
+      "distance_km": 0.0004
+    },
+    {
+      "lot": 2576,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2577,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00024
+    },
+    {
+      "lot": 2578,
+      "legacy": "2002-07-02",
+      "reissue": "2002-06-12",
+      "distance_km": 0.00011
+    },
+    {
+      "lot": 2690,
+      "legacy": "2001-07-02",
+      "reissue": "2001-03-25",
+      "distance_km": 7e-05
+    },
+    {
+      "lot": 2762,
+      "legacy": "2001-07-02",
+      "reissue": "2001-03-26",
+      "distance_km": 0.00039
+    }
+  ],
+  "source_sha256": [
+    "8eccc5179a7764516ab98a4a0f8f8d04d25433424c80926ed384cb4c26cbbbe9",
+    "5a2437011536fafcafd448aee4e600548c7b8c962dadb08e0001f1ba09a7bd0d"
+  ]
+}

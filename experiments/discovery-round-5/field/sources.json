@@ -1,0 +1,67 @@
+{
+  "Kitahara, 2006": {
+    "pdf_url": "https://repositorio.ufsc.br/bitstream/handle/123456789/88838/245625.pdf?sequence=1&isAllowed=y",
+    "pdf_sha256": "42efee34e93939c9f7a75c12716856c853ac784f883cdea8cb97f015b2159435",
+    "pages_or_companion_file": "../bycatch/sources/kitahara-thesis-pages.pdf"
+  },
+  "Kitahara et al., 2009": {
+    "pdf_url": "https://www.scielo.br/j/isz/a/7FrR8w4FJSnkyqD9vJNLmZb/?format=pdf",
+    "pdf_sha256": "e50b60327a1a3f7ffbbde04155076499e47d61ee5b8cf91cf32783e6188c31ed",
+    "pages_or_companion_file": "../bycatch/sources/kitahara-2009-pages.pdf"
+  },
+  "Wahrlich et al., 2004": {
+    "pdf_url": "https://institutodepesca.org/index.php/bip/article/download/Wahrlich30_1/Wahrlich30_1/1356",
+    "pdf_sha256": "52e286075c369b816bece51ff485769f286f910bf3126b29d807ae896287399a",
+    "pages_or_companion_file": "Table 1, original p. 93",
+    "field_evidence_packet_pages": [
+      1
+    ]
+  },
+  "Cairns, 1979": {
+    "pdf_url": "https://repository.naturalis.nl/pub/506218/SFAC1979057001001.pdf",
+    "pdf_sha256": "bfb8fabb42239d1f1e2b1c2e3143e503a28a0e42a56b3877cbb5cb149e048b49",
+    "pages_or_companion_file": "Original pp. 25 and 134",
+    "field_evidence_packet_pages": [
+      2,
+      3
+    ]
+  },
+  "Melo-Filho, 2006": {
+    "pdf_url": "https://decapoda.nhm.org/pdfs/29510/29510.pdf",
+    "pdf_sha256": "510456053c0bd5675bdd8d76c93348a0ebd15baf50f138985628b5dbc488f929",
+    "pages_or_companion_file": "Original pp. 3, 8, 9 and 15",
+    "field_evidence_packet_pages": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "Melo-Filho and Melo, 2001, Tropical Oceanography": {
+    "pdf_url": "https://periodicos.ufpe.br/revistas/index.php/TROPICALOCEANOGRAPHY/article/download/2837/2319/7168",
+    "pdf_sha256": "51b0c7c8162b4d393840e6870edb701e0d8ee5fe8744e220c993da5c5b023270",
+    "pages_or_companion_file": "Original pp. 44 and 45",
+    "field_evidence_packet_pages": [
+      8,
+      9
+    ]
+  },
+  "Melo-Filho and Melo, 2001, GEDIP study": {
+    "pdf_url": "https://decapoda.nhm.org/pdfs/29515/29515.pdf",
+    "pdf_sha256": "58a69789f25db7ca3eea794c400ce3b1a7d48575628b6f9d952e02eb93ffd295",
+    "pages_or_companion_file": "Original p. 1178",
+    "field_evidence_packet_pages": [
+      10
+    ]
+  },
+  "UNICAMP Bivalvia collection": {
+    "holdout_query": "https://api.gbif.org/v1/occurrence/search?datasetKey=4a65752a-525b-4fb3-ae0f-5348aaa1e6d8&year=1997%2C1998&limit=300&offset=0",
+    "direct_publisher_URL_template": "https://specieslink.net/guid/154/{catalogNumber}",
+    "verbatim_URL_template": "https://api.gbif.org/v1/occurrence/{occurrenceKey}/verbatim",
+    "collected": "2026-11-26 UTC",
+    "other_GBIF_queries": [
+      "queries.json",
+      "holdout-independent-queries.json"
+    ]
+  }
+}

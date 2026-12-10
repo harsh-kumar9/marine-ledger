@@ -1,0 +1,5 @@
+{
+  "question": "Is co-recovery with the cup coral Caryophyllia berteriana unusual among MARCORAL stations represented in the legacy mollusc archive?",
+  "selection": "The coral and four candidate snail stations were already examined. This is exploratory. Use the published MARCORAL station list and all uniquely assignable 2005 INVEMAR mollusc rows from the legacy archive with a station within 40 metres in the appropriate sector. Compare against the complete Reyes et al. MARCORAL material list of the focal coral. Count a station only once and stratify by station code or gear. An unlisted species is a nondetection.",
+  "uncertainty": "Document spatial clustering, shared sampling effort and later genus-only identifications. Station-level co-recovery alone cannot identify a host, a living snail or habitat preference."
+}

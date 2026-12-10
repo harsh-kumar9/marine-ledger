@@ -1,0 +1,125 @@
+{
+  "retrieval_date": "2026-11-25",
+  "requests": [
+    {
+      "file": "sources/obis-1894-06-05.json",
+      "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20((14%2040%2C19%2040%2C19%2044%2C14%2044%2C14%2040))&startdate=1894-06-05&enddate=1894-06-05&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "86b2b2ad9f1fe8520a0edd9e5260eb42652faa141332f66f922fc1b9a6244beb",
+      "rows": 8
+    },
+    {
+      "file": "sources/gbif-1894-06-05.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?event_date=1894-06-05&decimal_latitude=40,44&decimal_longitude=14,19&limit=300",
+      "sha256": "89efa6d98b52b08de4dd6606db619bad677758a5f7f8b9cb8914de0af6b03744",
+      "rows": 8
+    },
+    {
+      "file": "sources/obis-140812-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140812&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/gbif-140812-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2302622&year=1894&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-1446148-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=1446148&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/gbif-1446148-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=10916147&year=1894&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-141710-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=141710&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "79d6b1a16278d32e0295e87e99ecf2ef671d17c853f8fb9fc06f14d3b24c1907",
+      "rows": 2
+    },
+    {
+      "file": "sources/gbif-141710-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2291839&year=1894&limit=300",
+      "sha256": "a55cfcb465bdee068bf61c04216d8d3532c7a2d813307520c1472d8acecd9376",
+      "rows": 2
+    },
+    {
+      "file": "sources/obis-378492-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=378492&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "4ac2ba6e801eeb74d8b171d91ea391b988da7f1b2fb1d0be6cf68878f35710ec",
+      "rows": 2
+    },
+    {
+      "file": "sources/gbif-378492-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2288891&year=1894&limit=300",
+      "sha256": "5f8fa8eb16f288cdbc7e335774e12ed3cf17957654b12365ee492ee5f0c7e8e6",
+      "rows": 2
+    },
+    {
+      "file": "sources/obis-141929-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=141929&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "8ab661fa4594936fc57092361ea7ff38dc5c5231e226580e71cce7d8e490d56c",
+      "rows": 6
+    },
+    {
+      "file": "sources/gbif-141929-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2287622&year=1894&limit=300",
+      "sha256": "5a6374b7b6841989e5d4e5f818f3a686642e84d72f3a586177e4dd1c430fd2a0",
+      "rows": 6
+    },
+    {
+      "file": "sources/obis-1417307-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=1417307&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/gbif-1417307-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=10999086&year=1894&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-140716-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140716&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/gbif-140716-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=4373809&year=1894&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-140708-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140708&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "f3c1edb33bcb5cb260d6da565f552772f72cd8dc267b6fe0c86e57300d395dba",
+      "rows": 1
+    },
+    {
+      "file": "sources/gbif-140708-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=4373844&year=1894&limit=300",
+      "sha256": "dfd4ce6130758a8fc8f9bc272e72987206b20f2cb548ff63ea7bf53ce08fe674",
+      "rows": 1
+    },
+    {
+      "file": "sources/obis-138748-1894.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=138748&startdate=1894-01-01&enddate=1894-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "78706101447b95c41710063543fa0696b034a5f3badcae702c3dd892314d159d",
+      "rows": 2
+    },
+    {
+      "file": "sources/gbif-138748-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=5188926&year=1894&limit=300",
+      "sha256": "16c2ce3108ff765f7347d452dcc8690fc89930b568dd3afc0e12bd63b4dfe6f4",
+      "rows": 2
+    }
+  ]
+}

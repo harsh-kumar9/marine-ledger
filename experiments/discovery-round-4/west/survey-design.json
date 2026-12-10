@@ -1,0 +1,5 @@
+{
+  "trigger": "The 93 western records under the eastern crab name include contemporary Canadian fisheries stations. Event IDs repeat. The western reference box also includes those Canadian surveys.",
+  "question": "Do the same dated tows appear under both species, and how many unique Canadian sampling events are represented by each label?",
+  "criterion": "Among Bedford Institute of Oceanography records, collapse identical nonempty event ID only within the same survey dataset key. Compare the two species' event sets. Retain tow date, coordinates and observation count. Shared tow proves co-reporting only; absence of a shared tow does not determine a crab."
+}

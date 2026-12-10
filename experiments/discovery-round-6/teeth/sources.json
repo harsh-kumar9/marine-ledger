@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Yee and Padilla 2013 university report",
+    "url": "https://digital.lib.washington.edu/server/api/core/bitstreams/4651f3c0-657f-4a05-b6ca-10b1e0ee0c56/content",
+    "sha256": "be7b5f6aa9036f7a863b5b15a1750022046b2b7c45494b0b68f3a40d9e6e766e",
+    "pdf_page_selection": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "title": "Page and Willan 1988",
+    "url": "https://archive.org/download/biostor-129277/biostor-129277.pdf",
+    "sha256": "e8c8390c4ed0fc769280396220ac1b3171930ca67bdd9c3da542cc19f534c2f8",
+    "pdf_page_selection": [
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "title": "Gittenberger and Gittenberger 2005",
+    "url": "https://repository.naturalis.nl/pub/214349/CtZ74_1-2_125-204.pdf",
+    "sha256": "7ff6893f83758ac3cfd80e1c5d7d3d10b75808d8f0e3b5aae410aa6c58fff166",
+    "pdf_page_selection": [
+      11,
+      25,
+      27,
+      31,
+      33,
+      59,
+      76
+    ]
+  },
+  {
+    "title": "Margry 2013 developmental study",
+    "url": "https://natuurtijdschriften.nl/pub/643880/BAST2013077001002.pdf",
+    "sha256": "0e7cf804b5b6e45866b9c8c218424309fbc90872ff643ac2a925d440846268a1",
+    "pdf_page_selection": []
+  },
+  {
+    "title": "Padilla 2001, linked author copy",
+    "url": "https://www.researchgate.net/publication/288997301_Food_and_environmental_cues_trigger_an_inducible_offence",
+    "printed_page_selection": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "endpoints": {
+    "east-start": {
+      "longitude": 3.9763333333333333,
+      "latitude": 36.351333333333336,
+      "land": [
+        "Algeria"
+      ],
+      "grid_elevation_m": 498
+    },
+    "west-start": {
+      "longitude": -3.9763333333333333,
+      "latitude": 36.351333333333336,
+      "land": [],
+      "grid_elevation_m": -396
+    },
+    "east-end": {
+      "longitude": 3.967833333333333,
+      "latitude": 36.351,
+      "land": [
+        "Algeria"
+      ],
+      "grid_elevation_m": 522
+    },
+    "west-end": {
+      "longitude": -3.967833333333333,
+      "latitude": 36.351,
+      "land": [],
+      "grid_elevation_m": -369
+    }
+  },
+  "east_to_west_km": {
+    "start": 712.01,
+    "end": 710.49
+  }
+}

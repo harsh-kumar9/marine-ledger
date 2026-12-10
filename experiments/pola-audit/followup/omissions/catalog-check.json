@@ -1,0 +1,400 @@
+[
+  {
+    "station": 214,
+    "printed": "Neaera rostrata Spengler",
+    "aphia": 139453,
+    "date": "1893-08-12",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 21,
+      "day_box_at_station_any_taxon": 0,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 0,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 237,
+    "printed": "Neaera rostrata Spengler",
+    "aphia": 139453,
+    "date": "1893-08-31",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 2,
+      "day_box_at_station_any_taxon": 2,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 2,
+      "day_box_at_station_any_taxon": 2,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 197,
+    "printed": "Arca scabra Poli",
+    "aphia": 138791,
+    "date": "1893-07-26",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 1,
+      "day_box_at_station_any_taxon": 1,
+      "world_taxon_year_all_rows": 2,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 1,
+      "day_box_at_station_any_taxon": 1,
+      "world_taxon_year_all_rows": 2,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 36,
+    "printed": "Arca (Bathyarca) pectunculoides Scacchi",
+    "aphia": 138799,
+    "date": "1890-09-02",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 3,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_48"
+      ],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 3,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_48"
+      ],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 194,
+    "printed": "Arca (Bathyarca) pectunculoides Scacchi",
+    "aphia": 138799,
+    "date": "1893-07-22",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 22,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_114"
+      ],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_114"
+      ],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 213,
+    "printed": "Arca (Bathyarca) pectunculoides Scacchi",
+    "aphia": 138799,
+    "date": "1893-08-12",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 21,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_153"
+      ],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 4,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_153"
+      ],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 194,
+    "printed": "Modiola phaseolina Phil.",
+    "aphia": 140461,
+    "date": "1893-07-22",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 22,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 194,
+    "printed": "Dacrydium vitreum Holböll",
+    "aphia": 140449,
+    "date": "1893-07-22",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 22,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 213,
+    "printed": "Pecten abyssorum Lovén",
+    "aphia": 140702,
+    "date": "1893-08-12",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 21,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 194,
+    "printed": "Pecten opercularis L.",
+    "aphia": 140687,
+    "date": "1893-07-22",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 22,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 10,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": [
+        [
+          "NRM:PAL:Mo0079358",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079361",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079367",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079369",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079360",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079366",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079359",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079368",
+          "Valle Andona - Pliocene",
+          "1893"
+        ],
+        [
+          "NRM:PAL:Mo0079367b",
+          "Valle Andona - Pliocene",
+          "1893"
+        ]
+      ]
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 194,
+    "printed": "Pecten similis Laskey",
+    "aphia": 147154,
+    "date": "1893-07-22",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 22,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 0,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 36,
+    "printed": "Pecten (Amussium) hoskynsi Forbes",
+    "aphia": 140700,
+    "date": "1890-09-02",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 2,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 2,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 213,
+    "printed": "Pecten (Amussium) hoskynsi Forbes",
+    "aphia": 140700,
+    "date": "1893-08-12",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 21,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 214,
+    "printed": "Pecten (Amussium) hoskynsi Forbes",
+    "aphia": 140700,
+    "date": "1893-08-12",
+    "role": "fixed pages",
+    "gbif": {
+      "day_box_all_rows": 21,
+      "day_box_at_station_any_taxon": 0,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 0,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 194,
+    "printed": "Anomia ephippium L.",
+    "aphia": 138748,
+    "date": "1893-07-22",
+    "role": "adjacent-page extension",
+    "gbif": {
+      "day_box_all_rows": 22,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 19,
+      "day_box_at_station_any_taxon": 19,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [],
+      "world_taxon_year_other_providers": []
+    }
+  },
+  {
+    "station": 210,
+    "printed": "Anomia ephippium L.",
+    "aphia": 138748,
+    "date": "1893-08-01",
+    "role": "catalog positive control",
+    "gbif": {
+      "day_box_all_rows": 4,
+      "day_box_at_station_any_taxon": 4,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_134"
+      ],
+      "world_taxon_year_other_providers": []
+    },
+    "obis": {
+      "day_box_all_rows": 4,
+      "day_box_at_station_any_taxon": 4,
+      "world_taxon_year_all_rows": 1,
+      "world_taxon_year_at_station": [
+        "Pola_Mollusca_134"
+      ],
+      "world_taxon_year_other_providers": []
+    }
+  }
+]

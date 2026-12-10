@@ -1,0 +1,41 @@
+{
+  "source": "https://www.indemares.es/sites/default/files/campanas_oceanograficas_volcanes_fango_golfo_de_cadiz.pdf",
+  "locator": "GEMAR 2010_01, Annex I daily diary June 21–27 and Annex station table, entries DA7 and DA8. Manually transcribed from public PDF text.",
+  "date_by_gear": {
+    "DA2": "2010-06-21",
+    "DA5": "2010-06-22",
+    "DA6": "2010-06-23",
+    "DA7": "2010-06-24",
+    "DA8": "2010-06-24",
+    "DA9": "2010-06-26",
+    "DA10": "2010-06-26",
+    "DA11": "2010-06-27"
+  },
+  "station_table_dms_degrees_decimal_minutes": {
+    "DA7": {
+      "start": [
+        "36°33.90′N",
+        "06°56.60′W"
+      ],
+      "end": [
+        "36°33.72′N",
+        "06°56.66′W"
+      ]
+    },
+    "DA8": {
+      "start": [
+        "36°33.90′N",
+        "06°56.60′W"
+      ],
+      "end": [
+        "36°33.72′N",
+        "06°56.66′W"
+      ]
+    }
+  },
+  "daily_descriptions": {
+    "DA7": "deeper part of the pockmark; shell gravel and fauna",
+    "DA8": "west of the pockmark; gravel with fauna similar to DA7"
+  },
+  "limit": "The log shares the two listed endpoints between DA7 and DA8. The later biological table gives separate start and end tracks. A blind geographic merge could collapse two independent dredges. The precise vessel or bottom navigation transform was not established."
+}

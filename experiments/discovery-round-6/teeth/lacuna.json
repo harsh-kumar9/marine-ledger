@@ -1,0 +1,17 @@
+{
+  "source":"Yee & Padilla (2013), Chemical Signaling in an Inducible Offense, UW Friday Harbor Laboratories summer REU research report. PDF pages are 1-based. The plotted order was BB, PP, BP, PB, transcribed separately for every series. B and P mean blunt and pointed central cusp.",
+  "cages_per_diet":10,
+  "groups":["False Bay L. vincta","Pile Point L. vincta","False Bay L. variegata"],
+  "columns":["BB","PP","BP","PB"],
+  "treatments":[
+    {"diet":"alginate and lettuce","pdf_page":20,"series":[[0,5,5,0],[0,10,0,0],[8,0,1,0]]},
+    {"diet":"alginate and kelp","pdf_page":21,"series":[[0,4,5,0],[0,10,0,0],[7,0,2,0]]},
+    {"diet":"alginate and eelgrass","pdf_page":22,"series":[[0,5,4,0],[0,10,0,0],[8,0,2,0]]},
+    {"diet":"alginate and diatoms","pdf_page":23,"series":[[2,2,2,5],[0,10,0,0],[8,0,2,0]],"inconsistent_series_index":0,"prose_observation":"Two False Bay L. vincta and two False Bay L. variegata are explicitly reported reversing at least twice. The two L. variegata changed B to P to B to P. At least two changes occurred in each L. vincta, with B to P to B or B to P to B to P described. Do not treat these sequence categories as known individual trajectories of the chart bars. The False Bay L. vincta initial numbers are given as four B and four P; changed subgroups sum to five, described as 71.4% (which would be five of seven). The 11 plotted entries exceed the ten cages, while the final across-diet specimen total would imply nine in this arm. The summary chart cannot establish mutually exclusive animal counts here."},
+    {"diet":"fresh lettuce","pdf_page":24,"series":[[0,7,3,0],[0,9,1,0],[4,0,5,0]]}
+  ],
+  "study_wide_final_counts":[47,50,47],
+  "planned_positions_per_group":50,
+  "design":"One snail per group per cage, each cage in its own container, distributed over three sea tables. Food presented for 18 days; deaths recorded and replaced. Final dissections are reported. Individual cage identifiers and exposure times for replacement animals are unavailable. The no-diatom bars were corroborated by the results text and plot captions.",
+  "shape_unit":"Rachidian central cusp scored along the isolated radula. Production time estimated from ~three rows/day, with ±2-day tolerance."
+}

@@ -1,0 +1,362 @@
+{
+  "dredge_candidates_for_living_snail": {
+    "DA2": {
+      "start": [
+        36.5595,
+        -6.929166666666667
+      ],
+      "end": [
+        36.559666666666665,
+        -6.930833333333333
+      ],
+      "start_depth_m": 402,
+      "end_depth_m": 451,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "MV edifice",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 1990,
+      "cruise_diary_date": "2010-06-21"
+    },
+    "DA5": {
+      "start": [
+        36.559666666666665,
+        -6.9350000000000005
+      ],
+      "end": [
+        36.558,
+        -6.9355
+      ],
+      "start_depth_m": 422,
+      "end_depth_m": 418,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "MV edifice",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 1606,
+      "cruise_diary_date": "2010-06-22"
+    },
+    "DA6": {
+      "start": [
+        36.555,
+        -6.945833333333333
+      ],
+      "end": [
+        36.55533333333333,
+        -6.948333333333333
+      ],
+      "start_depth_m": 478,
+      "end_depth_m": 478,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "Adjacent bottoms",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 782,
+      "cruise_diary_date": "2010-06-23"
+    },
+    "DA7": {
+      "start": [
+        36.56366666666667,
+        -6.943
+      ],
+      "end": [
+        36.562,
+        -6.942166666666667
+      ],
+      "start_depth_m": 495,
+      "end_depth_m": 491,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "Erosive depression",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 934,
+      "cruise_diary_date": "2010-06-24"
+    },
+    "DA8": {
+      "start": [
+        36.56216666666667,
+        -6.945
+      ],
+      "end": [
+        36.56,
+        -6.943833333333333
+      ],
+      "start_depth_m": 486,
+      "end_depth_m": 487,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "Erosive depression",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 723,
+      "cruise_diary_date": "2010-06-24"
+    },
+    "DA9": {
+      "start": [
+        36.567,
+        -6.937833333333334
+      ],
+      "end": [
+        36.568333333333335,
+        -6.938833333333333
+      ],
+      "start_depth_m": 458,
+      "end_depth_m": 456,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "Adjacent bottoms",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 1491,
+      "cruise_diary_date": "2010-06-26"
+    },
+    "DA10": {
+      "start": [
+        36.5595,
+        -6.9325
+      ],
+      "end": [
+        36.55716666666667,
+        -6.933666666666666
+      ],
+      "start_depth_m": 390,
+      "end_depth_m": 410,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "MV edifice",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 1788,
+      "cruise_diary_date": "2010-06-26"
+    },
+    "DA11": {
+      "start": [
+        36.56166666666667,
+        -6.938666666666666
+      ],
+      "end": [
+        36.564166666666665,
+        -6.938666666666666
+      ],
+      "start_depth_m": 461,
+      "end_depth_m": 462,
+      "cruise": "INDEMARES/CHICA 0610 (R/V Emma Bardán )",
+      "area": "Erosive depression",
+      "metres_from_2016_ICES_reported_midpoint_to_dredge_segment": 1283,
+      "cruise_diary_date": "2010-06-27"
+    }
+  },
+  "field_identified_photo": {
+    "station": "DA7",
+    "date": "2010-06-24",
+    "depth_m": [
+      491,
+      495
+    ],
+    "length_mm": 8.8,
+    "life_status": "unspecified in photo record",
+    "independent_same_haul_control": "Reteporella victori holotype MNCN 25.03/3996"
+  },
+  "host_event": {
+    "sampleKey": "DIVE02_01",
+    "stationID": "DIVE02",
+    "tblStationID": 350039,
+    "tblSampleID": 293516,
+    "obsDate": "2016-09-23T00:00:00",
+    "dead_Alive": "A",
+    "startLatitude": "36.5652",
+    "startLongitude": "-6.95302",
+    "endLatitude": "36.55733884",
+    "endLongitude": "-6.94708886",
+    "depthUpper": "469",
+    "depthLower": "473",
+    "geometryType": "Line"
+  },
+  "gazul_ices_2016_rows_by_dive": {
+    "DIVE01": 12,
+    "DIVE02": 6
+  },
+  "family": {
+    "live_positive": 7,
+    "shell_positive": 40,
+    "shell_without_living_record_min": 34,
+    "shell_without_living_record_max": 39
+  },
+  "focal": {
+    "live_positive": 1,
+    "shell_positive": 9,
+    "shell_without_living_record_min": 8,
+    "shell_without_living_record_max": 9
+  },
+  "other_eight_taxa": {
+    "live_positive": 6,
+    "shell_positive": 31,
+    "shell_without_living_record_min": 26,
+    "shell_without_living_record_max": 30
+  },
+  "species_by_gear": [
+    {
+      "taxon": "Epitonium algerianum",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 1,
+      "live_positive": 1,
+      "shell_positive": 1,
+      "shell_without_living_record_min": 0,
+      "shell_without_living_record_max": 1
+    },
+    {
+      "taxon": "Epitonium algerianum",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 1,
+      "shell_without_living_record_min": 1,
+      "shell_without_living_record_max": 1
+    },
+    {
+      "taxon": "Epitonium celesti",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 5,
+      "shell_without_living_record_min": 5,
+      "shell_without_living_record_max": 5
+    },
+    {
+      "taxon": "Epitonium celesti",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 22,
+      "live_positive": 5,
+      "shell_positive": 4,
+      "shell_without_living_record_min": 0,
+      "shell_without_living_record_max": 3
+    },
+    {
+      "taxon": "Epitonium clathratulum",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 5,
+      "shell_without_living_record_min": 5,
+      "shell_without_living_record_max": 5
+    },
+    {
+      "taxon": "Epitonium clathratulum",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 3,
+      "shell_without_living_record_min": 3,
+      "shell_without_living_record_max": 3
+    },
+    {
+      "taxon": "Epidendrium dendrophylliae",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 0,
+      "shell_without_living_record_min": 0,
+      "shell_without_living_record_max": 0
+    },
+    {
+      "taxon": "Epidendrium dendrophylliae",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 1,
+      "shell_without_living_record_min": 1,
+      "shell_without_living_record_max": 1
+    },
+    {
+      "taxon": "Epitonium linctum",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 2,
+      "shell_without_living_record_min": 2,
+      "shell_without_living_record_max": 2
+    },
+    {
+      "taxon": "Epitonium linctum",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 1,
+      "shell_without_living_record_min": 1,
+      "shell_without_living_record_max": 1
+    },
+    {
+      "taxon": "Epitonium sp.",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 2,
+      "shell_without_living_record_min": 2,
+      "shell_without_living_record_max": 2
+    },
+    {
+      "taxon": "Epitonium sp.",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 0,
+      "shell_without_living_record_min": 0,
+      "shell_without_living_record_max": 0
+    },
+    {
+      "taxon": "Iphitus tuberatus",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 2,
+      "shell_without_living_record_min": 2,
+      "shell_without_living_record_max": 2
+    },
+    {
+      "taxon": "Iphitus tuberatus",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 3,
+      "shell_without_living_record_min": 3,
+      "shell_without_living_record_max": 3
+    },
+    {
+      "taxon": "Narrimania concinna",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 1,
+      "shell_without_living_record_min": 1,
+      "shell_without_living_record_max": 1
+    },
+    {
+      "taxon": "Narrimania concinna",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 0,
+      "shell_without_living_record_min": 0,
+      "shell_without_living_record_max": 0
+    },
+    {
+      "taxon": "Opaliopsis atlantis",
+      "gear": "grab/core",
+      "samples": 12,
+      "living_individuals": 0,
+      "live_positive": 0,
+      "shell_positive": 3,
+      "shell_without_living_record_min": 3,
+      "shell_without_living_record_max": 3
+    },
+    {
+      "taxon": "Opaliopsis atlantis",
+      "gear": "dredge",
+      "samples": 8,
+      "living_individuals": 1,
+      "live_positive": 1,
+      "shell_positive": 6,
+      "shell_without_living_record_min": 5,
+      "shell_without_living_record_max": 6
+    }
+  ]
+}

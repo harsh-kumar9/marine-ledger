@@ -1,0 +1,79 @@
+{
+  "checked_local_date": "2026-11-25",
+  "archives": {
+    "kyklades.zip": {
+      "citation": "Zenetos A, HCMR. Kyklades-data of the Central Aegean Sea, v1.15. CC BY 4.0.",
+      "url": "https://ipt.medobis.eu/archive.do?r=kyklades",
+      "sha256": "874f95013bafe8454a58ba16542da978ccda95b24f1d38e1ac53cb54bd67ec96",
+      "bytes": 44829
+    },
+    "benthoscretan.zip": {
+      "citation": "Dounas C, HCMR. Benthos Cretan Continental Shelf, v1.0. CC BY 4.0.",
+      "url": "https://ipt.vliz.be/eurobis/archive.do?r=benthoscretan",
+      "sha256": "a830a30065e760b3a4cefb70dba35452e445034d13f5a4ff91a2c22f6e2c6bd5",
+      "bytes": 78417
+    },
+    "cretan-taxonomy.zip": {
+      "citation": "World Register of Marine Species. Seven ordered batches of up to 50 integer AphiaIDs, sorted ascending from the Benthos Cretan archive. Raw JSON responses.",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByAphiaIDs",
+      "sha256": "1bf6b29d74b46dc0eae3ad2fd37f23989c75891edb043307358d9776d48afbea",
+      "bytes": 34999
+    },
+    "worms-synonyms-141434.json": {
+      "citation": "WoRMS synonyms for the bivalve.",
+      "url": "https://www.marinespecies.org/rest/AphiaSynonymsByAphiaID/141434",
+      "sha256": "8292365c0391a548cffaf2a418f4a4fbfc4b81c83b299821eefb8b6164c9df83",
+      "bytes": 6766
+    },
+    "worms-synonyms-124226.json": {
+      "citation": "WoRMS synonyms for the feather star.",
+      "url": "https://www.marinespecies.org/rest/AphiaSynonymsByAphiaID/124226",
+      "sha256": "5f0f57e929f3e7fe4ce25e25e5adbd7028f1bf0f9bdcc76b902a973451666ead",
+      "bytes": 2796
+    },
+    "medits-aegean.zip": {
+      "citation": "MEDITS, Greece, DCF. Derived from 2025 JRC release. Complete TA and TB rows for GRC, GSA 22, MEDITS, 2019–2021. Newline normalization. CC BY-NC-SA 4.0.",
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/FAD/MEDBSsurvey/2025_MEDBSsurvey.zip",
+      "sha256": "ec2fdcc37926393dde74a8914561406fffbc6e17fea99c4eed93bb72caea3af8",
+      "bytes": 151795
+    }
+  },
+  "reference_downloads": [
+    {
+      "citation": "British Oceanographic Data Centre. European Directory of Marine Environmental Data, entry 1165. Inventory metadata.",
+      "url": "https://www.bodc.ac.uk/resources/inventories/edmed/report/1165/",
+      "sha256": "38a8a8ea0c1b7f21fecf7e53566b3a49f66059450de955189e423b7f335ad8cc",
+      "bytes": 39623
+    },
+    {
+      "citation": "VLIZ IMIS 264. CINCS project holdings.",
+      "url": "https://www.vliz.be/en/imis?module=dataset&dasid=264",
+      "sha256": "c24eff4a38644ca8185cd745e71e4787e091870a138194d2f74ca666b3c8cc95",
+      "bytes": 100305
+    },
+    {
+      "citation": "Koutsoubas, Tselepides and Eleftheriou (2000), publisher abstract. Full text mirror separately linked in README.",
+      "url": "https://link.springer.com/article/10.1007/BF03042958",
+      "sha256": "cdc3b5fd9bba8c897071163bcbc5ba1409010b2c44709f820f3dff741087f461",
+      "bytes": 367260
+    },
+    {
+      "citation": "Smith et al. (1997), printed pp. 229–233. Conference paper.",
+      "url": "https://uicnmed.org/bibliotecavirtualposidonia/wp-content/uploads/2014/04/adamsia-palliata.pdf",
+      "sha256": "7ef2249d9f0e5bc4f6814083f9517489b374910b5ba5bc550735f1acb2eed7c8",
+      "bytes": 110307
+    },
+    {
+      "citation": "Millot et al. (2026), research article.",
+      "url": "https://cris.unibo.it/retrieve/handle/11585/1052992/7efe3016-df03-4ded-9860-df71204dcca2/MER_Millot26.pdf",
+      "sha256": "a6343543fff69a9f18a5c24dd8c007b2e4bdb944246fece247ca374b3978cdb1",
+      "bytes": 10050752
+    }
+  ],
+  "medits_full_archive": {
+    "citation": "MEDITS, Greece, DCF. European Commission JRC, 2025 DCF release, February 2026. DOI 10.2905/ef36af5d-eb4e-4a9f-9513-82a877fe71fe. CC BY-NC-SA 4.0.",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/FAD/MEDBSsurvey/2025_MEDBSsurvey.zip",
+    "sha256": "8321af36e0c06a7bd9cea86e17609e0cb8b61091def74434089925423fda2a3f",
+    "bytes": 33275612
+  }
+}

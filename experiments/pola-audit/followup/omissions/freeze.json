@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-11-25T23:44:33.097375+00:00",
+  "method": "A new reader visually read every numbered account and station line on the five page scans before opening the provider rows for this test. The reader inherited the earlier six-page study in context.",
+  "file": "accounts.txt",
+  "sha256": "8b2a12cd1a23c38984fcd3b75aa2ae85b30d1353666f219e8a5c756363139edc",
+  "accounts": 30,
+  "pairs": 76,
+  "live_marks": 6,
+  "source_files": [
+    {
+      "file": "sources/32372955.jp2",
+      "page": 16,
+      "page_id": 32372955,
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0028.jp2",
+      "sha256": "5e235e310f2c0a7a0fba438ced7480890f2d42b9825f6f7ff257cf553d5e3740"
+    },
+    {
+      "file": "sources/32372954.jp2",
+      "page": 17,
+      "page_id": 32372954,
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0029.jp2",
+      "sha256": "9a48b1974983a09f4103edd3a650ceb8b7fb2bf7231c237da28b72b8c35eb3d9"
+    },
+    {
+      "file": "sources/32372953.jp2",
+      "page": 18,
+      "page_id": 32372953,
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0030.jp2",
+      "sha256": "52b71cd98e0d5d4cfcd445ff956f22785445c6c12e6916a8016cc24a043d05c3"
+    },
+    {
+      "file": "sources/32372952.jp2",
+      "page": 19,
+      "page_id": 32372952,
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0031.jp2",
+      "sha256": "ac186b6f0d4bef4624081e6da52f6465c930bca7e1663b74c72b4e5e90b48ef2"
+    },
+    {
+      "file": "sources/32372951.jp2",
+      "page": 20,
+      "page_id": 32372951,
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0032.jp2",
+      "sha256": "352e9ea1c198a7898c61b79e1ad8e22eb88596b95fb58ee3c3fa7840c0750d20"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-26",
+  "question": "Does the Gazul mud volcano series independently provide event-resolved evidence of a live Opaliopsis atlantis sheltering or feeding on Actinauge richardi, or another host identified by the primary observers?",
+  "prior_information": "Both taxa have been reported at Gazul. This locality overlap was previously mentioned and is not a new result.",
+  "population": "All Gazul specimens or records of O. atlantis (also check Nystiella atlantis), and all Gazul samples of A. richardi in the original mollusc and cnidarian surveys. Inspect methodology, station list, data supplements, images, and accession-linked material where public. Keep other species as controls rather than substitutes.",
+  "join": "Accept matching original deployment identifier in the same cruise, or identical recorded site, date, gear and deployment position if sufficient to isolate one haul. Check any same cruise, adjacent station or repeated deployment as alternatives. Station-area descriptions and geographic similarity alone remain locality-level evidence.",
+  "tiers": ["Explicit field photograph, voucher or written observation of a physically associated host and specifically identified live snail", "Same deployment with documented live snail and candidate host but physical contact unobserved", "Same deployment with snail life status unknown or dead", "Shared area only", "A taxon absent from source or support unresolved"],
+  "negative_controls": ["Shell-only records fail the live criterion even for an exact deployment match.", "A different named epitoniid observed alive or feeding cannot establish live status for O. atlantis.", "Cnidarians from a different haul on the same summit fail the deployment test."],
+  "coverage": "Report all focal source rows including failures, distinguish sample absences from incomplete reporting, and disclose any later exploratory use of other regional sources."
+}

@@ -1,0 +1,296 @@
+[
+  {
+    "file": "gofas-2014-extract.pdf",
+    "url": "https://zenodo.org/records/16003/files/2014_Leptometra.pdf",
+    "original_sha256": "ed7ce398fbdb9c792104f9d8547e03a767c6cbe2ffbba5f3439318cbc57b4cc7",
+    "sha256": "fac519301b381a1bc35cc877fe10228c2dcab0c20e966bb053f57ebfc9cdf71a",
+    "pdf_pages_one_based": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      9,
+      10
+    ]
+  },
+  {
+    "file": "mncn-types-extract.pdf",
+    "url": "https://www.mncn.csic.es/sites/default/files/inline-files/WORD%20CON%20LISTADO%20TIPOS%202024_LG.pdf",
+    "original_sha256": "687621c5ec64eeed91ecc80c2ff1d0ab70aae6364a47617b3d8489ece4361c55",
+    "sha256": "aa82152503040bb0cdd96a006f48759255f770b43804e710b3518b047ba647c0",
+    "pdf_pages_one_based": [
+      57,
+      101,
+      149
+    ]
+  },
+  {
+    "file": "graellsia-2015-extract.pdf",
+    "url": "https://graellsia.revistas.csic.es/index.php/graellsia/article/download/526/605/1095",
+    "original_sha256": "c947d8b45a8f94919f5b9d1c28594a5f9f653a30a756f347b7190fc656eb1ec3",
+    "sha256": "b551c776a0f5643e09ad6c7248ff427ccb17e6b5da8a297995ade73dbe78af6f",
+    "pdf_pages_one_based": [
+      1,
+      6,
+      8,
+      9
+    ]
+  },
+  {
+    "file": "skerki-2024-extract.pdf",
+    "url": "https://iris.cnr.it/retrieve/8d6adf3c-221e-4422-ac2a-70ef01d52360/fmars-11-1451567x.pdf",
+    "original_sha256": "7048b690fd4a79e6134997ffe830de39374f25f9386e2ae626d1d247105c0411",
+    "sha256": "2dffbb0df24a030e7824f19b8d7be4fd922279e01b24ae1bbf9215cb387eee0e",
+    "pdf_pages_one_based": [
+      1,
+      15
+    ]
+  },
+  {
+    "file": "iucn-seamounts-extract.pdf",
+    "url": "https://www.cbd.int/doc/meetings/mar/ebsaws-2014-03/other/ebsaws-2014-03-submission-iucn-06-en.pdf",
+    "original_sha256": "89146ab7bd352c5e563f49b32297e2549d049cdd7af4cecf2ed14a7daae48257",
+    "sha256": "eb1217f4fdd9f2a47a47e3cb2502c726a64e29d8ecc83c6cf0eb5e5e5fb98664",
+    "pdf_pages_one_based": [
+      1,
+      3
+    ]
+  },
+  {
+    "file": "pedrouzo-2014.html.gz",
+    "url": "https://treatment.plazi.org/GgServer/xhtml/03F18793E945175A2744DE1BFEF10FDF",
+    "original_sha256": "cc0098b68df90166b1442d7e12ac40b7685519f5998430ea3b3358a02bb8197a",
+    "sha256": "11e9a861bd66fa7a80a7540c1117b6e6cdaec67609c9c8dec38f885d6ecc114b"
+  },
+  {
+    "file": "worms-detail-827459.html.gz",
+    "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=827459",
+    "original_sha256": "064b9fbd5e78c826c87b1024af8edfc16376e7fd9a5c50ccb7af254e21330d1d",
+    "sha256": "1e55b61cda7c9d1a117d1e688fdbcbef71f026bd5a272d5676e0ab2e40828a8b"
+  },
+  {
+    "file": "worms-detail-827460.html.gz",
+    "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=827460",
+    "original_sha256": "e6ff125875852a50ad1e3742f040dfbc185469093ac9fc658956c3fcf6a6f8a8",
+    "sha256": "03f6bb795d2cc99baa22d03652b3558cf8c67f252b8c9f6c251def91917fe33b"
+  },
+  {
+    "file": "worms-distribution-827459.json.gz",
+    "url": "https://www.marinespecies.org/rest/AphiaDistributionsByAphiaID/827459",
+    "original_sha256": "a2592eaf4dcf219c087e47c322aea8c900d78df181aed0f97ea81dd3e55949a0",
+    "sha256": "143bab81aca147a6e673b1f913be01d1763d437a83653afb177814573e6030ac"
+  },
+  {
+    "file": "worms-distribution-827460.json.gz",
+    "url": "https://www.marinespecies.org/rest/AphiaDistributionsByAphiaID/827460",
+    "original_sha256": "e8d957d6d3ceff48f4f290224bff1178dfcde355e116daf0358cc101869d5d7a",
+    "sha256": "4ef498916c09f0b76205cb8f668089fd3358641ded93662ba5475ea4456c0007"
+  },
+  {
+    "file": "gbif-graphis-gastropod.json.gz",
+    "url": "https://api.gbif.org/v1/species/match?name=Graphis%20pruinosa&kingdom=Animalia&phylum=Mollusca",
+    "original_sha256": "64628bc331a95b2535e7652f1ca2b10c6958c392a14b625b9e2909115e8ef5f6",
+    "sha256": "3e686d46138c0e36f25f95674c620a3447de71723d775519efb11fc545f20897"
+  },
+  {
+    "file": "gbif-occ-graphis.json.gz",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=7494479&limit=200",
+    "original_sha256": "229cfb7e5b3f8b099f29f3d2d79185a19e5e95e4bda2cd00907ff603c38683de",
+    "sha256": "c7dc72aa8dfde0c238bd42fe58f26c0866358d57c28590adb7acd409a7d34656"
+  },
+  {
+    "file": "gbif-occ-melanella.json.gz",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=7789133&limit=200",
+    "original_sha256": "229cfb7e5b3f8b099f29f3d2d79185a19e5e95e4bda2cd00907ff603c38683de",
+    "sha256": "c7dc72aa8dfde0c238bd42fe58f26c0866358d57c28590adb7acd409a7d34656"
+  },
+  {
+    "file": "openalex-citations.json.gz",
+    "url": "https://api.openalex.org/works?filter=cites:W2098439025&per-page=100&select=id,doi,display_name,locations",
+    "original_sha256": "74b4b47359d67b14b3188e6ef7af5378121439178a0da5971cfea3a47fcec557",
+    "sha256": "1dd3712735950d7f0fa3eabdb81b36a844c32ac43c20f6888b3f9fb59faef7de"
+  },
+  {
+    "file": "marine-regions-avempace.json.gz",
+    "url": "https://www.marineregions.org/rest/getGazetteerRecordsByName.json/Avempace/?like=true&fuzzy=false",
+    "original_sha256": "de571c0cac9f685e4348d0f73530465dcb2fdd8d94e5c194dd6941549b4637e5",
+    "sha256": "ee13f21274ad3704ac34a86f5d2e4dbe26807c9e6c8b8714843d6f72de9e4cbd"
+  },
+  {
+    "file": "gofas.html.gz",
+    "url": "https://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/download/1561/1845?inline=1",
+    "original_sha256": "26f12a51d473bba1141819a5fc3d77c46d9ce45bf844e1c104f8b464d1572dce",
+    "sha256": "b6f951bc96ad9fa6b61fb5c0c411d4c2b122aff2a595f54f2ef244a72c1caa0e"
+  },
+  {
+    "file": "gbif-ab-all.json.gz",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=5729090&decimal_longitude=-6,37&decimal_latitude=30,46&limit=300",
+    "sha256": "0b8813075c50735b7a55c61be8c7b83cbaaf7bf94e37ce2a3dbd598c50e7f5c1"
+  },
+  {
+    "file": "gbif-star-all.json.gz",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=9773472&decimal_longitude=-6,37&decimal_latitude=30,46&limit=300",
+    "sha256": "c78780de77e3825af1d84893d303b4b88ed2a170c17208b735ae445cb545cad6"
+  },
+  {
+    "file": "macrosoft.zip",
+    "url": "https://ipt.medobis.eu/archive.do?r=macrosoft",
+    "sha256": "0707906296a28a08e2cd98f590979329d80230940faf37d35826a87fa9523f25"
+  },
+  {
+    "file": "giacobbe-2020-extract.pdf",
+    "url": "https://www.revistas.usp.br/paz/article/download/173500/165122",
+    "sha256": "ad0528ff639537c7ae7c0f014ae06c7992aef9a30f337101ae458dc561046ce7",
+    "original_sha256": "592aa8caa4eb1382ca2fb91933917fa43a0f65eece91c803febf4ea7c46ad665",
+    "pdf_pages_one_based": [
+      1,
+      5
+    ]
+  },
+  {
+    "file": "crossref-gofas.json",
+    "url": "https://api.crossref.org/works/10.3989/scimar.04097.27A",
+    "sha256": "9d9ac3d01460b4a8644b885203790cc2e763a56e62950dda2c34671c01e5cd7f"
+  },
+  {
+    "file": "crossref-pedrouzo.json",
+    "url": "https://api.crossref.org/works/10.1080/00222933.2014.959576",
+    "sha256": "a45caa09815fef09364f68e28ecf5a1b9255614bf0885508997b71118c25e146"
+  },
+  {
+    "file": "worms-melanella.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Melanella%20scarifata?like=false&marine_only=true",
+    "sha256": "00387a1b125e9b3bb9b65c3f87718fcb6e72af39d3bfc6e59db538c9f4f4c335"
+  },
+  {
+    "file": "worms-graphis.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Graphis%20pruinosa?like=false&marine_only=true",
+    "sha256": "437c81ac4289562b1223c9d7888540b58b199e388f51ba6cfa407e14bc05bedd"
+  },
+  {
+    "file": "gbif-mncn60140.json",
+    "url": "https://api.gbif.org/v1/occurrence/search?catalog_number=15.05%2F60140H&limit=100",
+    "sha256": "16004ddeb6b1eb033e3665fa6082d9cdd36533ce1f36272a2a95f5664f1b9dcd"
+  },
+  {
+    "file": "gbif-mncn60139.json",
+    "url": "https://api.gbif.org/v1/occurrence/search?catalog_number=15.05%2F60139&limit=100",
+    "sha256": "16004ddeb6b1eb033e3665fa6082d9cdd36533ce1f36272a2a95f5664f1b9dcd"
+  },
+  {
+    "file": "gbif-name-melanella.json",
+    "url": "https://api.gbif.org/v1/species/match?name=Melanella%20scarifata",
+    "sha256": "32ea40204cd0e1eea30db8f37d12413e982415c03513edb60f39c2f05b81083a"
+  },
+  {
+    "file": "gbif-name-graphis.json",
+    "url": "https://api.gbif.org/v1/species/match?name=Graphis%20pruinosa",
+    "sha256": "eaea87b8c44a9a96bf99da8d63365b5337bf20a65adeab89f1127ff97b75ad80"
+  },
+  {
+    "file": "exact-acteon-pusillus.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Acteon%20pusillus?like=false&marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "exact-callumbonella-suturalis.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Callumbonella%20suturalis?like=false&marine_only=false",
+    "sha256": "1841442355efe8997d2dcc062a44c4c6288b1611420956387e27929e4049f48b"
+  },
+  {
+    "file": "exact-dentalium-quinquangulare.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Dentalium%20quinquangulare?like=false&marine_only=false",
+    "sha256": "180d897ba708e55fbc9300a1829da6327214c3ec7628d5d9d75d27a08bdfbd17"
+  },
+  {
+    "file": "exact-lepetella-laterocompressa.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lepetella%20laterocompressa?like=false&marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "exact-limea-crassa.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Limea%20crassa?like=false&marine_only=false",
+    "sha256": "dbe09ecab30cbaa5b47cd7431c8ac6fc6f25d168993c495478a8ece71eee430f"
+  },
+  {
+    "file": "exact-limopsis-minuta.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Limopsis%20minuta?like=false&marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "exact-limopsis-pygmaea.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Limopsis%20pygmaea?like=false&marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "exact-pagodula-echinata.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pagodula%20echinata?like=false&marine_only=false",
+    "sha256": "0fc8d2ee27b8c7c3f077f339934b44296d5bdf2a4b846f5657f1e839b6d63bf5"
+  },
+  {
+    "file": "exact-policordia-gemma.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Policordia%20gemma?like=false&marine_only=false",
+    "sha256": "a811751bfdce7d3b75fd40ce19abe878090736e05c0e60540478e2702056da45"
+  },
+  {
+    "file": "exact-raphitoma-echinata.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Raphitoma%20echinata?like=false&marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "exact-scissurella-aspera.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Scissurella%20aspera?like=false&marine_only=false",
+    "sha256": "36e640ce121f2fb2d524d9908fff923827da2a109e5a0cabf7039e4d441d5447"
+  },
+  {
+    "file": "exact-spirotropis-modiolus.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Spirotropis%20modiolus?like=false&marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "exact-teretia-anceps.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Teretia%20anceps?like=false&marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "exact-teretia-teres.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Teretia%20teres?like=false&marine_only=false",
+    "sha256": "b7c1f007d56829f4d0f6bd25ce44a9fdd3b2a2698b395709904653a6ddc3bddc"
+  },
+  {
+    "file": "exact-tornatella-pusilla.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Tornatella%20pusilla?like=false&marine_only=false",
+    "sha256": "b7253a7cd95e783c4cbd80debc4782e5d562b8166c115d61a9406cea574a6bc8"
+  },
+  {
+    "file": "exact-trophonopsis-muricata.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Trophonopsis%20muricata?like=false&marine_only=false",
+    "sha256": "c9e53e11e68c7a6ad93578a4bccb74f6ba9c316a19bec9e5954be6e1ca55a020"
+  },
+  {
+    "file": "idbyname-Lepetella-laterocompressa.json",
+    "url": "https://www.marinespecies.org/rest/AphiaIDByName/Lepetella%20laterocompressa?marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "idbyname-Limopsis-minuta.json",
+    "url": "https://www.marinespecies.org/rest/AphiaIDByName/Limopsis%20minuta?marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "idbyname-Raphitoma-echinata.json",
+    "url": "https://www.marinespecies.org/rest/AphiaIDByName/Raphitoma%20echinata?marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "idbyname-Spirotropis-modiolus.json",
+    "url": "https://www.marinespecies.org/rest/AphiaIDByName/Spirotropis%20modiolus?marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "idbyname-Teretia-anceps.json",
+    "url": "https://www.marinespecies.org/rest/AphiaIDByName/Teretia%20anceps?marine_only=false",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

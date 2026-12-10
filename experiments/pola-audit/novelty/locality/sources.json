@@ -1,0 +1,27 @@
+{
+  "retrieved": "2026-11-25",
+  "relief": {
+    "west-start": {
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A-3.9763333333333333%2C%22y%22%3A36.351333333333336%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "726890d920bfff6044e6e4adc9f6a2179633ffc484fe2953039e8e84e64d8e80"
+    },
+    "west-end": {
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A-3.967833333333333%2C%22y%22%3A36.351%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "8644ea761ff29f8f79adfb52161ced2a0dddf6d14af4abebe769445cd13df063"
+    },
+    "east-start": {
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A3.9763333333333333%2C%22y%22%3A36.351333333333336%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "33ea5f30579e2fca5037178eab6db0cd972b3761f4168455cc2dbcaa6d29864b"
+    },
+    "east-end": {
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A3.967833333333333%2C%22y%22%3A36.351%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "845c20b2d53c45ec0b4399bae31546b5d06aa6a88155028d1fafc3ff9ff42e90"
+    }
+  },
+  "map": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+    "upstream_sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+    "local_sha256": "69705bbca53c10fbd0d829cd801db502aa9c1865bd22fa146c0ee40967237309",
+    "selection": "Polygons with a vertex inside 10 W\u201310 E, 32\u201343 N for Spain, Morocco, Algeria, France, Tunisia, Portugal, UK and Gibraltar; coastlines from admin-0 Natural Earth 1:50m."
+  }
+}

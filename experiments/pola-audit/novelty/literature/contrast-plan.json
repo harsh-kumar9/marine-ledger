@@ -1,0 +1,8 @@
+{
+  "origin": "Exploratory cross-basin transfer proposed after finding the published focal co-catch but before resolving names or examining group overlaps. The ten Pola counts and group labels were already known. The Alboran focal pair, the article summary and a few incidental species were seen.",
+  "exposure": "Marenzeller's feather-star report in the fixed ten 1893 Sturany hauls containing focal Abra material.",
+  "eligibility": "Exclude the focal Abra. Test each other printed species entry once per haul. Station 229 has no eligible entry. Where species-level historical mappings remain unsupported, retain the original row for sensitivity and exclude it from the primary denominator. Tally repeated taxon concepts in two printed entries separately in the primary and deduplicate within station in a sensitivity analysis.",
+  "primary": "Positive minus unlisted difference in equally weighted per-haul fractions of the other historical molluscs also collected live in the 2009 Alboran BT04 sample, using Table 2, including live-collected species in its sieved sediment fraction. The predicted sign is positive.",
+  "comparators": ["Also compare matches to shell-only species and any species in Table 2.", "Repeat after excluding prolific station 213.", "Separate known marked and unmarked eastern entries.", "Examine worst-case unresolved names; no inference to other banks from one western trawl."],
+  "controls": ["The focal pair's 2009 co-capture should be recovered independently of the nonfocal test.", "Do not treat a shell-only reference as a live match. Read the literal live and shell table columns, including presence codes."]
+}

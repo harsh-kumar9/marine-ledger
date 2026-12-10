@@ -1,0 +1,76 @@
+[
+  {
+    "file": "sources/forbes-extract.pdf",
+    "url": "https://archive.org/details/reportofbritisha43cork",
+    "notes": "Natural History Museum London copy, original I/II title in 1844. Extract contains printed pp. 130, 147–148, 168, 180–185. Download mirror https://file.iflora.cn/fastdfs/group1/M00/64/20/wKhnoV2JTjKAYCv4AYtuShy6Xj4909.pdf. Original SHA256 91115a6627ed43766e2bc171ea9cb116b1a3ca32929ffd571b7c99973dc1cb60",
+    "sha256": "30d75aaa259c60a8887177a18595469fb22ab8b9571007027d60663dc1baaf82"
+  },
+  {
+    "file": "sources/mollusca-forbes-v2.4.zip",
+    "url": "https://ipt.medobis.eu/archive.do?r=mollusca_forbes&v=2.4",
+    "notes": "HCMR sampling event dataset, version 2.4. Dataset DOI 10.25607/dppswx.",
+    "sha256": "986d0be08a7d6bd467abde1092300aabf84dc8d3f27cd6931772e23aae18bc2b"
+  },
+  {
+    "file": "sources/nhmuk-1961116-gbif.json",
+    "url": "https://api.gbif.org/v1/occurrence/1056895223",
+    "notes": "Natural History Museum London specimen record.",
+    "sha256": "971af0fdf614e0e60d85833e87814c51c780a4c2db1dbc11c4b73dcd08d7e395"
+  },
+  {
+    "file": "sources/nhmuk-1961116-verbatim.json",
+    "url": "https://api.gbif.org/v1/occurrence/1056895223/verbatim",
+    "notes": "Verbatim provider Darwin Core data with CC BY media reference to page 73 of the Mollusca register.",
+    "sha256": "5886644abf4e6726918cc3aeee3a1b6b555aa1c8ddec70861b0862c45f41290a"
+  },
+  {
+    "url": "https://www.vliz.be/imisdocs/publications/ocrd/307567.pdf#page=60",
+    "notes": "Smaldon, Heppell & Watt (1976), printed pp. 54–55, PDF pp. 60–61. Entry and originally dated exclusion. Original PDF SHA256 ba726d4e334c020fcca1800ba792bd65d70b74528b025649017160bde13216c2"
+  },
+  {
+    "url": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1843/page/75/mode/1up",
+    "notes": "Forbes, 13 June 1843, PZS 11, p.75. Retrieved complete OCR, section starting “The following Notes”. OCR SHA256 06a21d7dbefb0f75f4ff8000939b34620da11b8629ac4be6b54172fdb401d26d"
+  },
+  {
+    "url": "https://archive.org/details/xanthianmarblest00fell",
+    "notes": "Charles Fellows (1843), The Xanthian Marbles, pp. 13–14, itinerary from Rhodes, landing at Kalamaky before Beacon sails to Macry."
+  },
+  {
+    "url": "https://archive.org/details/travelsinlyciami01spra/page/5/mode/1up",
+    "notes": "Spratt & Forbes (1847), Travels in Lycia, volume 1 p.5, Xanthian coast in last week of December, sailing to Macri."
+  },
+  {
+    "url": "https://data.nhm.ac.uk/media/1ec63510-fabc-49c1-8cae-3d92c47f1799",
+    "notes": "The Trustees of the Natural History Museum London, CC BY 4.0, original register, p.73, 1961/116. Inspected 1440 x 1115 public image. SHA256 1358a30ddfcec5f04932a9e1728dab7a2e74ae8c75a0cb3adf9bac0a92235a5b"
+  },
+  {
+    "url": "https://sedici.unlp.edu.ar/handle/10915/169834",
+    "notes": "Recent taxonomic thesis calls NHMUK 1961116 holotype and says it was not examined, p.112. Museum public record supports generic Type only."
+  },
+  {
+    "url": "https://doi.org/10.1038/008189a0",
+    "notes": "1873 Nature explicitly recounts only two living molluscs at the deepest Forbes station."
+  },
+  {
+    "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=540162",
+    "notes": "WoRMS/MolluscaBase historical synonym Ligula profundissima, checked against frozen project synonym list."
+  },
+  {
+    "url": "https://www.biodiversitylibrary.org/page/32372965",
+    "notes": "Sturany station 197, 1893, nominal 608 m. Asterisk definition is p.4, https://www.biodiversitylibrary.org/page/32372967 ."
+  },
+  {
+    "file": "sources/memoir-extract.pdf",
+    "url": "https://archive.org/details/b21936286/page/301/mode/1up",
+    "notes": "Wilson and Geikie (1861), relevant printed pp. 297–298 and 301–302 for the separate Isabella survey, December 23 last sounding, Rhodes on Christmas Eve, and meeting with Beacon December 29.",
+    "sha256": "9ee922536676e9d0542770266bb7edc7cb92dab3e304f7702806c11473c38b8f",
+    "original_sha256": "e9d58c033a59c2c6a47cf9799775339802c3d77d333f6cd128d40ffa846895b2"
+  },
+  {
+    "file": "sources/hoskyn-extract.pdf",
+    "url": "https://doi.org/10.2307/1797993",
+    "notes": "Hoskyn (1842), primary firsthand survey narrative, printed pp. 152,157. Isabella dredging campaign and dated December 29 reunion in 1841. Download https://archive.org/download/jstor-1797993/1797993.pdf.",
+    "sha256": "2cded698dd2e4199b698216f2d89e34d572f9b0fbcc08314aeeec1e71dcfa637",
+    "original_sha256": "ee7a305ff63de50fd29807df79ecf3a3137b4aabb3153fdb1f8fbae3c82c1f1f"
+  }
+]

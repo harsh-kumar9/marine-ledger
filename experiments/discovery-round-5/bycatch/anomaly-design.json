@@ -1,0 +1,5 @@
+{
+  "trigger": "While transcribing the observer stations, Table II also printed exactly duplicated Cladocora debilis station 163 and Lophelia pertusa station 169 entries. Table I assigned Javania cailleti station 158 (a July 1987 Pires record) a 180 m depth at 34°23.02′ S, 44°24.08′ W, far east of other local stations.",
+  "test": "Check repetitions and numerical consequences against the primary 2008 and 2009 tables and any earlier compilation; do not remove an arithmetic duplicate if the text or distinct vouchers supports two samples. Independently test the Javania location against the cited Pires 1997 account, complete museum query for this taxon or historical date, bathymetry, and contemporaneous specimens. Do not select an alternative latitude from depth alone. Evaluate whether a correction shifts the study's southernmost station and whether it changes the known species range.",
+  "coverage": "Keep archival joins conditional where date, depth, vessel or specimen count conflicts. Record every candidate for the date and species, including same-date near misses."
+}

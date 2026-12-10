@@ -1,0 +1,61 @@
+# Numbered Adriatic accounts represented in the provider, read on the printed pages.
+# Account | printed page | representative occurrence suffixes, one per DISTINCT provider AphiaID | name and authorship in the heading | stations printed in account
+1|25|255|Trophon barvicensis Johnst.|292
+2|25|198|Trophon vaginatus Jan.|259 293
+3|25|175|Trophon muricatus Montagu|243
+4|25|176|Coralliophila lamellosa Jan.|243 271
+5|25|177|Fusus craticulatus Brocchi nov. var. pianosana m.|243
+6|26|165|Fusus rostratus Oliv.|238 243 247 251 255 259 260 267 274 292 293 298 399
+7|26|179 212|Nassa limata Chemn.|243 251 267 285 292 293 298 301 399
+8|26|202|Mitrella scripta L.|260
+9|26|203|Mitrella decollata Brus.|260
+10|27|278|Cassidaria tyrrhena Chemn.|315 365
+11|27|180|Natica fusca Blainv.|243 251 274 292 298
+12|27|236|Pleurotoma emendatum Monter.|279
+13|27|250|Defrancia gracilis Montagu|285
+14|27|181|Aporrhais pes-pelecani L.|243 298
+15|27|182|Trivia europaea Montagu|243
+16|27|243|Cerithium (Bittium) reticulatum Da Costa|284
+17|28|244|Triforis perversus L.|284
+18|28|166|Turritella communis Riss.|239
+19|28|223|Turritella triplicata Brocchi|243 271 285
+20|28|167|Calyptraea chinensis L.|239 292
+21|28|172|Capulus hungaricus L.|240
+22|28|204|Turbo (Bolma) rugosus L.|260
+23|28|197|Trochus (Zizyphinus) granulatus Born|255
+24|28|209|Trochus (Gibbula) magus L.|261
+25|28|240|Trochus (Zizyphinus) millegranus Phil.|283
+26|28|205|Trochus (Jujubinus) igneus Monter. in coll.|260
+27|29|206|Trochus (Zizyphinus) zizyphinus L.|260
+28|29|207|Clanculus corallinus Gmelin|260
+29|29|208|Emarginula cancellata Phil.|260
+31|29|192|Scaphander lignarius L.|243 251 259 260 292
+32|29|168|Doridium membranaceum Meckel|239
+33|29|184|Pleurobranchus plumula Flem.|243 247
+34|29|185|Oscanius membranaceus Monter. (tuberculatus Meckel)|247
+35|29|241|Doriopsilla areolata Bergh|283
+36|29|173|Euplocamus croceus Phil.|240 243 271
+37|29|273 288|Dentalium (Antalis) agile Sars.|298 315 318 378 379 385 389
+38|29|213|Dentalium (Antalis) panormitanum Chenu|267 271
+39|29|280|Xylophaga dorsalis Turton|316 365
+40|30|186|Syndosmya longicallis Scacchi|247 267 274 279 298 318
+41|30|187|Corbula gibba Oliv.|243 247 267
+42|30|188|Neaera cuspidata Hinds|247 267
+43|30|238|Neaera rostrata Spengler|279 378
+44|30|217|Solecurtus coarctatus Gmelin|267
+45|30|226|Cytherea mediterranea Tib.|271
+46|30|245|Venus fasciata Donovan|284
+47|30|193|Venus ovata Pennant|243 251 267 284 285 292 293
+49|30|227|Isocardia cor L.|271
+50|30|194 219|Cardita aculeata Poli|243 251 267 271 283 285
+52|30|169|Nucula sulcata Bronn|239 243 251 267 274 279 292
+53|31|247|Arca tetragona Poli|284
+54|31|229|Arca lactea L.|271 292
+55|31|275|Arca scabra Poli|298
+56|31|276|Pecten bruei Payr.|298 385
+57|31|248|Pecten jacobaeus Linné|284
+58|31|230|Pecten inflexus Poli|243 271
+59|31|170|Pecten opercularis L.|239 260 267 271 285
+60|32|210|Pecten pusio L.|260 261
+61|32|174|Pecten testae Bivona|240 243 260
+63|32|171|Anomia ephippium L.|239 243 292

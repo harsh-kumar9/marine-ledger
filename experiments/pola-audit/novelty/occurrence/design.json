@@ -1,0 +1,6 @@
+{
+  "question": "Do independent public sampling events in the Mediterranean recover the focal bivalve Abra longicallus and feather star Leptometra phalangium together? Which independent recoveries specify live bivalves?",
+  "prior": "The Pola station pattern is known. An independent Alboran paper surfaced before the OBIS results were opened. Treat that published haul as a positive comparison, not a new detection.",
+  "selection": "Screen both accepted WoRMS species within 5.8 W to 36 E, 30 to 46 N. Inspect the overlapping source datasets. Use exact provider event IDs where meaningful and independently check names, date and position, plus depth or station. Reused generic event codes cannot establish matches. For records without event IDs, a joint source, location, date and depth is a candidate pending source validation. Distinguish the Atlantic, Marmara and other marginal waters from Mediterranean hauls.",
+  "inference": "Modern occurrence links alone can show a published same-haul collection. For the live comparison require individually explicit animal condition, preserved live tissues, or a sampling protocol that demonstrably discards dead shells. Presence-only or selectively published data cannot provide genuine absence denominators. For a distinct candidate estimate same-haul detection on non-Pola evidence and check the source for prior publication."
+}

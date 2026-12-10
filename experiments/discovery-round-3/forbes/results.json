@@ -1,0 +1,1779 @@
+{
+  "archive_sha256": "986d0be08a7d6bd467abde1092300aabf84dc8d3f27cd6931772e23aae18bc2b",
+  "archive_counts": {
+    "events": 17,
+    "occurrences": 530,
+    "event_only_measurements": 442
+  },
+  "table_totals": {
+    "zero_live": 124,
+    "positive_live": 26,
+    "uncertain_zero": 1
+  },
+  "focal": [
+    {
+      "fathoms": 140,
+      "metres": 256.032,
+      "date_print": "August 2, 1841",
+      "date_provider": "1841-08-02",
+      "name": "Ligula profundissima",
+      "live": "2",
+      "dead": "5-17'",
+      "status": "positive_live",
+      "provider_id": "MED-AegeanMolluscaAndRadiata_433",
+      "provider_status": "present",
+      "provider_remarks": "new"
+    },
+    {
+      "fathoms": 150,
+      "metres": 274.32,
+      "date_print": "Sept. 17, 1841",
+      "date_provider": "1841-09-17",
+      "name": "Ligula profundissima",
+      "live": "0",
+      "dead": "1-15'",
+      "status": "zero_live",
+      "provider_id": "MED-AegeanMolluscaAndRadiata_471",
+      "provider_status": "present",
+      "provider_remarks": ""
+    },
+    {
+      "fathoms": 185,
+      "metres": 338.328,
+      "date_print": "Dec. 23, 1843",
+      "date_provider": "1843-12-23",
+      "name": "Ligula profundissima",
+      "live": "1",
+      "dead": "3-15'",
+      "status": "positive_live",
+      "provider_id": "MED-AegeanMolluscaAndRadiata_499",
+      "provider_status": "present",
+      "provider_remarks": ""
+    },
+    {
+      "fathoms": 230,
+      "metres": 420.624,
+      "date_print": "Nov. 25, 1841",
+      "date_provider": "1841-11-25",
+      "name": "Ligula profundissima",
+      "live": "0",
+      "dead": "3'",
+      "status": "zero_live",
+      "provider_id": "MED-AegeanMolluscaAndRadiata_521",
+      "provider_status": "present",
+      "provider_remarks": "new"
+    }
+  ],
+  "samples": {
+    "XII": {
+      "fathoms": 105,
+      "date_print": "Sept. 16, 1841",
+      "locality_print": "Off Ananas Rocks",
+      "provider_id": "Off Ananas Rocks_1841-09-16_192.024",
+      "date_provider": "1841-09-16",
+      "metres": 192.024,
+      "table": [
+        {
+          "name": "Terebratula vitrea",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_351",
+          "provider_status": "present",
+          "provider_remarks": "dead and worn"
+        },
+        {
+          "name": "Terebratula truncata",
+          "live": "30",
+          "dead": "100-20'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_352",
+          "provider_status": "present",
+          "provider_remarks": "of all ages"
+        },
+        {
+          "name": "Terebratula detruncata",
+          "live": "100–",
+          "dead": "400-6'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_353",
+          "provider_status": "present",
+          "provider_remarks": "of all ages"
+        },
+        {
+          "name": "Terebratula seminulum",
+          "live": "18",
+          "dead": "10-8'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_354",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Terebratula appressa",
+          "live": "1",
+          "dead": "0",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_355",
+          "provider_status": "present",
+          "provider_remarks": "adhering to T. vitrea."
+        },
+        {
+          "name": "Crania ringens",
+          "live": "0",
+          "dead": "6'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_356",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Lima elongata",
+          "live": "0",
+          "dead": "5'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_357",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Pecten concentricus",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_358",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Pecten fenestratus",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_359",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Spondylus gussonii",
+          "live": "1",
+          "dead": "1'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_360",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Arca lactea",
+          "live": "1",
+          "dead": "7'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_361",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Arca scabra",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_362",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Neaera cuspidata",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_363",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Neaera attenuata",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_364",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Fusus echinatus",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_365",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Pleurotoma crispata",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_366",
+          "provider_status": "present",
+          "provider_remarks": "hitherto known only fossil"
+        },
+        {
+          "name": "Pleurotoma marivignae",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_367",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Pleurotoma abyssicola",
+          "live": "0",
+          "dead": "4",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_368",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Mitra phillipiana",
+          "live": "0",
+          "dead": "4",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_369",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Cerithium lima",
+          "live": "0",
+          "dead": "8",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_370",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Trochus tinei",
+          "live": "0",
+          "dead": "6",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_371",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Trochus exiguus",
+          "live": "1",
+          "dead": "9",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_372",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Turbo sanguineus",
+          "live": "0",
+          "dead": "24",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_373",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Rissoa reticulata",
+          "live": "4",
+          "dead": "11",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_374",
+          "provider_status": "present",
+          "provider_remarks": "hitherto known only fossil in the Mediterranean basin"
+        },
+        {
+          "name": "Emarginula elongata",
+          "live": "0",
+          "dead": "8",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_375",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Pileopsis hungarica",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_376",
+          "provider_status": "present",
+          "provider_remarks": "small"
+        },
+        {
+          "name": "Lottia unicolor",
+          "live": "1",
+          "dead": "24'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_377",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Atlanta peronii",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_378",
+          "provider_status": "present",
+          "provider_remarks": "encrusted with nullipore, and thus rendered solid"
+        },
+        {
+          "name": "Hyalaea gibbosa",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_379",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Cleodora pyramidata",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_380",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Criseis clava",
+          "live": "0",
+          "dead": "7",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_381",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Criseis spinifera",
+          "live": "0",
+          "dead": "10",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_382",
+          "provider_status": "present",
+          "provider_remarks": ""
+        }
+      ],
+      "notes": [
+        {
+          "name": "Pectinura vestita",
+          "status": "unspecified",
+          "material_or_quantity": "one",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_383",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Echinocyamus",
+          "status": "dead",
+          "material_or_quantity": "many",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_384",
+          "provider_remarks": "many, dead"
+        },
+        {
+          "name": "Cidaris",
+          "status": "living",
+          "material_or_quantity": "young",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_385",
+          "provider_remarks": "young, alive"
+        },
+        {
+          "name": "Echinus monilis",
+          "status": "living and dead",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_386",
+          "provider_remarks": "alive and dead"
+        },
+        {
+          "name": "zoophyte",
+          "status": "unspecified",
+          "material_or_quantity": "four species",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_387",
+          "provider_remarks": "four species"
+        },
+        {
+          "name": "Serpula",
+          "status": "unspecified",
+          "material_or_quantity": "several species",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_388",
+          "provider_remarks": "several species"
+        },
+        {
+          "name": "Balanus",
+          "status": "fragment",
+          "material_or_quantity": "fragment",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_389",
+          "provider_remarks": "fragments"
+        },
+        {
+          "name": "crabs",
+          "status": "unspecified",
+          "material_or_quantity": "small",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_390",
+          "provider_remarks": "small"
+        },
+        {
+          "name": "Foraminifera",
+          "status": "unspecified",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_391",
+          "provider_remarks": ""
+        }
+      ],
+      "table_counts": {
+        "zero_live": 23,
+        "positive_live": 9
+      },
+      "provider_counts": {
+        "occurrences": 41,
+        "event_only_measurements": 33
+      }
+    },
+    "XIII": {
+      "fathoms": 110,
+      "date_print": "Sept. 2",
+      "locality_print": "Channel between the Morea and Cerigo",
+      "provider_id": "Morea and Cerigo Channel_09-02_201.168",
+      "date_provider": "1841-01-01/1843-12-31",
+      "metres": 201.168,
+      "table": [
+        {
+          "name": "Pecten similis",
+          "live": "0",
+          "dead": "10'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_392",
+          "provider_status": "present",
+          "provider_remarks": "new to Mediterranean"
+        },
+        {
+          "name": "Lima elongata",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_393",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Lima crassa",
+          "live": "0",
+          "dead": "4'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_394",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Nucula polii",
+          "live": "0",
+          "dead": "5'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_395",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Nucula striata",
+          "live": "1",
+          "dead": "6'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_396",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Arca lactea",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_397",
+          "provider_status": "present",
+          "provider_remarks": "young shell"
+        },
+        {
+          "name": "Poromya anatinoides",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_398",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Neaera costellata",
+          "live": "2",
+          "dead": "4'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_399",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Neaera cuspidata",
+          "live": "1",
+          "dead": "2'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_400",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hiatella rugosa",
+          "live": "0",
+          "dead": "frag.",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_401",
+          "provider_status": "present",
+          "provider_remarks": "full grown, fragment"
+        },
+        {
+          "name": "Pandora obtusa",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_402",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Kellia abyssicola",
+          "live": "0",
+          "dead": "8'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_403",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Cardium minimum",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_404",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Rissoa reticulata",
+          "live": "0",
+          "dead": "6",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_405",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Bulla utriculus",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_406",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Trochus millegranus",
+          "live": "1",
+          "dead": "1",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_407",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Parthenia ventricosa",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_408",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Dentalium quinquangulare",
+          "live": "0",
+          "dead": "4",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_409",
+          "provider_status": "present",
+          "provider_remarks": "hitherto fossil"
+        },
+        {
+          "name": "Atlanta peronii",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_410",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Ladas planorboides",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_411",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "? Limacina minuta",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_412",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea gibbosa",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_413",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea vaginellina",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_414",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Cleodora pyramidata",
+          "live": "0",
+          "dead": "4",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_415",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "3 species of Criseis ?",
+          "live": "0",
+          "dead": "...",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_416",
+          "provider_status": "present",
+          "provider_remarks": "three species, abundant"
+        }
+      ],
+      "notes": [
+        {
+          "name": "Ditrupa subulata",
+          "status": "unspecified",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_417",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Ditrupa pusilla",
+          "status": "living",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_418",
+          "provider_remarks": "Alive"
+        },
+        {
+          "name": "Crustacea",
+          "status": "unspecified",
+          "material_or_quantity": "several small species",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_419",
+          "provider_remarks": "several small species"
+        },
+        {
+          "name": "Amphiura chiagi",
+          "status": "unspecified",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_420",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Cidaris",
+          "status": "body part",
+          "material_or_quantity": "spines",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_421",
+          "provider_remarks": "spines"
+        }
+      ],
+      "table_counts": {
+        "zero_live": 21,
+        "positive_live": 4
+      },
+      "provider_counts": {
+        "occurrences": 30,
+        "event_only_measurements": 23
+      }
+    },
+    "XIV": {
+      "fathoms": 140,
+      "date_print": "August 2, 1841",
+      "locality_print": "Off Island of Amorgo",
+      "provider_id": "Amorgo_1841-08-02_256.032",
+      "date_provider": "1841-08-02",
+      "metres": 256.032,
+      "table": [
+        {
+          "name": "Anomia polymorpha",
+          "live": "0",
+          "dead": "1-4",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_422",
+          "provider_status": "present",
+          "provider_remarks": "perhaps a straggler"
+        },
+        {
+          "name": "Lima elongata",
+          "live": "0",
+          "dead": "12'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_423",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Lima crassa",
+          "live": "0",
+          "dead": "5'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_424",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Pecten similis",
+          "live": "0",
+          "dead": "30'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_425",
+          "provider_status": "present",
+          "provider_remarks": "new to Mediterranean"
+        },
+        {
+          "name": "Pecten dumasii",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_426",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Pecten fenestratus",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_427",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Nucula polii",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_428",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Arca tetragona",
+          "live": "1",
+          "dead": "1",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_429",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Arca lactea",
+          "live": "0",
+          "dead": "10'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_430",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Cardium minimum",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_431",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Kellia abyssicola",
+          "live": "3",
+          "dead": "2-4'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_432",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Ligula profundissima",
+          "live": "2",
+          "dead": "5-17'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_433",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Neaera costellata",
+          "live": "0",
+          "dead": "7'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_434",
+          "provider_status": "present",
+          "provider_remarks": "hitherto known only fossil"
+        },
+        {
+          "name": "Neaera cuspidata",
+          "live": "1",
+          "dead": "12'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_435",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Murex vaginatus",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_436",
+          "provider_status": "present",
+          "provider_remarks": "hitherto known only fossil"
+        },
+        {
+          "name": "Cerithium lima",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_437",
+          "provider_status": "present",
+          "provider_remarks": "a straggler"
+        },
+        {
+          "name": "Rissoa ovatella",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_438",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Parthenia ventricosa",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_439",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Eulima subulata",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_440",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Eulima distorta",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_441",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Dentalium quinquangulare",
+          "live": "2",
+          "dead": "30",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_442",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Bulla utriculus",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_443",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Carinaria mediterranea",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_444",
+          "provider_status": "present",
+          "provider_remarks": "small"
+        },
+        {
+          "name": "Atlanta peronii",
+          "live": "0",
+          "dead": "6",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_445",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "? Limacina minuta",
+          "live": "0",
+          "dead": "8",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_446",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Hyalaea gibbosa",
+          "live": "0",
+          "dead": "10",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_447",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea vaginellina",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_448",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Criseis clava",
+          "live": "0",
+          "dead": "40",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_449",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Criseis spinifera",
+          "live": "0",
+          "dead": "100",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_450",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Criseis striata",
+          "live": "0",
+          "dead": "4",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_451",
+          "provider_status": "present",
+          "provider_remarks": ""
+        }
+      ],
+      "notes": [
+        {
+          "name": "Idmonea",
+          "status": "unspecified",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_452",
+          "provider_remarks": "and another zoophyte not specified"
+        },
+        {
+          "name": "another zoophyte",
+          "status": "unspecified",
+          "material_or_quantity": "",
+          "provider_id": null,
+          "provider_remarks": null
+        },
+        {
+          "name": "Ophiura abyssicola",
+          "status": "living",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_453",
+          "provider_remarks": "alive"
+        },
+        {
+          "name": "Brissus",
+          "status": "fragment",
+          "material_or_quantity": "fragments",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_454",
+          "provider_remarks": "fragments"
+        },
+        {
+          "name": "Serpula",
+          "status": "unspecified",
+          "material_or_quantity": "one species",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_455",
+          "provider_remarks": "one species"
+        },
+        {
+          "name": "Ditrupa pusilla",
+          "status": "unspecified",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_456",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Crustacea",
+          "status": "unspecified",
+          "material_or_quantity": "three species",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_457",
+          "provider_remarks": "three species"
+        }
+      ],
+      "table_counts": {
+        "zero_live": 25,
+        "positive_live": 5
+      },
+      "provider_counts": {
+        "occurrences": 36,
+        "event_only_measurements": 30
+      }
+    },
+    "XV": {
+      "fathoms": 150,
+      "date_print": "Sept. 17, 1841",
+      "locality_print": "Off Milo",
+      "provider_id": "Off Milo_1841-09-17_274.32",
+      "date_provider": "1841-09-17",
+      "metres": 274.32,
+      "table": [
+        {
+          "name": "Pecten similis",
+          "live": "0",
+          "dead": "30'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_458",
+          "provider_status": "present",
+          "provider_remarks": "new to Mediterranean"
+        },
+        {
+          "name": "Pecten concentricus",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_459",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Pecten dumasii",
+          "live": "0",
+          "dead": "frag.",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_460",
+          "provider_status": "present",
+          "provider_remarks": "fragment"
+        },
+        {
+          "name": "Lima elongata",
+          "live": "0",
+          "dead": "8'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_461",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Lima crassa",
+          "live": "0",
+          "dead": "8'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_462",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Arca lactea",
+          "live": "0",
+          "dead": "10'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_463",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Arca scabra",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_464",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Poromya anatinoides",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_465",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Kellia abyssicola",
+          "live": "0?",
+          "dead": "10-50'",
+          "status": "uncertain_zero",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_466",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Neaera cuspidata",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_467",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Neaera costellata",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_468",
+          "provider_status": "present",
+          "provider_remarks": "hitherto known only as fossil"
+        },
+        {
+          "name": "Neaera abbreviata",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_469",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Cardita squamosa",
+          "live": "0",
+          "dead": "1'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_470",
+          "provider_status": "present",
+          "provider_remarks": "a young valve"
+        },
+        {
+          "name": "Ligula profundissima",
+          "live": "0",
+          "dead": "1-15'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_471",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Crania ringens",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_472",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Terebratula detruncata",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_473",
+          "provider_status": "present",
+          "provider_remarks": "stragglers"
+        },
+        {
+          "name": "Murex vaginatus",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_474",
+          "provider_status": "present",
+          "provider_remarks": "and two fragments (hitherto fosssil)"
+        },
+        {
+          "name": "Fusus muricatus",
+          "live": "0",
+          "dead": "4",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_475",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Marginella clandestina",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_476",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Rissoa reticulata",
+          "live": "0",
+          "dead": "12",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_477",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Rissoa ovulata",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_478",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Parthenia ventricosa",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_479",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Cerithium lima",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_480",
+          "provider_status": "present",
+          "provider_remarks": "straggler?"
+        },
+        {
+          "name": "Lottia unicolor",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_481",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Scissurella plicata",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_482",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Peracle physoides",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_483",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea gibbosa",
+          "live": "0",
+          "dead": "22",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_484",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea vaginellina",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_485",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea cornea",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_486",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Cleodora pyramidata",
+          "live": "0",
+          "dead": "many",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_487",
+          "provider_status": "present",
+          "provider_remarks": "many, dead"
+        },
+        {
+          "name": "unnamed continuation of Cleodora",
+          "live": "0",
+          "dead": "2",
+          "status": "zero_live",
+          "provider_id": null,
+          "provider_status": null,
+          "provider_remarks": null
+        }
+      ],
+      "notes": [
+        {
+          "name": "Criseis",
+          "status": "unspecified",
+          "material_or_quantity": "three species abundant",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_488",
+          "provider_remarks": "3 species, abundant"
+        }
+      ],
+      "table_counts": {
+        "zero_live": 30,
+        "uncertain_zero": 1
+      },
+      "provider_counts": {
+        "occurrences": 31,
+        "event_only_measurements": 28
+      }
+    },
+    "XVI": {
+      "fathoms": 185,
+      "date_print": "Dec. 23, 1843",
+      "locality_print": "S.E. side of Gulf of Macri, Asia Minor",
+      "provider_id": "Asia Minor_1843-12-23_338.328",
+      "date_provider": "1843-12-23",
+      "metres": 338.328,
+      "table": [
+        {
+          "name": "Pecten concentricus",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_489",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Pecten hoskynsi",
+          "live": "0",
+          "dead": "4'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_490",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Pecten similis",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_491",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Arca imbricata",
+          "live": "1",
+          "dead": "18'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_492",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Nucula striata",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_493",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Nucula aegeensis",
+          "live": "1",
+          "dead": "6-5'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_494",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Kellia abyssicola",
+          "live": "4",
+          "dead": "20'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_495",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Neaera cuspidata",
+          "live": "1",
+          "dead": "3'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_496",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Neaera costellata",
+          "live": "1",
+          "dead": "8",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_497",
+          "provider_status": "present",
+          "provider_remarks": "hitherto known only fossil"
+        },
+        {
+          "name": "Neaera abbreviata",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_498",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Ligula profundissima",
+          "live": "1",
+          "dead": "3-15'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_499",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Pleurotoma abyssicola",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_500",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Nassa intermedia, var.",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_501",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Rissoa reticulata",
+          "live": "0",
+          "dead": "12",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_502",
+          "provider_status": "present",
+          "provider_remarks": "hitherto fossil only in Mediterranean, recent in North Seas"
+        },
+        {
+          "name": "Marginella clandestina",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_503",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Dentalium quinquangulare",
+          "live": "0",
+          "dead": "36",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_504",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea cornea",
+          "live": "0",
+          "dead": "frag.",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_505",
+          "provider_status": "present",
+          "provider_remarks": "fragment"
+        },
+        {
+          "name": "Hyalaea gibbosa",
+          "live": "0",
+          "dead": "3",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_506",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea vaginellina",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_507",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Cleodora pyramidata",
+          "live": "0",
+          "dead": "12",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_508",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Criseis clava",
+          "live": "0",
+          "dead": "many",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_509",
+          "provider_status": "present",
+          "provider_remarks": "many"
+        },
+        {
+          "name": "Criseis spinifera",
+          "live": "0",
+          "dead": "many",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_510",
+          "provider_status": "present",
+          "provider_remarks": "many"
+        },
+        {
+          "name": "Criseis striata",
+          "live": "0",
+          "dead": "many",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_511",
+          "provider_status": "present",
+          "provider_remarks": "many"
+        },
+        {
+          "name": "? Limacina minuta",
+          "live": "0",
+          "dead": "many",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_512",
+          "provider_status": "present",
+          "provider_remarks": "many, new"
+        },
+        {
+          "name": "Carinaria mediterranea",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_513",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Peracle physoides",
+          "live": "0",
+          "dead": "10",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_514",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        }
+      ],
+      "notes": [
+        {
+          "name": "Nodosariae",
+          "status": "unspecified",
+          "material_or_quantity": "many",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_515",
+          "provider_remarks": "many"
+        },
+        {
+          "name": "other Foraminifera",
+          "status": "unspecified",
+          "material_or_quantity": "",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_516",
+          "provider_remarks": ""
+        },
+        {
+          "name": "crab",
+          "status": "body part",
+          "material_or_quantity": "carapace",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_517",
+          "provider_remarks": "carapace"
+        },
+        {
+          "name": "sponge",
+          "status": "living",
+          "material_or_quantity": "one very small",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_518",
+          "provider_remarks": "a very small, living"
+        },
+        {
+          "name": "Amphiura chiagii",
+          "status": "body part",
+          "material_or_quantity": "arms",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_519",
+          "provider_remarks": "arms"
+        }
+      ],
+      "table_counts": {
+        "zero_live": 20,
+        "positive_live": 6
+      },
+      "provider_counts": {
+        "occurrences": 31,
+        "event_only_measurements": 23
+      }
+    },
+    "XVII": {
+      "fathoms": 230,
+      "date_print": "Nov. 25, 1841",
+      "locality_print": "S. extremity of Gulf of Macri, Asia Minor",
+      "provider_id": "Asia Minor_1841-11-25_420.624",
+      "date_provider": "1841-11-25",
+      "metres": 420.624,
+      "table": [
+        {
+          "name": "Terebratula vitrea",
+          "live": "0",
+          "dead": "2'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_520",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Ligula profundissima",
+          "live": "0",
+          "dead": "3'",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_521",
+          "provider_status": "present",
+          "provider_remarks": "new"
+        },
+        {
+          "name": "Arca imbricata",
+          "live": "1",
+          "dead": "1'",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_522",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Dentalium quinquangulare",
+          "live": "1",
+          "dead": "0",
+          "status": "positive_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_523",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Hyalaea gibbosa",
+          "live": "0",
+          "dead": "1",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_524",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Cleodora pyramidata",
+          "live": "0",
+          "dead": "8",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_525",
+          "provider_status": "present",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Criseis spinifera",
+          "live": "0",
+          "dead": "5",
+          "status": "zero_live",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_526",
+          "provider_status": "present",
+          "provider_remarks": ""
+        }
+      ],
+      "notes": [
+        {
+          "name": "Serpula",
+          "status": "unspecified",
+          "material_or_quantity": "glassy",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_528",
+          "provider_remarks": "a glassy"
+        },
+        {
+          "name": "Annelide",
+          "status": "body part",
+          "material_or_quantity": "corneous tube adhered to the Terebratula",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_527",
+          "provider_remarks": "the corneous tube of an Annelide adhered to the Terebratula"
+        },
+        {
+          "name": "Alecto",
+          "status": "unspecified",
+          "material_or_quantity": "a species",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_529",
+          "provider_remarks": ""
+        },
+        {
+          "name": "Lobatula",
+          "status": "unspecified",
+          "material_or_quantity": "a Lobatula",
+          "provider_id": "MED-AegeanMolluscaAndRadiata_530",
+          "provider_remarks": ""
+        }
+      ],
+      "table_counts": {
+        "zero_live": 5,
+        "positive_live": 2
+      },
+      "provider_counts": {
+        "occurrences": 11,
+        "event_only_measurements": 9
+      }
+    }
+  },
+  "name_check": {
+    "historical": "Ligula profundissima",
+    "accepted": "Abra longicallus",
+    "id": 540162,
+    "accepted_id": 141434
+  },
+  "independent_pola_station": [
+    197,
+    "1893-07-26",
+    "23°11′",
+    "35°45′",
+    608,
+    true
+  ]
+}

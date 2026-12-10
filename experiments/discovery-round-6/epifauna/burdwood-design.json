@@ -1,0 +1,4 @@
+{
+ "trigger":"The only two GBIF class-level records labelled Brazil have the same coordinates in the Amazon basin and two suffixes of Queensland Museum accession GH4781. Both name the Discovery Expedition, 14 March 1931, and Burwood Banks, Falkland Island. These cannot validate Brazilian marine hauls.",
+ "test":"Read the primary expedition station log for that date, determine the vessel and station if possible, and search same-day museum records and the original Pterobranchia species monograph before assigning an alternative coordinate. Inspect source data for an ambiguous or corrupted latitude. Do not assume that amending one digit in an interpreted coordinate gives the original collection. Compare pre-existing records of Brazilian pterobranchs independently of this error. Identify what counts (lots, stations, colonies or zooids) are actually reported."
+}

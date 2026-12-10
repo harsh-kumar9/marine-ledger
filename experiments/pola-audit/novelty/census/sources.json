@@ -1,0 +1,98 @@
+{
+  "inputs": [
+    {
+      "file": "../../sources/32372967.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372967",
+      "sha256": "a4a8f23fd69c93eeb459d7a09075d65257333b40ac838da7af760a06ff1f292a"
+    },
+    {
+      "file": "../../sources/32372966.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372966",
+      "sha256": "db6f47330af053a7ce4b3fc132712febe85829bb031547fd3b06c1e215765e92"
+    },
+    {
+      "file": "../../sources/32372965.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372965",
+      "sha256": "73bbed752f6f0a5bf21e233449b68b836896631e84aa970f02ce6382bf4007f7"
+    },
+    {
+      "file": "../../sources/32372964.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372964",
+      "sha256": "e606d6cd91b37a83992e3d7125f1d84dc3106f840862f769baa7d3d4b9312a7d"
+    },
+    {
+      "file": "../../../../data/source/32372963.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372963",
+      "sha256": "9c844b99439f306b427a229d24ecf112b76272b51040f1c43cb386453952d401"
+    },
+    {
+      "file": "../../followup/stations/32372950.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372950",
+      "sha256": "82aff39a024a77a1399e0925f65d7539d34d1cdfc52009fe1c39bb94c8150f62"
+    },
+    {
+      "file": "../../sources/32372949.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372949",
+      "sha256": "917c3dd969cea9d09ffda1e82ae1f856bd0f6b31470b14125988f3b7dc44bb65"
+    },
+    {
+      "file": "../../sources/32372948.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372948",
+      "sha256": "b0599e39dbe6af62e9cc333294e9a8d22a528c943cbd80af0b3eb424368f2efc"
+    },
+    {
+      "file": "../../sources/32372947.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372947",
+      "sha256": "5cb7c3ff365f4232935719d863fa07964474093460efcc0aec22621ab0e75bb0"
+    },
+    {
+      "file": "../../followup/authority/sources/32372914.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372914",
+      "sha256": "cbf882db12e0e83a5d3aaaa5bbd5f59b57396b5ae37b48f97193adf194cc4deb"
+    },
+    {
+      "file": "../../followup/authority/sources/32372916.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372916",
+      "sha256": "b2aeb2988ba635d22ba6a4d36db75aff7cc96d6b550f7476484c174eb12116ac"
+    },
+    {
+      "file": "../../followup/authority/sources/32372917.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372917",
+      "sha256": "54fb1f84f8c9961664ea65c531d79db02dc396a2dcb5b3ef6f474eea0c6cde4e"
+    },
+    {
+      "file": "../../followup/page-break/sources/32372921.jp2",
+      "url": "https://www.biodiversitylibrary.org/page/32372921",
+      "sha256": "e5bceb143d191900ee5c2270477d25c05161bc978a424ee211c3cea6e06321c9"
+    },
+    {
+      "file": "../../sources/pola-dwca.zip",
+      "url": "https://ipt.medobis.eu/archive.do?r=pola",
+      "sha256": "4d2d58533c62cf3ec6726f534187b1628558bd5706f0f8e2642b8bdb464e8783"
+    },
+    {
+      "file": "sources/gbif-1894-06-10.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?event_date=1894-06-10&decimal_latitude=40,44&decimal_longitude=14,19&limit=300",
+      "sha256": "44e30ff113706488275f07753c362cebf3986ff2b539108d31b58d49fe59f7fd"
+    },
+    {
+      "file": "obis-1894-06-10.json",
+      "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20((14%2040%2C19%2040%2C19%2044%2C14%2044%2C14%2040))&startdate=1894-06-10&enddate=1894-06-10&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "db7f4d690613324075bb7a98670703daa47157f7bce6ee264441d4e56d07e853"
+    }
+  ],
+  "access_date_local": "2026-11-25",
+  "prior_art": {
+    "publisher": "https://ipt.medobis.eu/resource?r=pola",
+    "data_release": "https://doi.org/10.25607/mu0n0i",
+    "provider_code_commit": "https://github.com/melinalou/Emodnet5/tree/1ec94fc2b018cf90bbf34b1b7c09eac801c1f899",
+    "primary_voucher_revision": "https://doi.org/10.3897/zse.94.20116",
+    "searches": [
+      "Mavraki Rallis Loulakaki Pola citizen science workshop digitisation historical marine biodiversity completeness",
+      "10.25607/mu0n0i Pola bias bivalves omissions Sturany data transcription",
+      "Pola Sturany 292 bivalves 2024 data quality Adriatic gastropod completeness",
+      "Pola Lima hians 260 Pelagosa file shell 128 m"
+    ],
+    "decision": "Publisher reports counts and taxon/coordinate quality controls. Targeted searches recovered the release and historical or museum sources, but no earlier source-to-release class-specific loss estimate. Unindexed work may exist."
+  }
+}

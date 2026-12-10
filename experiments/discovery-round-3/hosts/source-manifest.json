@@ -1,0 +1,270 @@
+[
+  {
+    "file": "sources/jensen.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_Danish_Ingolf-Expedition_%28IA_danishingolfexpe0205ingo%29.pdf",
+    "pdf_pages_one_based": [
+      5,
+      13,
+      14,
+      130
+    ],
+    "original_sha256": "50b10e50b58e6c7443229b8dacd7ea8da576fc5a216d4c20b4a5d301c028c964",
+    "sha256": "baa96ec599f8bd543663e239efd8a523412e92dffdfffa66685fb2831c28f99c"
+  },
+  {
+    "file": "sources/mortensen.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/The_Danish_Ingolf-Expedition_%28IA_danishingolfexpe41danirich%29.pdf",
+    "pdf_pages_one_based": [
+      52,
+      56,
+      58,
+      59,
+      60
+    ],
+    "original_sha256": "d0d9ba51a33afa4001fc9af7de07379e38972f978fb568b2869d31512d82c33b",
+    "sha256": "6c4286881295643ee088f7ce6f14ec39475c21561dbd80ab61609ce56033d2af"
+  },
+  {
+    "file": "sources/marenzeller.pdf",
+    "url": "https://www.zobodat.at/pdf/DAKW_62B_0123-0148.pdf",
+    "pdf_pages_one_based": [
+      1,
+      3,
+      20
+    ],
+    "original_sha256": "50a54af6439442a80ae3ca4ab0e16e21bc0ab2fa95a52e8bbbd1eb3d32107842",
+    "sha256": "6f7848ade717eb9b0eeff957b2364972ab24b0fd2a0dbba70b8ac24f03970d98"
+  },
+  {
+    "file": "sources/munich.pdf",
+    "url": "https://www.zobodat.at/pdf/Spixiana_010_0295-0311.pdf",
+    "pdf_pages_one_based": [
+      1,
+      7
+    ],
+    "original_sha256": "d1a3ff98ada7cc403cd7bb33cf80c5031e36c156137977a99c1c171bf66fcd5c",
+    "sha256": "ff16b37ab41890f1729b06de17cf214f2942437b183adfbb2dd2e56792ea44e3"
+  },
+  {
+    "file": "sources/hydrography.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/The_Danish_Ingolf-expedition_%28IA_danishingolfex1pt1a2daniuoft%29.pdf",
+    "pdf_pages_one_based": [
+      19,
+      86,
+      87
+    ],
+    "original_sha256": "cb20627e19640121a8f7e568e2c13d20a51e73242d1843343a00110a5f3b8f03",
+    "sha256": "0854676afbd118f4d3bc96270e4f3a8d66c2a5fcee4d23df8651ae7be93ff3b1"
+  },
+  {
+    "file": "sources/station-register.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Danish_Ingolf-Expedition_%28IA_danishingolfexpe0504ingo%29.pdf",
+    "pdf_pages_one_based": [
+      5,
+      101,
+      102
+    ],
+    "original_sha256": "80c1915d661dae0625de232776277ccfc51318f303f0d9b44a1efa287613e81f",
+    "sha256": "160e74691a69be06e259b8e45e01ec10f301ef3a0b75583fb20c12ab3ab8455d"
+  },
+  {
+    "file": "sources/oyster-revision.pdf",
+    "url": "https://www.vliz.be/imisdocs/publications/ocrd/417715.pdf",
+    "pdf_pages_one_based": [
+      1,
+      5,
+      6,
+      7
+    ],
+    "original_sha256": "3245af248871dca533872e3841888030c93a8ba1894635a14abd64b9331e9b44",
+    "sha256": "8db5271699dabf7797f7dfbe941ce2bea9abec3a80d23fbe03eff70e6421a604"
+  },
+  {
+    "file": "../../pola-audit/followup/stations/32372950.jp2",
+    "url": "https://www.biodiversitylibrary.org/page/32372950",
+    "sha256": "82aff39a024a77a1399e0925f65d7539d34d1cdfc52009fe1c39bb94c8150f62"
+  },
+  {
+    "file": "../../pola-audit/followup/authority/sources/32372945.jp2",
+    "url": "https://www.biodiversitylibrary.org/page/32372945",
+    "sha256": "8c4b217350dcf3eb89d0ebfb6ea7ee0f756c223a0d02c574ee29d773eeefc257"
+  },
+  {
+    "file": "../../pola-audit/followup/authority/sources/32372917.jp2",
+    "url": "https://www.biodiversitylibrary.org/page/32372917",
+    "sha256": "54fb1f84f8c9961664ea65c531d79db02dc396a2dcb5b3ef6f474eea0c6cde4e"
+  },
+  {
+    "file": "../../pola-audit/novelty/literature/sources/gofas.html.gz",
+    "url": "https://doi.org/10.3989/scimar.04097.27A",
+    "sha256": "b6f951bc96ad9fa6b61fb5c0c411d4c2b122aff2a595f54f2ef244a72c1caa0e"
+  },
+  {
+    "file": "sources/gbif-gp.json",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Graphis%20pruinosa&limit=100",
+    "sha256": "16004ddeb6b1eb033e3665fa6082d9cdd36533ce1f36272a2a95f5664f1b9dcd",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/gbif-hs-1890-94.json",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Heteranomia%20squamula&year=1890,1894&limit=300",
+    "sha256": "6761f0667d5775356c603a74f5811e935a5045da09b2b1d41234708e918c96c0",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/gbif-hs-1895-96.json",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Heteranomia%20squamula&year=1895,1896&limit=300",
+    "sha256": "ba63359957cd0a690662aa0780ab6850c9eb12bae4fd7583f5d1ff95d9ce2f0a",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/gbif-ingolfiana-1895-96.json",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Stereocidaris%20ingolfiana&year=1895,1896&limit=100",
+    "sha256": "3ff573b5d00a11e9fd3ad0c1a2efcca59226568b203942d73a8464b9c6817453",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/gbif-nhmd-16.json",
+    "url": "https://api.gbif.org/v1/occurrence/2012909374",
+    "sha256": "8dda6a60b9da66216c9b990b9de3ab18a120330186d9a620ae65b8f6a182bb9c",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/gbif-nhmd-89-verbatim.json",
+    "url": "https://api.gbif.org/v1/occurrence/2012909405/verbatim",
+    "sha256": "9ce955c27e040890800d21f742e315ddc89ea87b2e2444527cac73f31c7fcf00",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/gbif-nhmd-parent.json",
+    "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=58fc397b-eee4-4138-8a5f-50f9dfb00216&q=ECH-000370&limit=1",
+    "sha256": "9ae9197b489add53b7c199c3717ea75092bf518099daa734e3a8051d6b85b76a",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/gbif-parent-370.json",
+    "url": "https://api.gbif.org/v1/occurrence/2012909369",
+    "sha256": "b450f35a331fe6769ab7a9c1f4d885d8991c6182baf574389af887bd61ed0530",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-as.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Anomia%20squamula&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-cidaris.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Cidaris&limit=1024",
+    "sha256": "31add071c7ce1905025c81b1ab2ed4587a16c994f0284726994c0c7c36c62ce0",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-gp.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Graphis%20pruinosa&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-ha.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Heteranomia%20aculeata&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-hs.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Heteranomia%20squamula&limit=1024",
+    "sha256": "8214680b10bf4142cc5b2ddc6f1a6fc243ee08b3d63769ab4fc807a6bd1fe5d6",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-ms.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Melanella%20scarifata&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-nl.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Nassa%20limata&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-target-gp.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Graphis%20pruinosa&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-target-hs.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Heteranomia%20squamula&limit=1024",
+    "sha256": "cf349836463f9641fc5a2f69854950f3d1680388c1a3a46b7c5a305a9fd05d80",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-target-ms.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Melanella%20scarifata&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-target-si.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Stereocidaris%20ingolfiana&limit=1024",
+    "sha256": "365063952ddaeec00f1f625f5c447adef22ca7ba9dd63d38be45d93aaa1ab5cf",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/globi-tl.json",
+    "url": "https://api.globalbioticinteractions.org/interaction?sourceTaxon=Tritia%20lima&limit=1024",
+    "sha256": "f3db03d23a5bb766d669ea343124f6b90996ba1d0cef55202c4fb9ebb6196f7a",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-anomia-ephippium.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Anomia%20ephippium?like=false&marine_only=true",
+    "sha256": "af77e737e18c3b89dda34055b6bc9bcfb9ed18ee8b3cd0fb9e7d384ec2209a1e",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-anomia-squamula.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Anomia%20squamula?like=false&marine_only=true",
+    "sha256": "9a6ebc4140f09f6dbf9719ed1be069cc36182debb517e6d5e5c97ab6a409ce50",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-cibicidoides.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cibicidoides?like=false&marine_only=true",
+    "sha256": "40ec3af2dde97b6d78b51c608ecca4462046d8da60b6e2a91dc24044ed76baa4",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-cidaris-affinis.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cidaris%20affinis?like=false&marine_only=true",
+    "sha256": "7eacac69feb6095e6f0ef426ef662946d480fbc390670e4dae9dc6d2816fba2d",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-dorocidaris-papillata.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Dorocidaris%20papillata?like=false&marine_only=true",
+    "sha256": "3b0c029bc46fbd327839d830ca600ee850a1aafe07c2808563a614282702fad9",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-melanella-scarifata.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Melanella%20scarifata?like=false&marine_only=true",
+    "sha256": "00387a1b125e9b3bb9b65c3f87718fcb6e72af39d3bfc6e59db538c9f4f4c335",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-nassa-limata.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Nassa%20limata?like=false&marine_only=true",
+    "sha256": "b246c8eeee8031ec2c8626bc0ab60892ef00579ed52bbedf91d2d4d16ddca624",
+    "retrieved": "2026-11-26"
+  },
+  {
+    "file": "sources/worms-stereocidaris-ingolfiana.json",
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Stereocidaris%20ingolfiana?like=false&marine_only=true",
+    "sha256": "85986237a81e932dd010e030bdcf96c1d894622bb1f18e4804e2013cd06a5f39",
+    "retrieved": "2026-11-26"
+  }
+]

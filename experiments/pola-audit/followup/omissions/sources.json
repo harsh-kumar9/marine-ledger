@@ -1,0 +1,60 @@
+{
+  "retrieved_utc_day": "2026-11-25",
+  "inputs": [
+    {
+      "file": "../../sources/32372964.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0019.jp2",
+      "sha256": "e606d6cd91b37a83992e3d7125f1d84dc3106f840862f769baa7d3d4b9312a7d"
+    },
+    {
+      "file": "../../sources/32372965.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0018.jp2",
+      "sha256": "73bbed752f6f0a5bf21e233449b68b836896631e84aa970f02ce6382bf4007f7"
+    },
+    {
+      "file": "../../sources/32372966.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0017.jp2",
+      "sha256": "db6f47330af053a7ce4b3fc132712febe85829bb031547fd3b06c1e215765e92"
+    },
+    {
+      "file": "../../sources/32372967.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0016.jp2",
+      "sha256": "a4a8f23fd69c93eeb459d7a09075d65257333b40ac838da7af760a06ff1f292a"
+    },
+    {
+      "file": "../../sources/pola-dwca.zip",
+      "url": "https://ipt.medobis.eu/archive.do?r=pola",
+      "sha256": "4d2d58533c62cf3ec6726f534187b1628558bd5706f0f8e2642b8bdb464e8783"
+    },
+    {
+      "file": "../../../../data/source/32372963.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0020.jp2",
+      "sha256": "9c844b99439f306b427a229d24ecf112b76272b51040f1c43cb386453952d401"
+    },
+    {
+      "file": "../../../../data/source/obis-pola.json",
+      "url": "https://api.obis.org/v3/occurrence?datasetid=e0de7c96-c16f-4815-b4f4-2d2a24e497dc&size=500&fields=id%2CoccurrenceID%2CeventID%2CeventDate%2CscientificName%2CoriginalScientificName%2CacceptedNameUsage%2CaphiaID%2CverbatimIdentification%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters%2Clocality%2CcatalogNumber",
+      "sha256": "5680571b569676466149e5cd1c419ea29526e19b0d77e29d41c082586316cafd"
+    },
+    {
+      "file": "sources/worms-modiola-phaseolina.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Modiola%20phaseolina?like=false&marine_only=true",
+      "sha256": "ffdb362cc4564ad949129c7ce637ffa51357ac70fec1fddee81d1c9768755c9e"
+    },
+    {
+      "file": "sources/worms-dacrydium-vitreum.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Dacrydium%20vitreum?like=false&marine_only=true",
+      "sha256": "9db7be0d90139e384e22ee965247e255e6eab9b810ccb72f09e0f2a4740a09f8"
+    },
+    {
+      "file": "sources/worms-pecten-abyssorum.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pecten%20abyssorum?like=false&marine_only=true",
+      "sha256": "9c9318aff308ae41e1cfcde7ccee6d804e09390563ff0ef0717ec78cee6adf39"
+    },
+    {
+      "file": "../stations/32372950.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0033.jp2",
+      "sha256": "82aff39a024a77a1399e0925f65d7539d34d1cdfc52009fe1c39bb94c8150f62"
+    }
+  ]
+}

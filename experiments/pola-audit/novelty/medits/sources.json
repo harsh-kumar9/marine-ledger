@@ -1,0 +1,19 @@
+{
+  "release": "2025 MEDBSsurvey.zip; JRC/DG MARE, February 2026",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/FAD/MEDBSsurvey/2025_MEDBSsurvey.zip",
+  "doi": "10.2905/ef36af5d-eb4e-4a9f-9513-82a877fe71fe",
+  "data_credits": "MEDITS, national contributors Cyprus, France, Greece, Croatia, Italy, Malta, Slovenia and Spain; EU Data Collection Framework",
+  "license": "CC BY-NC-SA 4.0",
+  "full_sha256": "8321af36e0c06a7bd9cea86e17609e0cb8b61091def74434089925423fda2a3f",
+  "input_members": [
+    "Demersal/TA.csv",
+    "Demersal/TB.csv"
+  ],
+  "hashes": {
+    "hauls.csv.gz": "68462199897b9b388a2bf9e45de6893b5ed367214d67aaa702320386b7a96694",
+    "design.json": "2368118c7742c7992c31958b97232567448a7b8a00a2c4f52d38ac9fe3213399",
+    "persistence-design.json": "badf8b682bf9fa264d30e378d792c3a90793090b49c36a307a259985c0f3cab2",
+    "intermediate-design.json": "62f8a3ffa7bbb06cea8b5cc1d6d8bc3b46e51a2487caedd1833ba2ef675b9141"
+  },
+  "archived_subset": "Unique valid MEDITS hauls since 2008 with both positive endpoint depths, midpoint depth 80 to 500 m, positive tow duration and at least one catch row."
+}

@@ -1,0 +1,6 @@
+{
+  "question": "How often would treating a Gazul shell as evidence of a living snail create unsupported live-locality or host-locality assignments?",
+  "status": "Secondary exploratory test frozen after seeing the focal row's single live dredge detection and its shell deposition in several samples. Focal row is descriptive; same-family comparisons are an out-of-row check.",
+  "population": "All rows assigned to Epitoniidae in Utrilla et al. Table 2. Separate matched gear/sample groups DA and BC/SK; BT only reports living animals and cannot be used for empty-shell comparisons. No inference of independent detection probabilities from repeated species or hauls.",
+  "decision": "Within each taxon and gear use floor bounds max(0, shell-positive minus live-positive) and upper bounds min(shell-positive, N minus live-positive) for the number of shell-positive samples without a live record of that taxon. Sum species-by-gear incidence bounds without assuming independence. Report ambiguity for focal shell/live overlap and matched-gear negative controls."
+}

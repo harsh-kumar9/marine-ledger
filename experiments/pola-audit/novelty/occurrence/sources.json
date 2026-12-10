@@ -1,0 +1,12 @@
+{
+  "124226": {
+    "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20((-5.8%2030%2C36%2030%2C36%2046%2C-5.8%2046%2C-5.8%2030))&size=10000&taxonid=124226",
+    "sha256": "54b0c7371340d27e01d49625c9dec1b04f114ed9a33100256c1c3dadc66dd8d5",
+    "date": "2026-11-25"
+  },
+  "141434": {
+    "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20((-5.8%2030%2C36%2030%2C36%2046%2C-5.8%2046%2C-5.8%2030))&size=10000&taxonid=141434",
+    "sha256": "2a46ba572c562a4cf70a7ac50796d20ce824ea9ad912287a5b59ac669c8274c0",
+    "date": "2026-11-25"
+  }
+}

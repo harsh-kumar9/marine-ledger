@@ -1,0 +1,113 @@
+{
+  "files": {
+    "snail-gbif.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2300536&limit=300",
+      "sha256": "ee7966773544554a391a9a5ccf92310130eccc66de3adda2ea6239a68659754b",
+      "retrieved_utc": "2026-11-26"
+    },
+    "snail-obis.json.gz": {
+      "url": "https://api.obis.org/v3/occurrence?scientificname=Opaliopsis%20atlantis&size=1000",
+      "sha256": "a2f2516f276d5384a88c9d012096e69b145eff7885da71267fa297b5eb714ae2",
+      "retrieved_utc": "2026-11-26"
+    },
+    "snail-synonym-obis.json.gz": {
+      "url": "https://api.obis.org/v3/occurrence?scientificname=Nystiella%20atlantis&size=1000",
+      "sha256": "a2f2516f276d5384a88c9d012096e69b145eff7885da71267fa297b5eb714ae2",
+      "retrieved_utc": "2026-11-26"
+    },
+    "anemone-gbif.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2257570&decimalLongitude=-100,-35&decimalLatitude=-60,85&limit=300",
+      "sha256": "5b4ace0287311cfdd8879aae3787a8428f8819b1b6f97010f58e9dbe0e800f31",
+      "retrieved_utc": "2026-11-26"
+    },
+    "anemone-obis.json.gz": {
+      "url": "https://api.obis.org/v3/occurrence?taxonid=100930&geometry=POLYGON%28%28-100%20-60%2C-35%20-60%2C-35%2085%2C-100%2085%2C-100%20-60%29%29&size=500",
+      "sha256": "52f41cbed9ea3e59f6ec216b0ddb29e068783fa64016bfe6ae5b35e30cf2a6d7",
+      "retrieved_utc": "2026-11-26"
+    },
+    "worms-snail.json.gz": {
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Opaliopsis%20atlantis?like=false&marine_only=true",
+      "sha256": "eb6d49dbd854cefda9cb133229b3b1c0b86b02c30fb92039f8d3483ac01eddca",
+      "retrieved_utc": "2026-11-26"
+    },
+    "vema.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/6554648141/verbatim",
+      "sha256": "494e08eb875271230984372221641eacd676e07aa3de785407c93ed186cf33bc",
+      "retrieved_utc": "2026-11-26"
+    },
+    "demeraby.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/6554601779/verbatim",
+      "sha256": "4bb4896f8a392f24f170cc97697fb2babe010095bb584ce0f559a9436b8e892c",
+      "retrieved_utc": "2026-11-26"
+    },
+    "invemar-metadata.json.gz": {
+      "url": "https://api.obis.org/v3/dataset/f7777a70-e23c-436a-a0cb-9200bf87e194",
+      "sha256": "233a86de672230d6acb8ceec2ba6474d0313bf0905cc0d57b6858852e1cf2891",
+      "retrieved_utc": "2026-11-26"
+    },
+    "regional-corals.json.gz": {
+      "url": "https://api.obis.org/v3/occurrence?datasetid=f7777a70-e23c-436a-a0cb-9200bf87e194&scientificname=Scleractinia&geometry=POLYGON%28%28-76.24+9.76%2C-76.18+9.76%2C-76.18+9.90%2C-76.24+9.90%2C-76.24+9.76%29%29&size=1000",
+      "sha256": "d31f74f6cf391c8303815739974b36dbbd8e57275020aed59d08121c3458bf48",
+      "retrieved_utc": "2026-11-26"
+    },
+    "etopo-brazil.json": {
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A+-46.8650556%2C+%22y%22%3A+-26.6458056%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "5d1050aa06896c9a98df22aa121b379c3d671cf1e0076daaaeccaf52251a5b84",
+      "retrieved_utc": "2026-11-26"
+    },
+    "etopo-midatlantic.json": {
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=%7B%22x%22%3A+-6.8650556%2C+%22y%22%3A+-26.6458056%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "274934b4332768b3c15e24214b6adbb3be4f8e3ad57e5c348cc8a202ad8a6f1c",
+      "retrieved_utc": "2026-11-26"
+    }
+  },
+  "publications": {
+    "giacobbe": {
+      "url": "https://doi.org/10.11606/1807-0205/2020.60.59",
+      "download_sha256": "217ca4bf0711b3f781571b8436e74c0ebfa3fd7d494a1a478d8e9b467734a784"
+    },
+    "mifsud": {
+      "url": "https://www.societaitalianadimalacologia.it/Bollettino/Bollettino%202009/Boll.%20Mal.%202009%201-3.pdf",
+      "download_sha256": "ed040bed19d3686d742c18093e9a28ec4d371739751130df8f452470cdfb2a86"
+    },
+    "andrade": {
+      "url": "https://doi.org/10.1017/S0025315411000026"
+    },
+    "reyes": {
+      "url": "https://repository.si.edu/server/api/core/bitstreams/edbc4c14-6bba-4283-b665-b6eb50a18795/content"
+    },
+    "station_appendix": {
+      "url": "https://www.invemar.org.co/redcostera1/invemar/docs/8868Version_Final_Libro_Invemar-ANH.pdf",
+      "download_sha256": "dd0ad74acf858d5fdf6b1ad9d534ed1267afb841e753f6b8b9a56ec96b242b50"
+    },
+    "colombia_checklist": {
+      "url": "https://doi.org/10.15470/vqshir"
+    },
+    "gazul": {
+      "url": "https://doi.org/10.3989/scimar.05027.17A"
+    },
+    "north_aegean": {
+      "url": "https://doi.org/10.1186/s40709-018-0077-3",
+      "download_sha256": "d2b6d5df4b2e9aac59a22022d49fe600bca14bc390ce33d6206339017b0a0e64"
+    },
+    "van_praet": {
+      "url": "https://archimer.ifremer.fr/doc/00246/35774/34287.pdf",
+      "download_sha256": "ec7275f3cefa11418c69e95872af22d881408fab79bce62100d84720fe46c0a3"
+    },
+    "legacy": {
+      "url": "https://ipt.obis.org/nonode/archive.do?r=invemar_obis",
+      "download_sha256": "8eccc5179a7764516ab98a4a0f8f8d04d25433424c80926ed384cb4c26cbbbe9"
+    },
+    "reissue": {
+      "url": "https://ipt.biodiversidad.co/sibm/archive.do?r=coleccion-mol-mhnmc",
+      "download_sha256": "5a2437011536fafcafd448aee4e600548c7b8c962dadb08e0001f1ba09a7bd0d"
+    },
+    "french_cruises": {
+      "url": "https://ipt.data-terra.org/archive.do?r=ifremer_bigood&v=1.5",
+      "download_sha256": "b2f16658847d9eb99e6d3a458785cda564a698d59ebe32b3aab881c392612031"
+    },
+    "thesis": {
+      "url": "https://repositorio.unimagdalena.edu.co/handle/123456789/12175"
+    }
+  }
+}

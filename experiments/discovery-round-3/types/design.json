@@ -1,0 +1,7 @@
+{
+  "question": "Can station assignments of individual Vienna type specimens be independently reconstructed from the actual lot labels and the 1896 illustrations?",
+  "fixed_population": "All illustrated taxonomic treatments in the 2018 Albano, Schnedl and Eschner catalogue of eastern Mediterranean Pola types. Compare each figure's NHMW identifier and station to the associated type-material paragraph and to the authors' photographed labels or original plate where informative. Record both agreement and unresolved conflicts. Use station rather than exact coordinate as the unit.",
+  "seeded": "The Raphitoma nuperrima var. pseudacanthodes account and Figure 3 reportedly disagree over the source stations of NHMW 13014 and 13015. This is a known candidate, and must not be counted as a fresh unsuspected positive. Any claim about the real lot requires the specimen-level evidence. A second historically or independently published paper with the same cited assertions is not a second observation.",
+  "new_case": "An additional conflict not proposed in advance counts only if the figure's material or measurement can be reconciled to a separately identified station or lot from another source or a legible contemporary label.",
+  "date": "2026-11-26"
+}

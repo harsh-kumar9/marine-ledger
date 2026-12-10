@@ -1,0 +1,40 @@
+# Visually transcribed from Sturany (1896), Mollusken I, Eastern Mediterranean accounts, printed pp. 16–20.
+# Each row gives printed page, numbered account, historical identification, and ordered station tokens.
+# An asterisk is a live mark. A question mark is a reader annotation for a damaged digit.
+16|43|Corbula gibba Oliv.|227
+16|44|Neaera abbreviata Forbes|213
+16|45|Neaera costellata Desh.|1 9 36
+16|46|Neaera rostrata Spengler|1 9 36 208 209 210 213 214 237
+16|47|Venus ovata Penn.|103
+16|48|Cardium minimum Phil.|227
+16|49|Lucina amorpha n. sp.|82
+17|50|Axinus flexuosus Montagu nov. var. striatus m.|82
+17|51|Kelliella miliaris Phil.|1 36 37 64 103 194 213
+17|52|Cardita aculeata Poli|103 194
+17|53|Isorropodon (n. gen.) perplexum n. sp.|82
+18|54|Chama circinata Monter.|*194
+18|55|Astarte triangularis Montagu|103 194
+18|56|Circe minima Montagu|1
+18|57|Nucula sulcata Born|210 *227
+18|58|Nucula aegeensis Forbes|209
+18|59|Leda commutata Phil.|103
+18|60|Leda messanensis Seg.|36 37
+18|61|Leda (Portlandia) tenuis Phil.|82
+18|62|Arca scabra Poli|1 *36 37 62 64 197 *204 213
+19|63|Arca (Bathyarca) koreni Danielssen (=Arca obliqua Phil.)|1 36 37 62 64 103 194 208 209 213
+20|64|Arca (Bathyarca) pectunculoides Scacchi|36 103 194 213
+20|65|Modiola phaseolina Phil.|194
+20|66|Myrina modiolaeformis n. sp.|82
+20|67|Dacrydium vitreum Holböll|194
+20|68|Pecten abyssorum Lovén|213
+20|69|Pecten opercularis L.|194 *227
+20|70|Pecten similis Laskey|103 194
+20|71|Pecten testae Bivona|227
+20|72|Pecten (Amussium) hoskynsi Forbes|*9 36? 37 209 213 214
+# The second token of account 72 appears to be 36. The rightmost digit is weak in this copy.
+# The first digit of account 64 is weak in this copy. Accounts before and after it are 63 and 65.
+# The scans hyphenate no taxon across lines. The subgenus in accounts 63 and 64 is printed Bathyarca.
+# Scope: one event per named account and station, from the explicit station lines.
+# Supplemental: p. 19 account 62 explicitly repeats that its station 204 specimen was taken alive and
+# discusses its station 36 and Adriatic station 298 specimens. Station 298 lies outside the eastern
+# series. P. 20 account 68 mentions P. hoskynsi at 213; already counted under that species' account.

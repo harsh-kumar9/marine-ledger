@@ -1,0 +1,182 @@
+{
+  "method": "Read anonymous PNG cards A–J without source or station context. Initial * indicates a printed asterisk. » reproduces a ditto mark. Wrapped variety names count with their head entry.",
+  "cards": [
+    {
+      "card": "A",
+      "entries": [
+        "Nassa limata Chemn.",
+        "Dentalium (Antalis) agile Sars.",
+        "Neaera rostrata Spglr.",
+        "Pecten (Amussium) hoskynsi Forb."
+      ],
+      "marked": 0,
+      "other": 4,
+      "total": 4,
+      "flags": {}
+    },
+    {
+      "card": "B",
+      "entries": [
+        "Neaera rostrata Spglr.",
+        "Arca (Bathyarca) koreni Dan."
+      ],
+      "marked": 0,
+      "other": 2,
+      "total": 2,
+      "flags": {}
+    },
+    {
+      "card": "C",
+      "entries": [
+        "Dentalium (Antalis) agile Sars.",
+        "*Lyonsia aegeensis n. sp."
+      ],
+      "marked": 1,
+      "other": 1,
+      "total": 2,
+      "flags": {}
+    },
+    {
+      "card": "D",
+      "entries": [
+        "Neaera rostrata Spglr.",
+        "Nucula aegeensis Forb.",
+        "Arca (Bathyarca) koreni Dan.",
+        "Pecten (Amussium) hoskynsi Forb."
+      ],
+      "marked": 0,
+      "other": 4,
+      "total": 4,
+      "flags": {}
+    },
+    {
+      "card": "E",
+      "entries": [],
+      "marked": 0,
+      "other": 0,
+      "total": 0,
+      "flags": {
+        "blank_or_unreadable": true,
+        "damage": "No legible species line. The gray mottled strip has a few indistinct marks. Zero is the count visible on the card."
+      }
+    },
+    {
+      "card": "F",
+      "entries": [
+        "Trophon vaginatus Jan.",
+        "» muricatus Mont.",
+        "Pleurotoma loprestianum Calc.",
+        "Defrancia anceps Eichw.",
+        "Raphitoma nuperrima Tib. typ. et n. var. pseudacanthodes.",
+        "Pleurotoma (Mangelia) macra Wats.",
+        "Rissoa cimicoides Forb.",
+        "Scissurella aspera Phil.",
+        "Tectura unicolor Forb.",
+        "Actaeon pusillus Forb.",
+        "*Dentalium (Antalis) agile Sars.",
+        "Siphonodentalium quinquangulare Forb.",
+        "Lyonsia aegeensis n. sp.",
+        "Neaera abbreviata Forb.",
+        "» rostrata Spglr.",
+        "Kelliella miliaris Phil.",
+        "Arca scabra Poli.",
+        "» (Bathyarca) koreni Dan.",
+        "» » pectunculoides Scacchi.",
+        "Pecten abyssorum Lovén.",
+        "» (Amussium) hoskynsi Forb.",
+        "Lima (Limatula) sarsii Lovén.",
+        "» » subauriculata Mont."
+      ],
+      "marked": 1,
+      "other": 22,
+      "total": 23,
+      "flags": {
+        "named_varieties": [
+          {
+            "entry": 5,
+            "variety": "pseudacanthodes",
+            "physical_lines": 2,
+            "entries_counted": 1
+          }
+        ],
+        "ditto_marks": [
+          {
+            "entry": 2,
+            "repeats": "Trophon"
+          },
+          {
+            "entry": 15,
+            "repeats": "Neaera"
+          },
+          {
+            "entry": 18,
+            "repeats": "Arca"
+          },
+          {
+            "entry": 19,
+            "repeats": "Arca (Bathyarca)"
+          },
+          {
+            "entry": 21,
+            "repeats": "Pecten"
+          },
+          {
+            "entry": 23,
+            "repeats": "Lima (Limatula)"
+          }
+        ]
+      }
+    },
+    {
+      "card": "G",
+      "entries": [
+        "*Aporrhais serreseanus Mich.",
+        "*Arca scabra Poli."
+      ],
+      "marked": 2,
+      "other": 0,
+      "total": 2,
+      "flags": {}
+    },
+    {
+      "card": "H",
+      "entries": [
+        "*Natica fusca Blainv.",
+        "Lyonsia aegeensis n. sp.",
+        "Neaera rostrata Spglr."
+      ],
+      "marked": 1,
+      "other": 2,
+      "total": 3,
+      "flags": {}
+    },
+    {
+      "card": "I",
+      "entries": [
+        "Neaera rostrata Spglr.",
+        "Nucula sulcata Bronn.",
+        "*Anomia ephippium L."
+      ],
+      "marked": 1,
+      "other": 2,
+      "total": 3,
+      "flags": {}
+    },
+    {
+      "card": "J",
+      "entries": [
+        "*Dentalium (Antalis) agile Sars.",
+        "Arca scabra Poli."
+      ],
+      "marked": 1,
+      "other": 1,
+      "total": 2,
+      "flags": {}
+    }
+  ],
+  "totals": {
+    "marked": 7,
+    "other": 38,
+    "total": 45
+  }
+}

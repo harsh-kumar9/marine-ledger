@@ -1,0 +1,20 @@
+{
+  "sponge": [23,24,25,26,29,31,33,40,43,99,100,104,106,109,120,127,131,133,135,141],
+  "octocorals": {
+    "Primnoella cf biserialis":[5,7,33,100,127,131], "Primnoella sp.":[23,114],
+    "Bebryce cf cinerea":[120,135,137], "Acanella sp.":[21,107], "Elisella cf. elongata":[30],
+    "Muricea sp.":[127], "Gorgonacea B":[120], "Gorgonacea C":[10], "Gorgonacea D":[25,30]
+  },
+  "hexacorals": {
+    "Anthipates sp.":[10,40],"Cladocora debilis":[4,5,99,100,131,141],
+    "Rhizopsammia manuelensis":[24,31,119,120,141],"Caryophyllia berteriana":[23],
+    "Caryophyllia antillarum":[25],"Caryophyllia sp. A":[135],"Caryophyllia sp. B":[31],
+    "Caryophyllia sp. C":[103],"Caryophyllia sp. D":[26],"Paracyathus pulchellus":[105],
+    "Polymyces fragilis":[29],"Lophelia pertusa":[98,114]
+  },
+  "other_hook_or_pargueira_invertebrates_by_group": {
+    "non-coral hydroids":[4,5,99,120,125,131,137],"polychaetes":[4,43,99,104,125,135,28,133,108,100],
+    "molluscs":[43],"crustaceans":[2,97,26,106,108,120,117,96,98,101,104,115],
+    "echinoderms":[33,43,137,135,6,19,112,132], "hemichordates":[7,114]
+  }
+}

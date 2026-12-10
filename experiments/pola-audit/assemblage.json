@@ -1,0 +1,155 @@
+{
+  "bivalve_source": "Sturany, printed pp. 4–8 and 15. The table dates assign 1, 9, 36 and 62 to earlier expeditions. Columns below are station, date, east longitude, north latitude, nominal depth in metres and asterisk. All ten are listed for the bivalve.",
+  "bivalve_1893": [
+    [
+      197,
+      "1893-07-26",
+      "23°11′",
+      "35°45′",
+      608,
+      true
+    ],
+    [
+      199,
+      "1893-07-27",
+      "23°50′",
+      "36°9′",
+      875,
+      false
+    ],
+    [
+      204,
+      "1893-07-28",
+      "24°2′",
+      "36°25′",
+      808,
+      false
+    ],
+    [
+      208,
+      "1893-07-31",
+      "24°28′",
+      "37°0′",
+      414,
+      false
+    ],
+    [
+      209,
+      "1893-07-31",
+      "24°29′",
+      "36°59′",
+      444,
+      false
+    ],
+    [
+      210,
+      "1893-08-01",
+      "24°43′",
+      "37°12′",
+      287,
+      true
+    ],
+    [
+      213,
+      "1893-08-12",
+      "26°29′",
+      "36°47′",
+      597,
+      true
+    ],
+    [
+      214,
+      "1893-08-12",
+      "26°43′",
+      "36°37′",
+      533,
+      true
+    ],
+    [
+      229,
+      "1893-08-24",
+      "26°43′",
+      "37°54′",
+      580,
+      false
+    ],
+    [
+      237,
+      "1893-08-31",
+      "25°13′",
+      "40°17′",
+      588,
+      false
+    ]
+  ],
+  "feather_star_source": "Marenzeller, Echinodermen, p. 129, complete eastern Mediterranean account for Antedon phalangium. Entries give day and month, east longitude, north latitude and depth. The eastern survey year is 1893. Station numbers below the account come separately from the species lists on pp. 125–126.",
+  "feather_star_1893": [
+    [
+      "1893-07-26",
+      "23°11′",
+      "35°45′",
+      608
+    ],
+    [
+      "1893-07-31",
+      "24°28′",
+      "37°0′",
+      414
+    ],
+    [
+      "1893-08-01",
+      "24°43′",
+      "37°12′",
+      287
+    ],
+    [
+      "1893-08-12",
+      "26°29′",
+      "36°47′",
+      597
+    ],
+    [
+      "1893-08-12",
+      "26°43′",
+      "36°37′",
+      533
+    ]
+  ],
+  "numbered_echinoderm_inventory": {
+    "125": {
+      "208": true,
+      "209": false,
+      "210": true
+    },
+    "126": {
+      "197": true,
+      "199": false,
+      "204": false,
+      "213": true,
+      "214": true,
+      "229": false,
+      "237": false
+    }
+  },
+  "adriatic_1894": {
+    "bivalve_page": 32372915,
+    "bivalve_table_pages": [
+      32372949,
+      32372948,
+      32372947
+    ],
+    "bivalve_station_tokens": [
+      "247",
+      "267",
+      "274",
+      "*279",
+      "*298",
+      "318"
+    ],
+    "feather_star_printed_page": 145,
+    "feather_star_stations": [
+      285
+    ],
+    "feather_star_station_depth_m": 133
+  }
+}

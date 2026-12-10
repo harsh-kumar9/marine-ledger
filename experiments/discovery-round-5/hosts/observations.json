@@ -1,0 +1,26 @@
+{
+  "focal": [
+    {"site":"Cuba, Atlantis 3330","source":"Clench & Turner 1952 pp. 343–344; Harvard register MCZ 187988 and related views 234820–234823","basis":"The register records one holotype at 230–265 fathoms. Four digitized views show a shell. The species description includes an operculum but does not give a specimen-specific host. The original species account has three more Florida stations. It supplies no host for them.","attached_live_snail":false,"status":"host unreported"},
+    {"site":"West Malta, August 2008","source":"Mifsud 2009 pp. 1–2, Fig. 1","basis":"One living snail on the column of Actinauge richardi; a second anemone on the same fossil coral bore no snail and a juvenile empty shell came from washings. Figure 1B is a separate live-anemone reference photograph. The recovered host was figured preserved. Earlier Mediterranean records summarized by the author were isolated shells, some with dried soft parts.","attached_live_snail":true,"directly_observed_feeding":false,"status":"confirmed physical contact"},
+    {"site":"Northern Aegean, stations 1 and 2","source":"Manousis et al. 2018, species account 36 and Table 2","basis":"One live individual and five shells reported in aggregate at 200 and 400 m. The source gives no named attached organism and does not assign life status by station. The table lists anthozoans as food without an individual-level feeding account.","attached_live_snail":false,"status":"host unreported"},
+    {"site":"Gazul and Strait of Messina","source":"round 4 Gazul audit; Giacobbe & Renda 2020","basis":"Gazul includes a live individual with no host physically linked. Messina material was shell assemblages. Discussion of the Malta encounter is a repeat citation.","attached_live_snail":false,"status":"host unreported"}
+  ],
+  "great_barrier_reef": {
+    "observer":"Page & Willan 1988",
+    "events":"Heron and Wistari reefs, September 1984 and September 1985, 6–16 m",
+    "hosts_as_named":["Dendrophyllia gracilis","Tubastrea faulkneri"],
+    "unit":"26 Australian snails physically collected from these corals for anatomical examination. Individual snail-to-host entries and species assignments after revision are unavailable.",
+    "size_bins":[{"limits_mm":"<8.6","count":8,"sex":"male"},{"limits_mm":"8.6–12.3","count":9,"sex":"male or female"},{"limits_mm":">12.3","count":9,"sex":"female"}],
+    "intermediate_with_both_forms":6,
+    "species_link":"Fig. 2C is the teeth of one 9.9 mm snail. Fig. 1A is a separate 4.9 mm shell cited by the 2005 revision as E. aureum.",
+    "feeding_evidence":"Fig. 3C–D shows coral spirocyst tubes on the teeth of a separate 12 mm snail. The paper describes collection from both named corals and feeding behavior. It provides no host assignment for the 9.9 mm example.",
+    "preparation":"Bouin’s fixative decalcified the shells. Sex was assigned histologically. Individual radulae prepared for light microscopy or SEM were difficult to flatten. Reliable full tooth counts per half-row were possible on three preparations. Fig. 2C is a camera-lucida drawing. No individual catalogue numbers accompany the six transitions."
+  },
+  "revision": {
+    "observer":"Gittenberger & Gittenberger 2005 pp. 149–151, 155–157, 200",
+    "species":["Epidendrium aureum","Epidendrium sordidum"],
+    "basis":"Diverse shell, jaw, egg and other evidence supports two Indo-West Pacific species sharing host colonies. The comparison of radulae used three preparations per species. The paper compared teeth across a transverse half-row. Its species-mixture explanation mentions size and sympatry, without addressing the six same-ribbon observations.",
+    "radula_specimens":[3,3],
+    "2014_follow_up":"Tan & Low, Table 2, p. 348, assign the 1988 Christmas Island record to E. aureum and report independent local material at CI3-D02. Page & Willan described possible atrophied denticles in photographs of the Christmas Island animal. Its size was unavailable and they did not establish two ordered tooth types on a single ribbon there. Neither the checklist nor this comparison assigns the six Queensland specimens."
+  }
+}

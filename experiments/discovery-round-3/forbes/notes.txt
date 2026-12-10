@@ -1,0 +1,32 @@
+# Ancillary prose observations at the bottoms of slips. Fields: slip|source name, expanded as needed|condition (explicit only)|quantity or material|provider's original-file name.
+XII|Pectinura vestita|unspecified|one|Pectinura vestita
+XII|Echinocyamus|dead|many|Echinocyamus
+XII|Cidaris|living|young|Cidaris
+XII|Echinus monilis|living and dead||Echinus monilis
+XII|zoophyte|unspecified|four species|Zoophytes
+XII|Serpula|unspecified|several species|Serpula
+XII|Balanus|fragment|fragment|Balanus
+XII|crabs|unspecified|small|Crabs
+XII|Foraminifera|unspecified||Foraminifera
+XIII|Ditrupa subulata|unspecified||Ditrupa subulata
+XIII|Ditrupa pusilla|living||Ditrupa pusilla
+XIII|Crustacea|unspecified|several small species|Crustacea
+XIII|Amphiura chiagi|unspecified||Amphiura chiagi
+XIII|Cidaris|body part|spines|Cidaris
+XIV|Idmonea|unspecified||Idmonea
+XIV|another zoophyte|unspecified|| 
+XIV|Ophiura abyssicola|living||Ophiura abyssicola
+XIV|Brissus|fragment|fragments|Brissus
+XIV|Serpula|unspecified|one species|Serpula
+XIV|Ditrupa pusilla|unspecified||Ditrupa pusilla
+XIV|Crustacea|unspecified|three species|Crustacea
+XV|Criseis|unspecified|three species abundant|Criseis
+XVI|Nodosariae|unspecified|many|Nodosariae
+XVI|other Foraminifera|unspecified||Foraminifera
+XVI|crab|body part|carapace|Crab
+XVI|sponge|living|one very small|Sponge
+XVI|Amphiura chiagii|body part|arms|Amphiura chiagii
+XVII|Serpula|unspecified|glassy|Serpula
+XVII|Annelide|body part|corneous tube adhered to the Terebratula|Annelide
+XVII|Alecto|unspecified|a species|Alecto
+XVII|Lobatula|unspecified|a Lobatula|Lobatula

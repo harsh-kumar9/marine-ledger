@@ -1,0 +1,158 @@
+[
+  {
+    "region": "West Atlantic",
+    "reference": "MCZ 187988",
+    "locality": "Cuba",
+    "screen": "Original holotype independently catalogued by Harvard."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "McGinty",
+    "locality": "Lantana",
+    "screen": "83 fathoms is 151.79 m. Candidate UF lot, paratype identity unresolved."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "Eolis 43",
+    "locality": "Key West",
+    "screen": "Two USNM lots with different event depths. Manuscript voucher association requires original ledger check."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "Eolis 321",
+    "locality": "Key West",
+    "screen": "Original station identity needs reconciliation with the preceding row."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "MNRJ 13617",
+    "locality": "Cear\u00e1",
+    "screen": "Single shell supported by collection and 2011 account."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "MZSP 67621",
+    "locality": "Cear\u00e1",
+    "screen": "One shell, same printed place/period as MNRJ 13617."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "MNRJ 15499",
+    "locality": "Pernambuco",
+    "screen": "Museum supports 690 m."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "MNRJ 13615",
+    "locality": "Santa Catarina",
+    "screen": "Original and collection give two shells and 46\u00b051\u203254.2\u2033W."
+  },
+  {
+    "region": "West Atlantic",
+    "reference": "MNRJ 13613",
+    "locality": "Santa Catarina",
+    "screen": "2011 account and museum give MNRJ 13616 (three shells) at the same locality and month as 13615."
+  },
+  {
+    "region": "East Atlantic",
+    "reference": "BIACORES 240",
+    "locality": "Azores",
+    "screen": "Reported shell. Maximum depth depends on dredge interval."
+  },
+  {
+    "region": "East Atlantic",
+    "reference": "M42/3",
+    "locality": "Great Meteor Bank",
+    "screen": "Condition and exact haul unresolved."
+  },
+  {
+    "region": "East Atlantic",
+    "reference": "MMF 33280",
+    "locality": "Madeira",
+    "screen": "Predicted omission rejected. Table includes Madeira."
+  },
+  {
+    "region": "East Atlantic",
+    "reference": "CFS",
+    "locality": "Madeira",
+    "screen": "Table repeats SEPLAT 133. Distinct shells need not be distinct field events."
+  },
+  {
+    "region": "East Atlantic",
+    "reference": "CWS",
+    "locality": "Porto Novo",
+    "screen": "Fragment."
+  },
+  {
+    "region": "East Atlantic",
+    "reference": "CANCAP 1017",
+    "locality": "Deserta Grande",
+    "screen": "Fragment. Compare ZMA.MOLL.100403, same locality and 120 m."
+  },
+  {
+    "region": "East Atlantic",
+    "reference": "de Frias Martins",
+    "locality": "Azores",
+    "screen": "One shell. No new life-status inference."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "DR49",
+    "locality": "Strait of Gibraltar",
+    "screen": "Possible glacial shells. OBIS matches BALGIM depth."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "DW50",
+    "locality": "Strait of Gibraltar",
+    "screen": "Possible glacial shell. OBIS matches BALGIM depth."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "DR153",
+    "locality": "West Alboran",
+    "screen": "Possible glacial shell. OBIS matches BALGIM depth."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "BT04",
+    "locality": "Alboran",
+    "screen": "Known hemisphere reversal from previous round, excluded from new count."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "Smriglio and Mariottini",
+    "locality": "Central Tyrrhenian",
+    "screen": "Empty shell per discussion, 500\u2013600 m."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "Mifsud 1993",
+    "locality": "Malta",
+    "screen": "Two shells per synthesis."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "Mifsud 2009",
+    "locality": "Western Malta",
+    "screen": "Printed dead here. Primary investigator observed a living animal at recovery, about 550 m."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "Manousis 2018",
+    "locality": "North Aegean",
+    "screen": "Original reports one live and five shells across two hauls. No station assigned uniquely to the living animal."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "FRAN1",
+    "locality": "Strait of Messina",
+    "screen": "Shell, possible remains of another occupant."
+  },
+  {
+    "region": "Mediterranean",
+    "reference": "RAN10",
+    "locality": "Strait of Messina",
+    "screen": "Dead shell, recovery interval 80\u2013110 m."
+  }
+]

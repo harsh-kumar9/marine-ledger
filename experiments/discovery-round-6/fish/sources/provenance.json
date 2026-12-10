@@ -1,0 +1,30 @@
+{
+  "original": "https://demersais.furg.br/images/producao/2004_haimovici_et_al_prospeccao_demersais_espinhel_fundo_usp.pdf",
+  "revizee_pdf_sha256": "8cac977951a8e3ecd27b93574737b730c854fc3741b01290973e67861456afb0",
+  "archived_source_pdf_pages_one_based": [
+    17,
+    18,
+    25,
+    26,
+    27,
+    31,
+    80,
+    81,
+    83,
+    84,
+    85,
+    95
+  ],
+  "independent_station_checks": 460,
+  "verified_fields": [
+    "depth_m",
+    "soak",
+    "hooks",
+    "fish_hooks",
+    "fish_kg"
+  ],
+  "azores_fulltext": "https://doi.org/10.1038/srep04837",
+  "azores_supplement_download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4003479/supplementaryFiles",
+  "azores_supplement_member": "srep04837-s1.pdf",
+  "azores_table_s2_pdf_page": 8
+}

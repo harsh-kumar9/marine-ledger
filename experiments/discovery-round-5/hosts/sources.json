@@ -1,0 +1,115 @@
+[
+  {
+    "title": "Page and Willan 1988, primary article scan",
+    "url": "https://archive.org/download/biostor-129277/biostor-129277.pdf",
+    "sha256": "e8c8390c4ed0fc769280396220ac1b3171930ca67bdd9c3da542cc19f534c2f8",
+    "bytes": 3367049
+  },
+  {
+    "title": "Gittenberger and Gittenberger 2005, primary revision",
+    "url": "https://repository.naturalis.nl/pub/214349/CtZ74_1-2_125-204.pdf",
+    "sha256": "7ff6893f83758ac3cfd80e1c5d7d3d10b75808d8f0e3b5aae410aa6c58fff166",
+    "bytes": 5514430
+  },
+  {
+    "title": "Clench and Turner 1952, pp. 343-344 and Plate 168",
+    "url": "https://www.vliz.be/imisdocs/publications/390049.pdf",
+    "sha256": "c2f142a86bb74a4e63e27142ec3b15e0f41d059f93247438923e3f4ae5259aea",
+    "bytes": 6335943
+  },
+  {
+    "title": "Museum of Comparative Zoology type register, entry 187988",
+    "url": "https://nrs.harvard.edu/urn-3:FMUS.MCZ:8096834",
+    "sha256": "33ac12a7204e37d103a6634667598755f5b228803e4530dcf30945bda76ff3d3",
+    "bytes": 2210649
+  },
+  {
+    "title": "Museum of Comparative Zoology current lot",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Mala:187988",
+    "sha256": "e4d73abb62886f0a5d958ba23c7d056b93377f232621bdd903b8797b4f3f72d1",
+    "bytes": 68655
+  },
+  {
+    "title": "Mifsud 2009 Malta association",
+    "url": "https://www.societaitalianadimalacologia.it/Bollettino/Bollettino%202009/Boll.%20Mal.%202009%201-3.pdf",
+    "sha256": "ed040bed19d3686d742c18093e9a28ec4d371739751130df8f452470cdfb2a86",
+    "bytes": 130272
+  },
+  {
+    "title": "Manousis et al. 2018 Aegean primary article XML",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5859640/fullTextXML",
+    "sha256": "d1abea2e038f44bbbdd7587f7d1b6908928b1136ed313e52e3b03d6daeec0c7f",
+    "bytes": 177441
+  },
+  {
+    "title": "Richter and Luque 2004",
+    "url": "https://www.vliz.be/imisdocs/publications/73049.pdf",
+    "sha256": "c1aa313781ac764233993dfe2735341e87d0c5214fc844b1f116d3960c4e05ce",
+    "bytes": 221865
+  },
+  {
+    "title": "Australian Museum Heron Reef voucher as published via GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/1100883615/verbatim",
+    "sha256": "1712ee8af9d93c8f15431d422639c0700823ee3708052d05e56cad796061f8a6",
+    "bytes": 3811
+  },
+  {
+    "title": "MCZ holotype view 234820",
+    "url": "https://iiif.mcz.harvard.edu/iiif/3/234820/full/700,/0/default.jpg",
+    "sha256": "3be87cb1214b1acc23771139d37a3902eaaee5888270e47df728f11d05e4690f",
+    "bytes": 32544
+  },
+  {
+    "title": "MCZ holotype view 234821",
+    "url": "https://iiif.mcz.harvard.edu/iiif/3/234821/full/700,/0/default.jpg",
+    "sha256": "f06f2bd83dff5bfe70c2c78c60bb25771a580da99127f69ed30434bab03ceaf4",
+    "bytes": 33540
+  },
+  {
+    "title": "MCZ holotype view 234822",
+    "url": "https://iiif.mcz.harvard.edu/iiif/3/234822/full/700,/0/default.jpg",
+    "sha256": "81314a044dfeaf2a2b2ffb0aff470ba62549cc6908f721d7b4d085057846da2b",
+    "bytes": 30525
+  },
+  {
+    "title": "MCZ holotype view 234823",
+    "url": "https://iiif.mcz.harvard.edu/iiif/3/234823/full/700,/0/default.jpg",
+    "sha256": "827543f1d762f77134c34519a9663837a17930d73fc61022935e658b58f35827",
+    "bytes": 34200
+  },
+  {
+    "title": "OpenAlex citing-work records W2472106682",
+    "url": "https://api.openalex.org/works?filter=cites:W2472106682&per_page=100&select=id,display_name,publication_year,doi",
+    "sha256": "21e39f5ef3754a8e759a872905d612dfe4af3d584c35df2f517f132fc6c7c5ba",
+    "bytes": 3431
+  },
+  {
+    "title": "OpenAlex citing-work records W1592249327",
+    "url": "https://api.openalex.org/works?filter=cites:W1592249327&per_page=100&select=id,display_name,publication_year,doi",
+    "sha256": "2a6d2534bb0f95b09c4bbbd4633092afae7ada0411a26d1e08fe0390dd6f0165",
+    "bytes": 12591
+  },
+  {
+    "title": "page-willan source pages",
+    "url": "https://archive.org/download/biostor-129277/biostor-129277.pdf",
+    "file": "sources/page-willan-extract.pdf",
+    "sha256": "5f067064e611569c1ec6dc77068719f8d5bbb8c520533bc37acac7d540801c8f",
+    "original_pdf_pages_one_based": [
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "title": "gittenberger source pages",
+    "url": "https://repository.naturalis.nl/pub/214349/CtZ74_1-2_125-204.pdf",
+    "file": "sources/gittenberger-extract.pdf",
+    "sha256": "41866d91d00e1bbcb0daab2989471f2fd40476b423f064107da489cdfd2c8cec",
+    "original_pdf_pages_one_based": [
+      25,
+      26,
+      27,
+      76
+    ]
+  }
+]

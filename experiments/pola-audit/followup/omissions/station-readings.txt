@@ -1,0 +1,20 @@
+# Printed station table page | station | printed entries within the held-out taxonomic cohort, in table order.
+# Numbers point to the species accounts in accounts.txt. A leading asterisk is the printed live mark.
+4|1|45 46 51 56 62 63
+4|9|45 46 *72
+5|36|45 46 51 60 *62 63 64 72
+5|37|51 60 62 63 72
+5|62|62 63
+5|64|51 62 63
+6|82|49 50 53 61 66
+6|103|47 51 52 55 59 63 64 70
+6|194|51 52 *54 55 63 64 65 67 69 70
+6|197|62
+7|204|*62
+7|208|46 63
+7|209|46 58 63 72
+7|210|46 57
+7|213|44 46 51 62 63 64 68 72
+7|214|46 72
+7|227|43 48 *57 *69 71
+8|237|46

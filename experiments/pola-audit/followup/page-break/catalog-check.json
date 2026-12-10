@@ -1,0 +1,127 @@
+{
+  "gbif-138748-1894": {
+    "total": 2,
+    "station_243": [],
+    "other_providers": []
+  },
+  "gbif-140708-1894": {
+    "total": 1,
+    "station_243": [],
+    "other_providers": []
+  },
+  "gbif-140716-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "gbif-140812-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "gbif-141710-1894": {
+    "total": 2,
+    "station_243": [],
+    "other_providers": []
+  },
+  "gbif-1417307-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "gbif-141929-1894": {
+    "total": 6,
+    "station_243": [],
+    "other_providers": [
+      [
+        "urn:uuid:04D293F4-386C-4DDB-BC00-9714B44654DD",
+        "1894",
+        "Vestfjorden Lofotfjordsystemet Svolvær",
+        "Norway"
+      ]
+    ]
+  },
+  "gbif-1446148-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "gbif-1894-06-05": {
+    "total": 8,
+    "station_243": [
+      "Pola_Mollusca_175",
+      "Pola_Mollusca_177",
+      "Pola_Mollusca_176",
+      "Pola_Mollusca_179",
+      "Pola_Mollusca_178",
+      "Pola_Mollusca_180",
+      "Pola_Mollusca_182",
+      "Pola_Mollusca_181"
+    ],
+    "other_providers": []
+  },
+  "gbif-378492-1894": {
+    "total": 2,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-138748-1894": {
+    "total": 2,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-140708-1894": {
+    "total": 1,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-140716-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-140812-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-141710-1894": {
+    "total": 2,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-1417307-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-141929-1894": {
+    "total": 6,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-1446148-1894": {
+    "total": 0,
+    "station_243": [],
+    "other_providers": []
+  },
+  "obis-1894-06-05": {
+    "total": 8,
+    "station_243": [
+      "Pola_Mollusca_179",
+      "Pola_Mollusca_175",
+      "Pola_Mollusca_176",
+      "Pola_Mollusca_180",
+      "Pola_Mollusca_177",
+      "Pola_Mollusca_181",
+      "Pola_Mollusca_178",
+      "Pola_Mollusca_182"
+    ],
+    "other_providers": []
+  },
+  "obis-378492-1894": {
+    "total": 2,
+    "station_243": [],
+    "other_providers": []
+  }
+}

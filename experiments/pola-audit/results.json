@@ -1,0 +1,1025 @@
+{
+  "scope": "All named taxon–station pairs in the existing scan-reviewed Sturany pages 10–15, eastern Mediterranean section, 1896. Both baseline and transfer pages are previously read.",
+  "calibration_correct": 8,
+  "publisher_events": 54,
+  "publisher_occurrences": 292,
+  "reviewed_pairs": 79,
+  "link_counts": {
+    "exact": 71,
+    "reviewed_variant": 4,
+    "unrepresented_in_provider": 4
+  },
+  "residual_life_status": {
+    "unspecified": 2,
+    "reported_alive": 2
+  },
+  "station_coverage": {
+    "197": {
+      "publisher_events": [
+        "Pola_Aegean Sea_1893-07-26_station197"
+      ],
+      "publisher_occurrences": [
+        "Pola_Mollusca_115"
+      ]
+    },
+    "214": {
+      "publisher_events": [],
+      "publisher_occurrences": []
+    },
+    "237": {
+      "publisher_events": [
+        "Pola_Aegean Sea_1893-08-31_station237"
+      ],
+      "publisher_occurrences": [
+        "Pola_Mollusca_163",
+        "Pola_Mollusca_164"
+      ]
+    }
+  },
+  "station_197": {
+    "publisher_verbatim": "35° 45' 0\", 23° 11' 0\"",
+    "printed_longitude": 23.183333,
+    "indexed_longitude": 26.183333,
+    "distance_km": 270.7
+  },
+  "bivalve_and_feather_star": {
+    "Aegean_1893": {
+      "marked_listed": [
+        197,
+        210,
+        213,
+        214
+      ],
+      "marked_unlisted": [],
+      "unmarked_listed": [
+        208
+      ],
+      "unmarked_unlisted": [
+        199,
+        204,
+        209,
+        229,
+        237
+      ]
+    },
+    "Adriatic_1894": {
+      "marked_listed": [],
+      "marked_unlisted": [
+        279,
+        298
+      ],
+      "unmarked_listed": [],
+      "unmarked_unlisted": [
+        247,
+        267,
+        274,
+        318
+      ]
+    }
+  },
+  "other_catalog_checks": {
+    "gbif-1893-07-26.json": {
+      "total": 1,
+      "source": "https://api.gbif.org/v1/occurrence/search?event_date=1893-07-26&decimal_latitude=35,41&decimal_longitude=22,27&limit=300",
+      "localities": {
+        "station197": 1
+      },
+      "ids": [
+        4875618491
+      ]
+    },
+    "gbif-1893-08-12.json": {
+      "total": 21,
+      "source": "https://api.gbif.org/v1/occurrence/search?event_date=1893-08-12&decimal_latitude=35,41&decimal_longitude=22,27&limit=300",
+      "localities": {
+        "(unspecified)": 1,
+        "In dumetis ad pagum Kavusi [Kavousi, Καβούσι] distr. Amari.": 1,
+        "station213": 19
+      },
+      "ids": [
+        1020039530,
+        1135443310,
+        4875618352,
+        4875618355,
+        4875618357,
+        4875618371,
+        4875618373,
+        4875618423,
+        4875618427,
+        4875618429,
+        4875618439,
+        4875618440,
+        4875618442,
+        4875618444,
+        4875618446,
+        4875618448,
+        4875618450,
+        4875618452,
+        4875618454,
+        4875618456,
+        4875618459
+      ]
+    },
+    "gbif-1893-08-31.json": {
+      "total": 2,
+      "source": "https://api.gbif.org/v1/occurrence/search?event_date=1893-08-31&decimal_latitude=35,41&decimal_longitude=22,27&limit=300",
+      "localities": {
+        "station237": 2
+      },
+      "ids": [
+        4875618386,
+        4875618387
+      ]
+    },
+    "gbif-Abra-1893.json": {
+      "total": 0,
+      "source": "https://api.gbif.org/v1/occurrence/search?taxon_key=5729090&year=1893&limit=300",
+      "localities": {},
+      "ids": []
+    },
+    "gbif-Antalis-1893.json": {
+      "total": 2,
+      "source": "https://api.gbif.org/v1/occurrence/search?taxon_key=4305249&year=1893&limit=300",
+      "localities": {
+        "station199": 1,
+        "station213": 1
+      },
+      "ids": [
+        4875618506,
+        4875618452
+      ]
+    },
+    "obis-1893-07-26.json": {
+      "total": 1,
+      "source": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20%28%2822%2035%2C27%2035%2C27%2041%2C22%2041%2C22%2035%29%29&startdate=1893-07-26&enddate=1893-07-26&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "localities": {
+        "station197": 1
+      },
+      "ids": [
+        "767357a5-5e80-4335-a415-f528ef10498a"
+      ]
+    },
+    "obis-1893-08-12.json": {
+      "total": 19,
+      "source": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20%28%2822%2035%2C27%2035%2C27%2041%2C22%2041%2C22%2035%29%29&startdate=1893-08-12&enddate=1893-08-12&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "localities": {
+        "station213": 19
+      },
+      "ids": [
+        "09f7752e-373f-4e10-849c-ba235d9ebaff",
+        "12ffdf0f-d947-493f-8755-21e2e81ddcc0",
+        "1bb88aef-7d02-40be-b0bc-67f7db41a04a",
+        "1fdbe7d1-578a-4f22-84e5-9037f2f1b0a0",
+        "263e4290-1bc9-49c7-ac42-c0ec0bfaea3e",
+        "289ac7f1-2174-49e6-bc24-0478aada9734",
+        "2f4fe14f-5f1b-4d5a-8cc8-d2ff23590021",
+        "4b528f9a-b6c5-4abf-90f0-74b88d4adb49",
+        "4db976c3-0136-47b9-a8e4-28a7b7842dc9",
+        "4ecf9c32-3f6c-4b29-8cc0-b9678d4b92c2",
+        "51577cc4-2f4f-4607-a6da-70bb678f868e",
+        "57d902ce-1b90-4cbe-8b5e-4c9eee52ed0e",
+        "5bd7d6c5-e2c2-4c95-a9f8-ff6233d4daa8",
+        "6bd3de5e-1e37-415d-966d-b856e0148e07",
+        "6cf31013-be14-4f0e-bfe6-6af31f0c442f",
+        "821fb724-a0af-410d-a684-8b357252925f",
+        "83cb2767-1a36-4734-8308-0f0e152066b5",
+        "917ec659-e701-47fa-907a-e4ba0c0a40c3",
+        "d4ad3eb0-001e-422d-86d0-9140c7d08a8e"
+      ]
+    },
+    "obis-1893-08-31.json": {
+      "total": 2,
+      "source": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20%28%2822%2035%2C27%2035%2C27%2041%2C22%2041%2C22%2035%29%29&startdate=1893-08-31&enddate=1893-08-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "localities": {
+        "station237": 2
+      },
+      "ids": [
+        "3e28d9ab-c5e8-4327-bab7-9e2b9943de69",
+        "c657baed-02bf-4778-9c16-9946241d7d32"
+      ]
+    },
+    "obis-Abra-1893.json": {
+      "total": 7,
+      "source": "https://api.obis.org/v3/occurrence?taxonid=141434&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "localities": {
+        "station199": 1,
+        "station204": 1,
+        "station208": 1,
+        "station209": 1,
+        "station210": 1,
+        "station213": 1,
+        "station229": 1
+      },
+      "ids": [
+        "1e2c4cee-a268-44d9-b919-12a3228eac38",
+        "211d06af-00d6-47ab-ac15-3a72238cf1d6",
+        "474ce58d-a8ec-4199-bdb3-6f11eaf6bbab",
+        "4ecf9c32-3f6c-4b29-8cc0-b9678d4b92c2",
+        "4f853382-c3ca-46d9-a018-2b13144826ce",
+        "62d85d96-b027-452a-889f-d5d61dc81f75",
+        "e41ba71d-9abe-4170-bdf0-7dcdeaddbced"
+      ]
+    },
+    "obis-Antalis-1893.json": {
+      "total": 2,
+      "source": "https://api.obis.org/v3/occurrence?taxonid=196374&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "localities": {
+        "station199": 1,
+        "station213": 1
+      },
+      "ids": [
+        "2f4fe14f-5f1b-4d5a-8cc8-d2ff23590021",
+        "d9291d65-bd0f-40ce-a98e-3796328a8a32"
+      ]
+    }
+  },
+  "assertions": [
+    {
+      "page": 32372961,
+      "name": "Pleurotoma modiola",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_33",
+      "obis": "https://obis.org/occurrence/fd0cfaa8-5820-4060-a2b8-5ea8fb123eb8",
+      "indexed_name": "Anacithara modica"
+    },
+    {
+      "page": 32372961,
+      "name": "Pleurotoma loprestianum",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_34",
+      "obis": "https://obis.org/occurrence/e0a4ecc4-369c-4996-a742-fcec3bb778ee",
+      "indexed_name": "Drilliola loprestiana"
+    },
+    {
+      "page": 32372961,
+      "name": "Pleurotoma loprestianum",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_101",
+      "obis": "https://obis.org/occurrence/1b1a6247-5ed1-4da9-9c16-6a768b5ad0fa",
+      "indexed_name": "Drilliola loprestiana"
+    },
+    {
+      "page": 32372961,
+      "name": "Pleurotoma loprestianum",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_137",
+      "obis": "https://obis.org/occurrence/821fb724-a0af-410d-a684-8b357252925f",
+      "indexed_name": "Drilliola loprestiana"
+    },
+    {
+      "page": 32372961,
+      "name": "Defrancia anceps",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_138",
+      "obis": "https://obis.org/occurrence/51577cc4-2f4f-4607-a6da-70bb678f868e",
+      "indexed_name": "Teretia anceps"
+    },
+    {
+      "page": 32372961,
+      "name": "Defrancia clathrata",
+      "station": 64,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_68",
+      "obis": "https://obis.org/occurrence/9e9bfe18-9eca-447c-9392-8a46d7eedf4f",
+      "indexed_name": "Apsendesia"
+    },
+    {
+      "page": 32372961,
+      "name": "Defrancia clathrata",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_102",
+      "obis": "https://obis.org/occurrence/6fc74c78-7880-40ce-9287-3735bea19b81",
+      "indexed_name": "Apsendesia"
+    },
+    {
+      "page": 32372961,
+      "name": "Raphitoma nuperrima",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_4",
+      "obis": "https://obis.org/occurrence/c8b52223-340d-44e2-bdb4-9d003ba4dd2c",
+      "indexed_name": "Vexiguraleus hispidulus"
+    },
+    {
+      "page": 32372961,
+      "name": "Raphitoma nuperrima",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_35",
+      "obis": "https://obis.org/occurrence/662fa9fc-b3d3-4f4a-afc8-19974ed6fb07",
+      "indexed_name": "Vexiguraleus hispidulus"
+    },
+    {
+      "page": 32372961,
+      "name": "Raphitoma nuperrima",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_139",
+      "obis": "https://obis.org/occurrence/57d902ce-1b90-4cbe-8b5e-4c9eee52ed0e",
+      "indexed_name": "Vexiguraleus hispidulus"
+    },
+    {
+      "page": 32372960,
+      "name": "Pleurotoma macra",
+      "station": 19,
+      "method": "reviewed_variant",
+      "occurrence_id": "Pola_Mollusca_26",
+      "obis": "https://obis.org/occurrence/5fd20e26-0ea1-4626-8e79-f62129435bd7",
+      "indexed_name": "Turris"
+    },
+    {
+      "page": 32372960,
+      "name": "Pleurotoma macra",
+      "station": 62,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_59",
+      "obis": "https://obis.org/occurrence/e2b9f23d-f47f-426d-b3c0-0b22f60862fd",
+      "indexed_name": "Benthomangelia macra"
+    },
+    {
+      "page": 32372960,
+      "name": "Pleurotoma macra",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_140",
+      "obis": "https://obis.org/occurrence/6bd3de5e-1e37-415d-966d-b856e0148e07",
+      "indexed_name": "Benthomangelia macra"
+    },
+    {
+      "page": 32372960,
+      "name": "Taranis alexandrina",
+      "station": 82,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_78",
+      "obis": "https://obis.org/occurrence/ac6e53c0-a4ac-4139-9c19-79d8245bd365",
+      "indexed_name": "Taranis moerchii"
+    },
+    {
+      "page": 32372959,
+      "name": "Defrancia implicisculpta",
+      "station": 82,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_79",
+      "obis": "https://obis.org/occurrence/47b51a28-a882-46f4-a7f0-8513b0707ecc",
+      "indexed_name": "Pleurotomella eurybrocha"
+    },
+    {
+      "page": 32372959,
+      "name": "Aporrhais serreseanus",
+      "station": 204,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_120",
+      "obis": "https://obis.org/occurrence/a7e41428-d4b2-4cc7-ad9e-07b8fb99b76f",
+      "indexed_name": "Aporrhais serresiana"
+    },
+    {
+      "page": 32372959,
+      "name": "Aporrhais serreseanus",
+      "station": 227,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_155",
+      "obis": "https://obis.org/occurrence/cab7a7cd-25ec-4193-a033-c3d321dde3aa",
+      "indexed_name": "Aporrhais serresiana"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa cimicoides",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_5",
+      "obis": "https://obis.org/occurrence/1df8f462-1192-4e53-aa7e-1d6bfafafaf0",
+      "indexed_name": "Alvania cimicoides"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa cimicoides",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_36",
+      "obis": "https://obis.org/occurrence/55258974-28f6-43bc-ac5e-d982be01922d",
+      "indexed_name": "Alvania cimicoides"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa cimicoides",
+      "station": 62,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_60",
+      "obis": "https://obis.org/occurrence/e7adacdf-72db-4839-a8b5-abb7cf8431e9",
+      "indexed_name": "Alvania cimicoides"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa cimicoides",
+      "station": 64,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_69",
+      "obis": "https://obis.org/occurrence/f4463e3c-7052-44ed-b9ba-7a4390f6b947",
+      "indexed_name": "Alvania cimicoides"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa cimicoides",
+      "station": 103,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_87",
+      "obis": "https://obis.org/occurrence/618302ec-e1bd-4ecd-9b47-0899166d46e5",
+      "indexed_name": "Alvania cimicoides"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa cimicoides",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_103",
+      "obis": "https://obis.org/occurrence/6a1093f6-6b7a-421d-b45c-d4e048e1d169",
+      "indexed_name": "Alvania cimicoides"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa cimicoides",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_141",
+      "obis": "https://obis.org/occurrence/289ac7f1-2174-49e6-bc24-0478aada9734",
+      "indexed_name": "Alvania cimicoides"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa subsoluta",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_6",
+      "obis": "https://obis.org/occurrence/e0567f64-f884-4943-b2cc-3e80e65fb681",
+      "indexed_name": "Alvania subsoluta"
+    },
+    {
+      "page": 32372959,
+      "name": "Rissoa subsoluta",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_37",
+      "obis": "https://obis.org/occurrence/d46d8caf-06f2-444c-832d-765557a27e14",
+      "indexed_name": "Alvania subsoluta"
+    },
+    {
+      "page": 32372958,
+      "name": "Turritella triplicata",
+      "station": 227,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_156",
+      "obis": "https://obis.org/occurrence/7a1bc5eb-2da5-4c48-ad2f-33b5ede4d258",
+      "indexed_name": "Helminthia triplicata"
+    },
+    {
+      "page": 32372958,
+      "name": "Janthina nitens",
+      "station": 27,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_27",
+      "obis": "https://obis.org/occurrence/da570f68-b35c-4ef5-a0df-c3e9b7ad72e4",
+      "indexed_name": "Janthina globosa"
+    },
+    {
+      "page": 32372958,
+      "name": "Janthina nitens",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_38",
+      "obis": "https://obis.org/occurrence/89eea659-3d31-47ae-a243-76e9f1fe5d47",
+      "indexed_name": "Janthina globosa"
+    },
+    {
+      "page": 32372958,
+      "name": "Janthina communis",
+      "station": 27,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_28",
+      "obis": "https://obis.org/occurrence/ee1bb389-977e-46b9-a9df-03e68371db55",
+      "indexed_name": "Janthina janthina"
+    },
+    {
+      "page": 32372958,
+      "name": "Janthina communis",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_39",
+      "obis": "https://obis.org/occurrence/43758256-2bde-4aa3-afb7-47690def533e",
+      "indexed_name": "Janthina janthina"
+    },
+    {
+      "page": 32372958,
+      "name": "Trochus profugus",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_40",
+      "obis": "https://obis.org/occurrence/a4c86616-8049-47e5-acae-c2730990d296",
+      "indexed_name": "Danilia tinei"
+    },
+    {
+      "page": 32372958,
+      "name": "Trochus profugus",
+      "station": 37,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_49",
+      "obis": "https://obis.org/occurrence/88fa3225-b010-4e55-8a0f-4b798998003a",
+      "indexed_name": "Danilia tinei"
+    },
+    {
+      "page": 32372958,
+      "name": "Trochus profugus",
+      "station": 62,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_61",
+      "obis": "https://obis.org/occurrence/e4975eeb-24e1-4b76-a3a5-40eed450a770",
+      "indexed_name": "Danilia tinei"
+    },
+    {
+      "page": 32372958,
+      "name": "Trochus profugus",
+      "station": 64,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_70",
+      "obis": "https://obis.org/occurrence/b768be62-5690-4056-a8d2-ce974afb230f",
+      "indexed_name": "Danilia tinei"
+    },
+    {
+      "page": 32372958,
+      "name": "Trochus profugus",
+      "station": 82,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_80",
+      "obis": "https://obis.org/occurrence/54bc8fce-24a9-4e2f-afeb-f4a0ff15cff2",
+      "indexed_name": "Danilia tinei"
+    },
+    {
+      "page": 32372958,
+      "name": "Trochus millegranus",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_104",
+      "obis": "https://obis.org/occurrence/6adc2fa7-94ed-4103-b92d-21328b188294",
+      "indexed_name": "Clelandella miliaris"
+    },
+    {
+      "page": 32372958,
+      "name": "Craspedotus tinei",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_105",
+      "obis": "https://obis.org/occurrence/9fed2654-960e-40fe-865f-5d9619a27c22",
+      "indexed_name": "Danilia"
+    },
+    {
+      "page": 32372958,
+      "name": "Scissurella aspera",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_106",
+      "obis": "https://obis.org/occurrence/eee8a077-13fd-410a-8a42-2008d1179aef",
+      "indexed_name": "Anatoma aspera"
+    },
+    {
+      "page": 32372958,
+      "name": "Scissurella aspera",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_142",
+      "obis": "https://obis.org/occurrence/6cf31013-be14-4f0e-bfe6-6af31f0c442f",
+      "indexed_name": "Anatoma aspera"
+    },
+    {
+      "page": 32372958,
+      "name": "Scissurella costata",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_107",
+      "obis": "https://obis.org/occurrence/d37b7e8a-94a6-406c-b121-96431179fc31",
+      "indexed_name": "Scissurella costata"
+    },
+    {
+      "page": 32372958,
+      "name": "Emarginula conica",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_108",
+      "obis": "https://obis.org/occurrence/21453603-8874-4e86-952e-0a4bcec44d0d",
+      "indexed_name": "Emarginula fissura"
+    },
+    {
+      "page": 32372957,
+      "name": "Tectura unicolor",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_41",
+      "obis": "https://obis.org/occurrence/cd07d3bd-f9ea-4c04-99f8-81091a99470e",
+      "indexed_name": "Tectura virginea"
+    },
+    {
+      "page": 32372957,
+      "name": "Tectura unicolor",
+      "station": 82,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_81",
+      "obis": "https://obis.org/occurrence/1b7678a1-7f19-40bb-968f-df16e0388f56",
+      "indexed_name": "Tectura virginea"
+    },
+    {
+      "page": 32372957,
+      "name": "Tectura unicolor",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_143",
+      "obis": "https://obis.org/occurrence/83cb2767-1a36-4734-8308-0f0e152066b5",
+      "indexed_name": "Tectura virginea"
+    },
+    {
+      "page": 32372957,
+      "name": "Bulla utriculus",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_7",
+      "obis": "https://obis.org/occurrence/f810167b-fb0f-4dcc-afd8-fcdf7e57e9d7",
+      "indexed_name": "Roxania utriculus"
+    },
+    {
+      "page": 32372957,
+      "name": "Actaeon pusillus",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_8",
+      "obis": "https://obis.org/occurrence/42638b37-de0e-4c73-a5d7-47731aaf9edf",
+      "indexed_name": "Elysia"
+    },
+    {
+      "page": 32372957,
+      "name": "Actaeon pusillus",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_144",
+      "obis": "https://obis.org/occurrence/263e4290-1bc9-49c7-ac42-c0ec0bfaea3e",
+      "indexed_name": "Elysia"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_9",
+      "obis": "https://obis.org/occurrence/604bd1d9-f67d-4a42-8f7d-25799de399f4",
+      "indexed_name": "Antalis agilis"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 9,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_20",
+      "obis": "https://obis.org/occurrence/6a8ff469-b2a1-4ac3-ac40-915550ea9e78",
+      "indexed_name": "Antalis agilis"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 27,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_29",
+      "obis": "https://obis.org/occurrence/636b9782-40df-4310-81c3-8e1d88496741",
+      "indexed_name": "Antalis agilis"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 62,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_62",
+      "obis": "https://obis.org/occurrence/78adbac7-3c4d-4d6c-af29-2dda57db6165",
+      "indexed_name": "Antalis agilis"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 197,
+      "method": "reviewed_variant",
+      "occurrence_id": "Pola_Mollusca_115",
+      "obis": "https://obis.org/occurrence/767357a5-5e80-4335-a415-f528ef10498a",
+      "indexed_name": "Dentalium"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 199,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_116",
+      "obis": "https://obis.org/occurrence/d9291d65-bd0f-40ce-a98e-3796328a8a32",
+      "indexed_name": "Antalis agilis"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_145",
+      "obis": "https://obis.org/occurrence/2f4fe14f-5f1b-4d5a-8cc8-d2ff23590021",
+      "indexed_name": "Antalis agilis"
+    },
+    {
+      "page": 32372957,
+      "name": "Dentalium agile",
+      "station": 214,
+      "table_page_id": 32372964,
+      "table_entry": "Dentalium (Antalis) agile Sars.",
+      "account_station_token": "214",
+      "taxon_lookup": "Antalis agilis",
+      "status_at_collection": "unspecified",
+      "method": "unrepresented_in_provider",
+      "event": {
+        "date": "1893-08-12",
+        "longitude_dms_e": [
+          26,
+          43,
+          0
+        ],
+        "latitude_dms_n": [
+          36,
+          37,
+          0
+        ],
+        "sturany_depth_m": 533,
+        "locality": "Östlich von Stampaglia, Sporaden",
+        "oberwimmer_page_id": 32373003,
+        "oberwimmer_depth_m": 192,
+        "sample_count": null
+      }
+    },
+    {
+      "page": 32372957,
+      "name": "Siphonodentalium quinquangulare",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_10",
+      "obis": "https://obis.org/occurrence/59041447-450f-488c-aa85-753823331350",
+      "indexed_name": "Siphonodentalium"
+    },
+    {
+      "page": 32372957,
+      "name": "Siphonodentalium quinquangulare",
+      "station": 9,
+      "method": "reviewed_variant",
+      "occurrence_id": "Pola_Mollusca_21",
+      "obis": "https://obis.org/occurrence/74ff3b47-839e-4436-807d-11c158719fac",
+      "indexed_name": "Siphonodentalium"
+    },
+    {
+      "page": 32372957,
+      "name": "Siphonodentalium quinquangulare",
+      "station": 62,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_63",
+      "obis": "https://obis.org/occurrence/d9d2c8e3-a520-468a-a7b0-542db97e562f",
+      "indexed_name": "Siphonodentalium"
+    },
+    {
+      "page": 32372957,
+      "name": "Siphonodentalium quinquangulare",
+      "station": 213,
+      "method": "reviewed_variant",
+      "occurrence_id": "Pola_Mollusca_146",
+      "obis": "https://obis.org/occurrence/5bd7d6c5-e2c2-4c95-a9f8-ff6233d4daa8",
+      "indexed_name": "Siphonodentalium"
+    },
+    {
+      "page": 32372957,
+      "name": "Cadulus jeffreysi",
+      "station": 194,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_109",
+      "obis": "https://obis.org/occurrence/a45e2a12-d378-4638-92e2-2c33fab12f8a",
+      "indexed_name": "Cadulus jeffreysii"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 1,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_11",
+      "obis": "https://obis.org/occurrence/53797a1c-defd-4bea-8fe4-85f3d1f5b7fd",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 9,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_22",
+      "obis": "https://obis.org/occurrence/a200230c-2acf-431c-8c6e-1b648e9a282a",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 36,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_42",
+      "obis": "https://obis.org/occurrence/70e89a51-f540-4300-a276-68a18834208c",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 62,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_64",
+      "obis": "https://obis.org/occurrence/5208335f-7a22-4926-b34e-ab4ea4e741e8",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 197,
+      "table_page_id": 32372965,
+      "table_entry": "*Syndosmya longicallis Scacchi.",
+      "account_station_token": "*197",
+      "taxon_lookup": "Abra longicallus",
+      "status_at_collection": "reported_alive",
+      "method": "unrepresented_in_provider",
+      "event": {
+        "date": "1893-07-26",
+        "longitude_dms_e": [
+          23,
+          11,
+          0
+        ],
+        "latitude_dms_n": [
+          35,
+          45,
+          0
+        ],
+        "sturany_depth_m": 608,
+        "locality": "Zwischen Cerigo und Candia (Creta)",
+        "sample_count": null
+      }
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 199,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_117",
+      "obis": "https://obis.org/occurrence/474ce58d-a8ec-4199-bdb3-6f11eaf6bbab",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 204,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_121",
+      "obis": "https://obis.org/occurrence/62d85d96-b027-452a-889f-d5d61dc81f75",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 208,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_123",
+      "obis": "https://obis.org/occurrence/211d06af-00d6-47ab-ac15-3a72238cf1d6",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 209,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_126",
+      "obis": "https://obis.org/occurrence/e41ba71d-9abe-4170-bdf0-7dcdeaddbced",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 210,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_131",
+      "obis": "https://obis.org/occurrence/4f853382-c3ca-46d9-a018-2b13144826ce",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_147",
+      "obis": "https://obis.org/occurrence/4ecf9c32-3f6c-4b29-8cc0-b9678d4b92c2",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 214,
+      "table_page_id": 32372964,
+      "table_entry": "*Syndosmya longicallis Scacchi.",
+      "account_station_token": "*214",
+      "taxon_lookup": "Abra longicallus",
+      "status_at_collection": "reported_alive",
+      "method": "unrepresented_in_provider",
+      "event": {
+        "date": "1893-08-12",
+        "longitude_dms_e": [
+          26,
+          43,
+          0
+        ],
+        "latitude_dms_n": [
+          36,
+          37,
+          0
+        ],
+        "sturany_depth_m": 533,
+        "locality": "Östlich von Stampaglia, Sporaden",
+        "oberwimmer_page_id": 32373003,
+        "oberwimmer_depth_m": 192,
+        "sample_count": null
+      }
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 229,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_162",
+      "obis": "https://obis.org/occurrence/1e2c4cee-a268-44d9-b919-12a3228eac38",
+      "indexed_name": "Abra longicallus"
+    },
+    {
+      "page": 32372956,
+      "name": "Syndosmya longicallis",
+      "station": 237,
+      "table_page_id": 32372963,
+      "table_entry": "Syndosmya longicallis Scacchi.",
+      "account_station_token": "237",
+      "taxon_lookup": "Abra longicallus",
+      "status_at_collection": "unspecified",
+      "method": "unrepresented_in_provider",
+      "event": {
+        "date": "1893-08-31",
+        "longitude_dms_e": [
+          25,
+          13,
+          0
+        ],
+        "latitude_dms_n": [
+          40,
+          17,
+          0
+        ],
+        "sturany_depth_m": 588,
+        "locality": "Südwestlich von Samotraki (Äg. M.)",
+        "sample_count": null
+      }
+    },
+    {
+      "page": 32372956,
+      "name": "Lyonsia aegeensis",
+      "station": 199,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_118",
+      "obis": "https://obis.org/occurrence/c50f99e3-9394-42fc-8df6-7672189a717e",
+      "indexed_name": "Allogramma formosa"
+    },
+    {
+      "page": 32372956,
+      "name": "Lyonsia aegeensis",
+      "station": 213,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_148",
+      "obis": "https://obis.org/occurrence/1bb88aef-7d02-40be-b0bc-67f7db41a04a",
+      "indexed_name": "Allogramma formosa"
+    },
+    {
+      "page": 32372956,
+      "name": "Lyonsia aegeensis",
+      "station": 237,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_164",
+      "obis": "https://obis.org/occurrence/3e28d9ab-c5e8-4327-bab7-9e2b9943de69",
+      "indexed_name": "Allogramma formosa"
+    },
+    {
+      "page": 32372956,
+      "name": "Pecchiolia berenicensis",
+      "station": 37,
+      "method": "exact",
+      "occurrence_id": "Pola_Mollusca_50",
+      "obis": "https://obis.org/occurrence/5e950b3d-3d6c-4ac8-9579-0d1c59b899dc",
+      "indexed_name": "Haliris berenicensis"
+    }
+  ]
+}

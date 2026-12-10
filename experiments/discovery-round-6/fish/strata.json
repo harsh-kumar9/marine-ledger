@@ -1,0 +1,8 @@
+{
+ "eligible_stations": [[1,45],[95,141]],
+ "coverage_basis": "First three southern cruises in both years. Tables 1.1 and 1.3 delimit the regional tranches; chapter 2 and Fig. 2.1 define coverage. Exclude extra benthos-only deep stations. All table entries are single-vessel Margus II. No baseline catch contrast had been calculated at this stage.",
+ "strata": "Cruise-season, which already encodes geographic sector (three southern trips per year), crossed with published depth bands 100-149, 150-199, 200-249, 250-299, 300-399, 400-510 m from Table 1.1. Mid-study port interruptions within cruise 9702 are not new geographic sectors.",
+ "indicators": "All Octocorallia and Hexacorallia in Table 2.2 count as corals plus Porifera as sponges. The only hydrocoral record is extra 2 outside regular coverage. Other hydroids are excluded.",
+ "test": "Use a common stratum-conditional mean difference weighted by n1*n0/n. Conditional independence of positive benthic label and fish response is tested using two-sided exact rank permutation within eligible mixed strata. Sensitivities normalized by soak time; occupied hooks per 1000; separately by season, coral, sponge; compare with other invertebrate-positive controls. No multiplicity-corrected confirmatory claims for secondary tests.",
+ "revisits": "Exploratory robustness. For each 1996-1997 pair in same sector, within 20 km and 25 m depth difference, choose mutually nearest eligible spatial neighbor. Cases with differing indicator across years give paired contrasts oriented positive minus negative. Apply exact two-sided sign test; list counts with 1996 vs 1997 positive, since a common season effect could bias results."
+}

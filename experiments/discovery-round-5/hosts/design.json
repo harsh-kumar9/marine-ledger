@@ -1,0 +1,8 @@
+{
+ "question":"Can another physically documented encounter establish a host for the deep-water wentletrap Opaliopsis atlantis?",
+ "prior_information":"Mifsud 2009 in Malta documents one attached live individual. Gazul and the northern Aegean provide live individuals. The published 2020 Mediterranean synthesis, as well as Gazul and Colombia searches, are known comparisons. Initial bibliographic search identifies the original Cuban type and original name Nystiella atlantis.",
+ "planned_focal_checks":["Inspect the extant Cuban holotype label/media and the 1952 protologue including material and habitat. Compare the original station inventory where retrieved.","Check earlier Malta and Aegean source descriptions, later citations and reported congeneric records that were presented under an incorrect species name. Do not count re-used encounters twice. The second anemone on the same piece of coral in Mifsud is the negative within the positive event."],
+ "positive":"An explicitly attached, feeding or egg-laying animal identified by the primary observer or a labeled, physically joined specimen. Shared haul or substrate alone fails. Record separately whether feeding was actually observed.",
+ "fallback":"A bounded independent comparison in coral-associated Epidendrium, a wentletrap also recorded as shells at Gazul. Compare direct contacts under the old name Epitonium billeeanum with taxonomically revised voucher and host evidence. Do not transfer that result to O. atlantis.",
+ "date":"2026-11-26"
+}

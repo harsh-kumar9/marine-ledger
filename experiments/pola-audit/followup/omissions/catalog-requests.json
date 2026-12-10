@@ -1,0 +1,305 @@
+{
+  "retrieval_date": "2026-11-25",
+  "requests": [
+    {
+      "file": "sources/obis-139453-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=139453&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "f38b99ef3ac6804d67c968cdbc0ef6592f718ec5175ab8f64bc295e07747dbe2",
+      "rows": 4
+    },
+    {
+      "file": "sources/obis-138791-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=138791&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "69fa932c9fafdca7b9d180368b0b8d87b6189a3c7ecbcb356c7d5fdaed158a3d",
+      "rows": 2
+    },
+    {
+      "file": "sources/obis-138799-1890.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=138799&startdate=1890-01-01&enddate=1890-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "7c6511c5a449c81fed80366be5848482ad7b184e93932e34366716a775448987",
+      "rows": 3
+    },
+    {
+      "file": "sources/obis-138799-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=138799&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "a721ef13ff58c29b2756a5f61766fe24e4d256c4e0025fa4bf04c486c3641ac8",
+      "rows": 4
+    },
+    {
+      "file": "sources/obis-140461-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140461&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-140449-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140449&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-140702-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140702&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-140687-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140687&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "105f600d09be1208d1c05f6cec1d38a8f5077b2bda577601965b7ae9560c46a8",
+      "rows": 1
+    },
+    {
+      "file": "sources/obis-147154-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=147154&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "583475f72c772029dd4c54f41e19f42507eeed27df40ebf7b3e88d72e7c582d6",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-140700-1890.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140700&startdate=1890-01-01&enddate=1890-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "158999bf5fa4a5bff52ef94cdf87eca0d38c88748ec1d114362bd20e6d9fd1ba",
+      "rows": 2
+    },
+    {
+      "file": "sources/obis-140700-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=140700&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "42d0f9c022d1f8d87446e7656ee59a8634a02d94212943fd709436934afd2f57",
+      "rows": 1
+    },
+    {
+      "file": "sources/match-138791.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Asperarca%20nodulosa&kingdom=Animalia",
+      "sha256": "5f0cf648f071468d7ede3564887714c60d4d56b8dfa00eb0cb324d22bec26c85",
+      "rows": null
+    },
+    {
+      "file": "sources/match-138799.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Bathyarca%20pectunculoides&kingdom=Animalia",
+      "sha256": "e97096e78c18a3cb4f353f14d45eee96cfd08eddb37b661ed5a94fd10e850cf4",
+      "rows": null
+    },
+    {
+      "file": "sources/match-139453.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Cuspidaria%20rostrata&kingdom=Animalia",
+      "sha256": "88538e5cbfe4e59ae81a868d4c1798c5483f4ac304200ff9f52270993c9d82b9",
+      "rows": null
+    },
+    {
+      "file": "sources/match-140449.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Dacrydium%20vitreum&kingdom=Animalia",
+      "sha256": "6f39e806b08ac48dfad5fb0474c24fe370f11ad24cda506c5ad5c94c1724dc34",
+      "rows": null
+    },
+    {
+      "file": "sources/match-140461.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Modiolula%20phaseolina&kingdom=Animalia",
+      "sha256": "2ba6063581c32a78701f00c65cac1783546ee53146d2591bb478d2c9798ac92a",
+      "rows": null
+    },
+    {
+      "file": "sources/match-140687.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Aequipecten%20opercularis&kingdom=Animalia",
+      "sha256": "268b5efbdf5f435b2d45f8507221650a2c13dc144b9c4efc2be13449108e41d9",
+      "rows": null
+    },
+    {
+      "file": "sources/match-140700.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Cyclopecten%20hoskynsi&kingdom=Animalia",
+      "sha256": "93f8eb5171643f86d85ba4abe3d0cf811c9e4a4413b0e75b77cff09f7a0dd3e5",
+      "rows": null
+    },
+    {
+      "file": "sources/match-140702.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Delectopecten%20vitreus&kingdom=Animalia",
+      "sha256": "ef5e234c8aea9c3a4ff125a53ad57775c9200b9e93799940c7e610b0b80dc6c3",
+      "rows": null
+    },
+    {
+      "file": "sources/match-147154.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Similipecten%20similis&kingdom=Animalia",
+      "sha256": "159902eb265460840d79b511cf712cc1baf8be4bf531b03f141c52df6ca74a97",
+      "rows": null
+    },
+    {
+      "file": "sources/match-138748.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Anomia%20ephippium&kingdom=Animalia",
+      "sha256": "bcd08b6c31b2108025430c9cbad1e1b45c279e2dadca32a2e6ed768788aabaf0",
+      "rows": null
+    },
+    {
+      "file": "sources/obis-138748-1893.json",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=138748&startdate=1893-01-01&enddate=1893-12-31&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "f568d69e2d0bb2a4797d3dcb665c91d61f763267167bd441434aeecb3348802f",
+      "rows": 1
+    },
+    {
+      "file": "sources/obis-1893-08-01.json",
+      "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20((22%2035%2C27%2035%2C27%2041%2C22%2041%2C22%2035))&startdate=1893-08-01&enddate=1893-08-01&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "0952e4e4d104723c0be851d62a92a725e8469d0ecf654a0a7576e94d4edfae64",
+      "rows": 4
+    },
+    {
+      "file": "sources/gbif-1893-08-01.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?event_date=1893-08-01&decimal_latitude=35,41&decimal_longitude=22,27&limit=300",
+      "sha256": "a6c5242d0e1c9f55dadf5015b79a2ea90e321cbf27a748a90ea27e70c1f60d63",
+      "rows": 4
+    },
+    {
+      "file": "sources/gbif-138748-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=5188926&year=1893&limit=300",
+      "sha256": "939d979bcdde7d80804a66fdd9639a730f7a8c80d163576b3a3bfa380323e49b",
+      "rows": 1
+    },
+    {
+      "file": "sources/gbif-138791-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=4373168&year=1893&limit=300",
+      "sha256": "44104bd82355c381a276fd093ecb411b2107dff41e8aac24e78a1526a31b3c72",
+      "rows": 2
+    },
+    {
+      "file": "sources/gbif-138799-1890.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2286255&year=1890&limit=300",
+      "sha256": "4d58a9c30144dfc79877dc10e3fc4ec8d7ddceef40af53fc64818cf3b4c69e6d",
+      "rows": 3
+    },
+    {
+      "file": "sources/gbif-138799-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2286255&year=1893&limit=300",
+      "sha256": "c52abd365309d8d7987859efced0391a023ad6ea2707967f21147f14179f73b9",
+      "rows": 4
+    },
+    {
+      "file": "sources/gbif-139453-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=9710292&year=1893&limit=300",
+      "sha256": "29b8477c5d7c891eacc3792a1eb8bf7d338f1a84f9132b6be1e032a35dc5a9a5",
+      "rows": 4
+    },
+    {
+      "file": "sources/gbif-140449-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=5188823&year=1893&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/gbif-140461-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2285762&year=1893&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/gbif-140687-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2285838&year=1893&limit=300",
+      "sha256": "8888ee775729e08563506e84ad25f103bd4ecd66029d53c8ef3ca43fcb3002d9",
+      "rows": 10
+    },
+    {
+      "file": "sources/gbif-140700-1890.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=4374463&year=1890&limit=300",
+      "sha256": "bedaab2830d534d65153342ad5ad93c20d34f96a7da37c38e67639a2460639bb",
+      "rows": 2
+    },
+    {
+      "file": "sources/gbif-140700-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=4374463&year=1893&limit=300",
+      "sha256": "df3fed6d3607294a420d5a562f7a9aba53ffbff0dfbe5ddf8917eb7e5f779d32",
+      "rows": 1
+    },
+    {
+      "file": "sources/gbif-140702-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=2285983&year=1893&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/gbif-147154-1893.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=4374436&year=1893&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "rows": 0
+    },
+    {
+      "file": "sources/obis-1893-07-22.json",
+      "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20((22%2035%2C27%2035%2C27%2041%2C22%2041%2C22%2035))&startdate=1893-07-22&enddate=1893-07-22&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "6bc0c36dda7a4e5ca342fc38af8305fb015fe391b1631bd10c4ad5523b141a20",
+      "rows": 19
+    },
+    {
+      "file": "sources/gbif-1893-07-22.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?event_date=1893-07-22&decimal_latitude=35,41&decimal_longitude=22,27&limit=300",
+      "sha256": "857c4d821d5fad0fa3f4daa19e28a02f1dde556dbbe8fd1329157b787e51c47d",
+      "rows": 22
+    },
+    {
+      "file": "sources/obis-1890-09-02.json",
+      "url": "https://api.obis.org/v3/occurrence?geometry=POLYGON%20((19%2032%2C21%2032%2C21%2034%2C19%2034%2C19%2032))&startdate=1890-09-02&enddate=1890-09-02&size=500&fields=id%2CoccurrenceID%2CdatasetID%2CscientificName%2CoriginalScientificName%2CverbatimIdentification%2CaphiaID%2Clocality%2CeventID%2CeventDate%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters",
+      "sha256": "9f7bc3be5fda4f1efe8ee150596c91efdf3306299ac4a5056964d712c7015b7f",
+      "rows": 19
+    },
+    {
+      "file": "sources/gbif-1890-09-02.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?event_date=1890-09-02&decimal_latitude=32,34&decimal_longitude=19,21&limit=300",
+      "sha256": "abfecf1734a854a6b72cd0e13be61e312b865e8cc65651a1791ad706947d3626",
+      "rows": 19
+    },
+    {
+      "file": "sources/taxon-139453.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/139453",
+      "sha256": "685b81e39828673e1edb8b4deb0b6704233425a406949ad217a9443514ee17ac",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-138791.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/138791",
+      "sha256": "3372da0b728d016eb2c562488f9b0fbab282b536c3f68b1213f4d2ff486770a0",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-138799.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/138799",
+      "sha256": "97c65915da5d434580ab683102314c6f80b530cc0f132c1fd75af8881bcd02d5",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-140461.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/140461",
+      "sha256": "2ed058a2c2e6627e954059c71a231e354f8630f3f3828b3d529b4e82b7d68833",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-140449.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/140449",
+      "sha256": "b4e22eb3386c7db069c00816b39a59337c1fe23527d37faa73867ccfc8935234",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-140702.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/140702",
+      "sha256": "ef966d2f128bad3441705a4f4b0e42d42ad5dfb79b0e1984edc3dd1771a333bd",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-140687.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/140687",
+      "sha256": "bafca73f79cc0b6e081c4f2ec1df978244717c6e1ac8303a2ab5e8ec472c1908",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-147154.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/147154",
+      "sha256": "f325f645a081f3129736311abf875297cb893409396d50b3ec970e916bbc6830",
+      "rows": null
+    },
+    {
+      "file": "sources/taxon-140700.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/140700",
+      "sha256": "03eda917dd226e91ba06285d95947c46eeccf2844d75f66786923f0f035c9ce0",
+      "rows": null
+    },
+    {
+      "file": "sources/name-anomia-ephippium.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Anomia%20ephippium?like=false&marine_only=true",
+      "sha256": "af77e737e18c3b89dda34055b6bc9bcfb9ed18ee8b3cd0fb9e7d384ec2209a1e",
+      "rows": null
+    }
+  ]
+}

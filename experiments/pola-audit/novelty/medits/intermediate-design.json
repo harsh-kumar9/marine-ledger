@@ -1,0 +1,5 @@
+{
+  "question": "At each of the eight grounds with positive paired endpoints, do other, intervening survey years document additional recaptures?",
+  "frozen_before_examining_intermediate_ground_series": true,
+  "selection": "Publish all eight endpoint-positive grounds, including sites with no intermediate detection. Use the same GSA, 0.1 degree cell and 50 m mean-depth band. Exclude the two endpoint years and treat each available intervening calendar year once. Retain all years with a catch inventory; flag years where the focal species was recorded elsewhere in the GSA and any unobserved years. Repeat using shooting positions within 3 km of the earlier positive, and report the shortest interval between repeat detections. This conditional descriptive check cannot estimate the relative success rate at unknown sites or prove continuous occupancy between surveys."
+}

@@ -1,0 +1,58 @@
+# Printed page, station, ordered historical species. Periods join genus and epithet; leading stars are printed live marks.
+# Subgenera omitted, ditto signs expanded, single entries mentioning a variety or synonym counted once.
+4 1 Trophon.vaginatus Fusus.rostratus Nassa.limata Raphitoma.nuperrima Rissoa.cimicoides Rissoa.subsoluta Bulla.utriculus Actaeon.pusillus Dentalium.agile Siphonodentalium.quinquangulare Syndosmya.longicallis Neaera.costellata Neaera.rostrata Kelliella.miliaris Circe.minima Arca.scabra Arca.koreni Lima.sarsii Lima.subauriculata
+4 9 Dentalium.agile Siphonodentalium.quinquangulare Syndosmya.longicallis Neaera.costellata Neaera.rostrata *Pecten.hoskynsi
+4 19 Pleurotoma.macra
+5 27 Janthina.nitens Janthina.communis Dentalium.agile
+5 36 Fusus.bengasiensis Marginella.occulta Natica.millepunctata Pleurotoma.modiola Pleurotoma.loprestianum Raphitoma.nuperrima Rissoa.cimicoides Rissoa.subsoluta Janthina.nitens Janthina.communis Trochus.profugus Tectura.unicolor Syndosmya.longicallis Neaera.costellata Neaera.rostrata Kelliella.miliaris Leda.messanensis *Arca.scabra Arca.koreni Arca.pectunculoides Pecten.hoskynsi Lima.sarsii
+5 37 Trochus.profugus *Pecchiolia.berenicensis Kelliella.miliaris Leda.messanensis Arca.scabra Arca.koreni Pecten.hoskynsi Lima.sarsii Lima.subauriculata
+5 62 Fusus.rostratus Pleurotoma.macra Rissoa.cimicoides Trochus.profugus Dentalium.agile Siphonodentalium.quinquangulare Syndosmya.longicallis Arca.scabra Arca.koreni Lima.subauriculata
+5 64 Defrancia.clathrata Rissoa.cimicoides Trochus.profugus Kelliella.miliaris Arca.scabra Arca.koreni Lima.sarsii Lima.subauriculata
+5 70 *Spondylus.gussonii
+6 73 *Spondylus.gussonii
+6 82 Taranis.alexandrina Defrancia.implicisculpta Trochus.profugus Tectura.unicolor Lucina.amorpha Axinus.flexuosus Isorropodon.perplexum Leda.tenuis Myrina.modiolaeformis
+6 103 Rissoa.cimicoides Venus.ovata Kelliella.miliaris Cardita.aculeata Astarte.triangularis Leda.commutata Arca.koreni Arca.pectunculoides Pecten.similis
+6 194 Marginella.occulta Scalaria.cerigottana Parthenia.excavata Eulimella.scillae Eulimella.ventricosa Pleurotoma.loprestianum Defrancia.clathrata Rissoa.cimicoides Trochus.millegranus Craspedotus.tinei Scissurella.aspera Scissurella.costata Emarginula.conica Cadulus.jeffreysi Kelliella.miliaris Cardita.aculeata *Chama.circinata Astarte.triangularis Arca.koreni Arca.pectunculoides Modiola.phaseolina Dacrydium.vitreum Pecten.opercularis Pecten.similis Lima.sarsii *Anomia.ephippium
+6 197 *Dentalium.agile *Syndosmya.longicallis Arca.scabra
+6 199 Dentalium.agile Syndosmya.longicallis *Lyonsia.aegeensis
+7 200 *Spondylus.gussonii
+7 204 *Aporrhais.serreseanus Syndosmya.longicallis *Arca.scabra
+7 208 Syndosmya.longicallis Neaera.rostrata Arca.koreni
+7 209 Syndosmya.longicallis Neaera.rostrata Nucula.aegeensis Arca.koreni Pecten.hoskynsi
+7 210 *Syndosmya.longicallis Neaera.rostrata Nucula.sulcata *Anomia.ephippium
+7 213 Trophon.vaginatus Trophon.muricatus Pleurotoma.loprestianum Defrancia.anceps Raphitoma.nuperrima Pleurotoma.macra Rissoa.cimicoides Scissurella.aspera Tectura.unicolor Actaeon.pusillus *Dentalium.agile Siphonodentalium.quinquangulare *Syndosmya.longicallis Lyonsia.aegeensis Neaera.abbreviata Neaera.rostrata Kelliella.miliaris Arca.scabra Arca.koreni Arca.pectunculoides Pecten.abyssorum Pecten.hoskynsi Lima.sarsii Lima.subauriculata
+7 214 Nassa.limata Dentalium.agile *Syndosmya.longicallis Neaera.rostrata Pecten.hoskynsi
+7 227 Fusus.pulchellus Aporrhais.serreseanus Turritella.triplicata Corbula.gibba Cardium.minimum *Nucula.sulcata *Pecten.opercularis Pecten.testae
+8 229 Syndosmya.longicallis
+8 237 *Natica.fusca Syndosmya.longicallis Lyonsia.aegeensis Neaera.rostrata
+21 238 Fusus.rostratus
+21 239 *Turritella.communis *Calyptraea.chinensis *Doridium.membranaceum *Nucula.sulcata *Pecten.opercularis *Anomia.ephippium
+21 240 *Capulus.hungaricus *Euplocamus.croceus *Pecten.testae
+21 243 Trophon.muricatus Coralliophila.lamellosa Fusus.craticulatus Fusus.rostratus Nassa.limata Natica.fusca *Aporrhais.pes-pelecani Trivia.europaea
+22 243 Turritella.triplicata Emarginula.fissura Scaphander.lignarius *Pleurobranchus.plumula *Euplocamus.croceus *Corbula.gibba *Venus.ovata *Cardium.minimum Cardita.aculeata Astarte.fusca Nucula.sulcata *Pecten.inflexus *Pecten.testae Anomia.ephippium
+22 247 Fusus.rostratus *Pleurobranchus.plumula *Oscanius.membranaceus Syndosmya.longicallis *Corbula.gibba *Neaera.cuspidata
+22 251 Fusus.rostratus Nassa.limata Natica.fusca *Scaphander.lignarius Venus.ovata *Cardita.aculeata *Nucula.sulcata
+22 255 Fusus.rostratus *Trochus.granulatus
+22 259 *Trophon.vaginatus *Fusus.rostratus *Scaphander.lignarius
+22 260 Fusus.rostratus *Mitrella.scripta *Mitrella.decollata *Turbo.rugosus *Trochus.igneus *Trochus.zizyphinus *Clanculus.corallinus *Emarginula.cancellata *Scaphander.lignarius *Pecten.opercularis *Pecten.pusio *Pecten.testae *Lima.hians
+22 261 *Trochus.magus *Pecten.pusio
+22 267 Fusus.rostratus Nassa.limata *Dentalium.panormitanum Syndosmya.longicallis Corbula.gibba Neaera.cuspidata *Solecurtus.coarctatus Venus.ovata Cardita.aculeata Nucula.sulcata Pecten.opercularis
+23 271 *Coralliophila.lamellosa Turritella.triplicata *Euplocamus.croceus *Dentalium.panormitanum Cytherea.mediterranea Isocardia.cor *Cardita.aculeata Arca.lactea *Pecten.inflexus Pecten.opercularis
+23 274 Fusus.rostratus Natica.fusca Syndosmya.longicallis Nucula.sulcata
+23 279 Pleurotoma.emendatum *Syndosmya.longicallis *Neaera.rostrata *Nucula.sulcata
+23 283 Trochus.millegranus *Doriopsilla.areolata *Cardita.aculeata
+23 284 Cerithium.reticulatum Triforis.perversus Venus.fasciata Venus.ovata *Arca.tetragona *Pecten.jacobaeus
+23 285 Nassa.limata Defrancia.gracilis Turritella.triplicata *Venus.ovata *Cardita.aculeata *Pecten.opercularis
+23 292 Trophon.barvicensis Fusus.rostratus Nassa.limata Natica.fusca Calyptraea.chinensis *Scaphander.lignarius *Venus.ovata *Nucula.sulcata *Arca.lactea *Anomia.ephippium
+23 293 *Trophon.vaginatus Fusus.rostratus *Nassa.limata Venus.ovata
+23 298 Fusus.rostratus Nassa.limata *Natica.fusca Aporrhais.pes-pelecani Dentalium.agile *Syndosmya.longicallis *Arca.scabra Pecten.bruei
+24 301 Nassa.limata
+24 315 Cassidaria.tyrrhena Dentalium.agile
+24 316 *Xylophaga.dorsalis
+24 318 *Dentalium.agile Syndosmya.longicallis
+24 365 Cassidaria.tyrrhena Xylophaga.dorsalis
+24 378 Dentalium.agile *Neaera.rostrata
+24 379 Dentalium.agile
+24 385 *Dentalium.agile *Pecten.bruei
+24 389 Dentalium.agile
+24 399 Fusus.rostratus Nassa.limata

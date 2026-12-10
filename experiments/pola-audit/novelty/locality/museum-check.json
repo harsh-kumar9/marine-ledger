@@ -1,0 +1,280 @@
+{
+  "scope": "Independent specimen and explicit-prior-correction search. 2026-11-25 America/New_York.",
+  "type_series": [
+    {
+      "name": "Graphis pruinosa",
+      "gbif_taxon": 7494479,
+      "holotype": "MNCN 15.05/60140H",
+      "paratypes": "MNCN 15.05/60140P (seven)"
+    },
+    {
+      "name": "Melanella scarifata",
+      "gbif_taxon": 7789133,
+      "holotype": "MNCN 15.05/60139"
+    }
+  ],
+  "printed_east": "Both type entries and the methods give east in Gofas et al. in 2014. The 2015 Graellsia compilation repeats east for both names.",
+  "printed_west": "Pedrouzo et al. attribute their own solenogaster type material to DEEPER 0409 BT04 at Avempace, the precise haul and depths of the gastropods. Their coordinates (one decimal minute) read 36°21.1′ N 3°58.6′ W, 349 m to 36°21.1′ N 3°58.1′ W, 365 m. This establishes that W was already in print for the haul. No explicit E→W correction for these two gastropod names was found in the sources searched.",
+  "sources_primary": [
+    "https://doi.org/10.3989/scimar.04097.27A",
+    "https://doi.org/10.1080/00222933.2014.959576",
+    "https://graellsia.revistas.csic.es/index.php/graellsia/article/download/526/605/0",
+    "https://www.mncn.csic.es/es/colecciones/cientificas/malacologia",
+    "https://www.mncn.csic.es/es/colecciones/buscar",
+    "https://www.gbif.org/dataset/8386db32-f762-11e1-a439-00145eb45e9a"
+  ],
+  "literature_search": [
+    "Graphis pruinosa and Melanella scarifata with BT04, corrected, corrigendum, erratum, W, west, E, oeste, 03°58.58, 03°58.07, 60139 and 60140H/P plus Algarrobo and station terms; search returns pertinent original, companion study and later checklist."
+  ],
+  "gbif": {
+    "g-match": {
+      "path": "sources/museum-g-match.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Graphis%20pruinosa&kingdom=Animalia&phylum=Mollusca",
+      "sha256": "64628bc331a95b2535e7652f1ca2b10c6958c392a14b625b9e2909115e8ef5f6"
+    },
+    "m-match": {
+      "path": "sources/museum-m-match.json",
+      "url": "https://api.gbif.org/v1/species/match?name=Melanella%20scarifata&kingdom=Animalia&phylum=Mollusca",
+      "sha256": "31f676916c2e83b9777901f7a653b45a18aa1c0226f1252b066cff29079151ea"
+    },
+    "g-name": {
+      "path": "sources/museum-g-name.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?scientific_name=Graphis%20pruinosa%20Gofas%20%26%20J.L.Rueda%2C%202014&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "m-name": {
+      "path": "sources/museum-m-name.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?scientific_name=Melanella%20scarifata&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "60139": {
+      "path": "sources/museum-60139.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?catalog_number=15.05%2F60139&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "60140H": {
+      "path": "sources/museum-60140H.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?catalog_number=15.05%2F60140H&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "60140P": {
+      "path": "sources/museum-60140P.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?catalog_number=15.05%2F60140P&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "dataset": {
+      "path": "sources/museum-dataset.json",
+      "url": "https://api.gbif.org/v1/dataset/search?q=MNCN%20Moluscos&limit=10",
+      "sha256": "8bcd5f996e034d4c9e9ea45ecfd33a88e4d63efc030ae625a4cc6d9547873775",
+      "count": 3
+    },
+    "g-key": {
+      "path": "sources/museum-g-key.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=7494479&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "m-key": {
+      "path": "sources/museum-m-key.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=7789133&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "collection": {
+      "path": "sources/museum-collection.json",
+      "url": "https://api.gbif.org/v1/dataset/8386db32-f762-11e1-a439-00145eb45e9a",
+      "sha256": "3baa8bac70d6b716187f924eee2fe4df4ac71b1f78b7330c709200e5cff918b7"
+    },
+    "g-catalog": {
+      "path": "sources/museum-g-catalog.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=8386db32-f762-11e1-a439-00145eb45e9a&q=pruinosa&limit=300",
+      "sha256": "92c10fdd09c18460648d8bfa142e9e276396e92f866df452983b5f58a029180d",
+      "count": 4
+    },
+    "m-catalog": {
+      "path": "sources/museum-m-catalog.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=8386db32-f762-11e1-a439-00145eb45e9a&q=scarifata&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "local-60139": {
+      "path": "sources/museum-local-60139.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=8386db32-f762-11e1-a439-00145eb45e9a&q=60139&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "local-60140": {
+      "path": "sources/museum-local-60140.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=8386db32-f762-11e1-a439-00145eb45e9a&q=60140&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "local-Algarrobo": {
+      "path": "sources/museum-local-Algarrobo.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=8386db32-f762-11e1-a439-00145eb45e9a&q=Algarrobo&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "control": {
+      "path": "sources/museum-control.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=8386db32-f762-11e1-a439-00145eb45e9a&limit=2",
+      "sha256": "701983719e34e61346b7ab558506d25058880bcddfcc1457d84ae036a4ca744e",
+      "count": 17573
+    },
+    "stationW": {
+      "path": "sources/museum-stationW.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?event_date=2009-04-04&decimal_latitude=36.30,36.40&decimal_longitude=-4.05,-3.90&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "stationE": {
+      "path": "sources/museum-stationE.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?event_date=2009-04-04&decimal_latitude=36.30,36.40&decimal_longitude=3.90,4.05&limit=300",
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a",
+      "count": 0
+    },
+    "BT04": {
+      "path": "sources/museum-BT04.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?year=2009&q=BT04&limit=300",
+      "sha256": "663d57812d2911612667f8a1fa7c37b5ebe6beedbe278f98d5ac0d501dbbae50",
+      "count": 3
+    }
+  },
+  "museum_darwin_core": {
+    "url": "https://ipt.gbif.es/archive.do?r=mncn_malac",
+    "sha256": "42b1a65037badab0aec20e96277d7685728adc6cad97834bb52ecdd59c62cfcc",
+    "rows": 17573,
+    "fields": [
+      "id",
+      "modified",
+      "institutionCode",
+      "collectionCode",
+      "basisOfRecord",
+      "occurrenceID",
+      "catalogNumber",
+      "individualCount",
+      "continent",
+      "country",
+      "countryCode",
+      "stateProvince",
+      "locality",
+      "typeStatus",
+      "scientificName",
+      "kingdom",
+      "phylum",
+      "class",
+      "order",
+      "family",
+      "genus",
+      "specificEpithet",
+      "infraspecificEpithet",
+      "scientificNameAuthorship"
+    ],
+    "substring_matches": {
+      "60139": [],
+      "60140": [],
+      "pruinosa": [
+        {
+          "catalogNumber": "15.05/28454",
+          "scientificName": "Lepidotrichia pruinosa (Möllendorff, 1890)",
+          "locality": "Montalbán (Isla de Luzón)"
+        },
+        {
+          "catalogNumber": "15.05/28455",
+          "scientificName": "Lepidotrichia pruinosa (Möllendorff, 1890)",
+          "locality": "Isla de Tablas"
+        },
+        {
+          "catalogNumber": "15.05/28456",
+          "scientificName": "Lepidotrichia pruinosa (Möllendorff, 1890)",
+          "locality": "Isla de Romblón"
+        },
+        {
+          "catalogNumber": "15.05/29543",
+          "scientificName": "Lepidotrichia pruinosa (Möllendorff, 1890)",
+          "locality": "Daraga (Isla de Luzón)"
+        }
+      ],
+      "scarifata": [],
+      "Algarrobo": [],
+      "BT04": []
+    }
+  },
+  "mncn_online": {
+    "gg": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?field_nombre_cientifico_value=Graphis%20pruinosa",
+      "html_sha256": "99226baffd0156a75b0d33294ef09c9fe48e97ec90d56ad18a9231d8007cfd10",
+      "visible_titles": []
+    },
+    "mm": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?field_nombre_cientifico_value=Melanella%20scarifata",
+      "html_sha256": "adfe5be20618b12a98c551ebdfe68c3e99a7b2a715b7ec9d12abd33c6382678a",
+      "visible_titles": []
+    },
+    "60139": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?body_value=15.05%2F60139",
+      "html_sha256": "97c620988045a6fbfa3d8ff581d9fee52d23d2e4041bc4422865fdc0207c46c9",
+      "visible_titles": []
+    },
+    "60140H": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?body_value=15.05%2F60140H",
+      "html_sha256": "c2622f365fc68cccfcd9f696ae4838914b3d856c07a0f47adb493b49a60a4cf5",
+      "visible_titles": []
+    },
+    "60140P": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?body_value=15.05%2F60140P",
+      "html_sha256": "db828537017c37806bc8d4bf966025fb12d70a8c37a6d3b70db9724ada9e751f",
+      "visible_titles": []
+    },
+    "positive": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?field_nombre_cientifico_value=Amphioglossus%20meva",
+      "html_sha256": "bf8bf910d78f7a56299a37c21fcc93802ebfb0f2db6a3e85a42b251de4c3388e",
+      "visible_titles": []
+    },
+    "control-word": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?title=Amphioglossus",
+      "html_sha256": "729f9eca59a62867c4d9aa8d9083759ed332c793bf35b81a5e71c74d8ff4f068",
+      "visible_titles": [
+        "Amphioglossus meva Miralles,Raselimanana,Rakotomalala,Vences and Vieites, 2011"
+      ]
+    },
+    "control-title": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?title=Amphioglossus%20meva",
+      "html_sha256": "419e58f28a685e394ffd96df4c9ab77fe7fb5bb3c1319ea8348e594af2f5df4d",
+      "visible_titles": [
+        "Amphioglossus meva Miralles,Raselimanana,Rakotomalala,Vences and Vieites, 2011"
+      ]
+    },
+    "g-title": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?title=Graphis",
+      "html_sha256": "3db6f68c5cb732765026c60f21c233f79a318065e0782a02f18d8c247dc2a8f1",
+      "visible_titles": []
+    },
+    "m-title": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?title=Melanella",
+      "html_sha256": "eebdaf7b42e12597a3722d6d86b745a03b3705cd5008adc459a69f6ec140fa8b",
+      "visible_titles": []
+    },
+    "g-text": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?body_value=Graphis",
+      "html_sha256": "0f434a28ee25008c2ed33ab8248aed9648a9c4df90b2ded2a8d05fe3a1e5476f",
+      "visible_titles": []
+    },
+    "m-text": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?body_value=scarifata",
+      "html_sha256": "23a137915ac289b636cc4b4657880f0ae641f3561612b6bc8417920424a823e3",
+      "visible_titles": []
+    },
+    "control-word-field": {
+      "url": "https://www.mncn.csic.es/es/colecciones/buscar?field_nombre_cientifico_value=Amphioglossus",
+      "html_sha256": "6c19c5c0c6fc20fe8de12e9a5b87e47caeec6f857f634dc8188dce9a49c1f5e7",
+      "visible_titles": []
+    }
+  },
+  "interpretation": "Exact animal taxon keys and catalog numbers return zero worldwide. Four MNCN free-text pruinosa hits belong to other taxa. Both date and coordinate boxes return zero. Three text hits on BT04 in 2009 belong to Alaskan fish. There are no target coordinates or flags to inspect. The 17,573-row MNCN-Malac archive has no coordinate columns or matching target entries. The online museum search returned one title for the known control Amphioglossus meva and none for the target genera. No specimen tickets or collecting ledger were retrieved. Publication evidence establishes the BT04 western hemisphere and exposes a source discrepancy. These public searches do not establish absolute priority or that the museum catalog internally stores east."
+}

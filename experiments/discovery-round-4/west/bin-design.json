@@ -1,0 +1,4 @@
+{
+  "trigger": "Named GenBank and BOLD records give one Florida COI barcode versus 16 eastern records. The five invariant eastern alleles match seven additional BOLD specimens. BOLD separates the named references into AAC9108 and AGE8185.",
+  "test": "Retrieve each entire public BOLD BIN, including records with blank or alternative genus names. Deduplicate by accession or process ID, retain geographic and voucher fields, and compare any added records across the same 483 bp and five positions. A cluster is sequence-defined. An independent western validation requires a distinct animal with a documented western locality and independent morphological identification or voucher. Check for known older genetic comparisons before claiming new biology."
+}

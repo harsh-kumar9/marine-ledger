@@ -1,0 +1,668 @@
+{
+  "outgroup_calls": {
+    "Bathynectes piperitus": {
+      "records": 1,
+      "distinct_sequences": 1,
+      "distinct_sequences_complete": 1,
+      "states": {
+        "231": {
+          "C": 1
+        },
+        "306": {
+          "C": 1
+        },
+        "444": {
+          "T": 1
+        },
+        "513": {
+          "C": 1
+        },
+        "546": {
+          "C": 1
+        }
+      }
+    },
+    "Liocarcinus corrugatus": {
+      "records": 14,
+      "distinct_sequences": 11,
+      "distinct_sequences_complete": 9,
+      "states": {
+        "231": {
+          "C": 1,
+          "T": 8
+        },
+        "306": {
+          "T": 9
+        },
+        "444": {
+          "T": 1,
+          "C": 8
+        },
+        "513": {
+          "T": 9
+        },
+        "546": {
+          "T": 1,
+          "C": 8
+        }
+      }
+    },
+    "Necora puber": {
+      "records": 129,
+      "distinct_sequences": 102,
+      "distinct_sequences_complete": 101,
+      "states": {
+        "231": {
+          "T": 101
+        },
+        "306": {
+          "T": 101
+        },
+        "444": {
+          "C": 101
+        },
+        "513": {
+          "T": 101
+        },
+        "546": {
+          "T": 100,
+          "C": 1
+        }
+      }
+    }
+  },
+  "family_screen": {
+    "family_rows": {
+      "Carcinidae": 7,
+      "Polybiidae": 1489,
+      "Portunidae": 7318
+    },
+    "seed_candidates": 34,
+    "candidates": [
+      {
+        "processid": "BIM375-13",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Israel",
+        "coord": "[32.9737, 34.7644]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 622,
+        "substitutions": 8,
+        "gap_columns": 0,
+        "score": 1212
+      },
+      {
+        "processid": "DECNB302-17",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Norway",
+        "coord": "[62.6025, 3.12733]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 657,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1274
+      },
+      {
+        "processid": "DECNB303-17",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Norway",
+        "coord": "[65.90689, 6.117]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 657,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1274
+      },
+      {
+        "processid": "FCDOP108-07",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "[36.8, -7.77]",
+        "insdc_acs": "JQ306192",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 539,
+        "substitutions": 8,
+        "gap_columns": 0,
+        "score": 1046
+      },
+      {
+        "processid": "FCDOP110-07",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "[36.8, -7.77]",
+        "insdc_acs": "JQ306191",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 297,
+        "paired_acgt": 518,
+        "substitutions": 7,
+        "gap_columns": 0,
+        "score": 1006
+      },
+      {
+        "processid": "FCDPH001-07",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "[36.13, -7.77]",
+        "insdc_acs": "JQ348847",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 638,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1236
+      },
+      {
+        "processid": "FCDPH039-07",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Spain",
+        "coord": "[36.1, -7.43]",
+        "insdc_acs": "JQ348848",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 638,
+        "substitutions": 8,
+        "gap_columns": 0,
+        "score": 1244
+      },
+      {
+        "processid": "FCDPH040-07",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Spain",
+        "coord": "[36.1, -7.43]",
+        "insdc_acs": "JQ348849",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 620,
+        "substitutions": 8,
+        "gap_columns": 0,
+        "score": 1208
+      },
+      {
+        "processid": "FCDPH078-07",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "",
+        "insdc_acs": "JQ348846",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 606,
+        "substitutions": 8,
+        "gap_columns": 0,
+        "score": 1180
+      },
+      {
+        "processid": "GBAAW63637-24",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "South Korea",
+        "coord": "",
+        "insdc_acs": "PP410175",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 653,
+        "substitutions": 72,
+        "gap_columns": 0,
+        "score": 1018
+      },
+      {
+        "processid": "GBAAW66783-24",
+        "family": "Polybiidae",
+        "identification": "Bathynectes",
+        "country/ocean": "Unrecoverable",
+        "coord": "",
+        "insdc_acs": "PP133839",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 294,
+        "paired_acgt": 656,
+        "substitutions": 20,
+        "gap_columns": 0,
+        "score": 1232
+      },
+      {
+        "processid": "GBAAY77775-24",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Unrecoverable",
+        "coord": "",
+        "insdc_acs": "OL876960",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 656,
+        "substitutions": 72,
+        "gap_columns": 0,
+        "score": 1024
+      },
+      {
+        "processid": "GBAAY77776-24",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Unrecoverable",
+        "coord": "",
+        "insdc_acs": "OL876959",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 656,
+        "substitutions": 72,
+        "gap_columns": 0,
+        "score": 1024
+      },
+      {
+        "processid": "GBAAY77777-24",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Unrecoverable",
+        "coord": "",
+        "insdc_acs": "OL876958",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 656,
+        "substitutions": 72,
+        "gap_columns": 0,
+        "score": 1024
+      },
+      {
+        "processid": "GBCAB39895-24",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Unrecoverable",
+        "coord": "",
+        "insdc_acs": "MN107305",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 275,
+        "paired_acgt": 602,
+        "substitutions": 65,
+        "gap_columns": 0,
+        "score": 944
+      },
+      {
+        "processid": "GBCDA2238-12",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "",
+        "coord": "",
+        "insdc_acs": "GQ268536",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 656,
+        "substitutions": 69,
+        "gap_columns": 0,
+        "score": 1036
+      },
+      {
+        "processid": "GBCM5658-17",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Mediterranean Sea",
+        "coord": "",
+        "insdc_acs": "KP795935",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 605,
+        "substitutions": 66,
+        "gap_columns": 0,
+        "score": 946
+      },
+      {
+        "processid": "GBCM6389-17",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Taiwan",
+        "coord": "[23.697807, 120.96051]",
+        "insdc_acs": "KP795936",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 655,
+        "substitutions": 71,
+        "gap_columns": 3,
+        "score": 1009
+      },
+      {
+        "processid": "GBCM7243-17",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Taiwan",
+        "coord": "[23.697807, 120.96051]",
+        "insdc_acs": "KP795937",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 655,
+        "substitutions": 71,
+        "gap_columns": 3,
+        "score": 1009
+      },
+      {
+        "processid": "GBCMD12237-13",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "South Korea",
+        "coord": "[36.402386, 127.762245]",
+        "insdc_acs": "JX502951",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 656,
+        "substitutions": 72,
+        "gap_columns": 0,
+        "score": 1024
+      },
+      {
+        "processid": "GBCMD12389-13",
+        "family": "Polybiidae",
+        "identification": "Necora puber",
+        "country/ocean": "",
+        "coord": "",
+        "insdc_acs": "JX087398",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 263,
+        "paired_acgt": 623,
+        "substitutions": 82,
+        "gap_columns": 0,
+        "score": 918
+      },
+      {
+        "processid": "GBCMD12400-13",
+        "family": "Polybiidae",
+        "identification": "Necora puber",
+        "country/ocean": "",
+        "coord": "",
+        "insdc_acs": "JX087387",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 261,
+        "paired_acgt": 623,
+        "substitutions": 84,
+        "gap_columns": 0,
+        "score": 910
+      },
+      {
+        "processid": "GBCMD12416-13",
+        "family": "Polybiidae",
+        "identification": "Necora puber",
+        "country/ocean": "",
+        "coord": "",
+        "insdc_acs": "JX087371",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 262,
+        "paired_acgt": 623,
+        "substitutions": 83,
+        "gap_columns": 0,
+        "score": 914
+      },
+      {
+        "processid": "GBCMD12417-13",
+        "family": "Polybiidae",
+        "identification": "Necora puber",
+        "country/ocean": "",
+        "coord": "",
+        "insdc_acs": "JX087370",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 261,
+        "paired_acgt": 623,
+        "substitutions": 83,
+        "gap_columns": 0,
+        "score": 914
+      },
+      {
+        "processid": "GBCMD18886-19",
+        "family": "Polybiidae",
+        "identification": "Bathynectes longispina",
+        "country/ocean": "",
+        "coord": "",
+        "insdc_acs": "JN800677",
+        "marker_code": "CYTB",
+        "best_matches_per_300": 290,
+        "paired_acgt": 346,
+        "substitutions": 4,
+        "gap_columns": 11,
+        "score": 621
+      },
+      {
+        "processid": "GBCMD24046-19",
+        "family": "Polybiidae",
+        "identification": "Bathynectes longispina",
+        "country/ocean": "United States",
+        "coord": "[38.82081, -96.33162]",
+        "insdc_acs": "KT365693",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 300,
+        "paired_acgt": 657,
+        "substitutions": 0,
+        "gap_columns": 0,
+        "score": 1314
+      },
+      {
+        "processid": "IPID083-10",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "[37.5, -9.18]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 657,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1274
+      },
+      {
+        "processid": "IPID084-10",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "[37.45, -9.16]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 657,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1274
+      },
+      {
+        "processid": "IPID085-10",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "[37.45, -9.16]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 657,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1274
+      },
+      {
+        "processid": "IPID086-10",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Portugal",
+        "coord": "[37.45, -9.16]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 657,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1274
+      },
+      {
+        "processid": "JSDSC027-09",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Ireland",
+        "coord": "[55.8, -10]",
+        "insdc_acs": "JQ305964",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 656,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1272
+      },
+      {
+        "processid": "JSDSC028-09",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Ireland",
+        "coord": "[55.8, -10]",
+        "insdc_acs": "JQ305966",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 656,
+        "substitutions": 10,
+        "gap_columns": 0,
+        "score": 1272
+      },
+      {
+        "processid": "JSDSC029-09",
+        "family": "Polybiidae",
+        "identification": "Bathynectes maravigna",
+        "country/ocean": "Ireland",
+        "coord": "[55.8, -10]",
+        "insdc_acs": "JQ305965",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 298,
+        "paired_acgt": 521,
+        "substitutions": 7,
+        "gap_columns": 0,
+        "score": 1014
+      },
+      {
+        "processid": "MIWAD048-13",
+        "family": "Polybiidae",
+        "identification": "Liocarcinus corrugatus",
+        "country/ocean": "Atlantic Ocean",
+        "coord": "[24.66, -15.346]",
+        "insdc_acs": "",
+        "marker_code": "COI-5P",
+        "best_matches_per_300": 280,
+        "paired_acgt": 656,
+        "substitutions": 72,
+        "gap_columns": 0,
+        "score": 1024
+      }
+    ]
+  },
+  "mitogenome_PX672816_controls": {
+    "COX1": {
+      "paired_acgt": 344,
+      "substitutions": 27,
+      "gap_columns": 11,
+      "score": 525
+    },
+    "CYTB": {
+      "paired_acgt": 19,
+      "substitutions": 0,
+      "gap_columns": 1,
+      "score": 33
+    }
+  },
+  "KC_reference_positions": [
+    231,
+    306,
+    444,
+    513,
+    546
+  ],
+  "KC_tied_alignments": [
+    {
+      "alignment_score": 621,
+      "sites": [
+        "-",
+        "C",
+        null,
+        null,
+        null
+      ],
+      "Florida_ref_220_240": "CCAGATATAGCTTTTCCTCGA",
+      "KC_at_220_240": "CCAGATATAGC-TTTCCTCGA"
+    },
+    {
+      "alignment_score": 621,
+      "sites": [
+        "T",
+        "C",
+        null,
+        null,
+        null
+      ],
+      "Florida_ref_220_240": "CCAGATATAGCTTTTCCTCGA",
+      "KC_at_220_240": "CCAGATATAGCTTT-CCTCGA"
+    }
+  ],
+  "independent_marker_comparisons": {
+    "FloridaCOI": {
+      "paired_acgt": 346,
+      "substitutions": 4,
+      "gap_columns": 11,
+      "score": 621
+    },
+    "IrishCOI": {
+      "paired_acgt": 347,
+      "substitutions": 11,
+      "gap_columns": 9,
+      "score": 605
+    },
+    "GuineaBissauCOI": {
+      "paired_acgt": 348,
+      "substitutions": 15,
+      "gap_columns": 9,
+      "score": 591
+    },
+    "AlboranH3": {
+      "paired_acgt": 296,
+      "substitutions": 0,
+      "gap_columns": 1,
+      "score": 587
+    },
+    "Florida16S": {
+      "paired_acgt": 468,
+      "substitutions": 12,
+      "gap_columns": 19,
+      "score": 689
+    },
+    "Alboran16S": {
+      "paired_acgt": 489,
+      "substitutions": 15,
+      "gap_columns": 17,
+      "score": 729
+    },
+    "Naples16S": {
+      "paired_acgt": 395,
+      "substitutions": 16,
+      "gap_columns": 17,
+      "score": 537
+    },
+    "Florida28S": {
+      "paired_acgt": 327,
+      "substitutions": 8,
+      "gap_columns": 5,
+      "score": 597
+    }
+  },
+  "KC_28S_records_identical": true,
+  "KC_body": {
+    "processid": "GBCMD18886-19",
+    "museumid": "",
+    "country/ocean": "",
+    "coord": "",
+    "inst": "Mined from GenBank, NCBI",
+    "marker_code": "CYTB",
+    "insdc_acs": "JN800677"
+  },
+  "BOLD_sequence_equals_KC_primary": true
+}

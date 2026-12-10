@@ -1,0 +1,152 @@
+{
+  "27": {
+    "raw_event_fields": {
+      "eventID": "Pola_Surt, Khalīj_1890-08-31_station27",
+      "eventDate": "1890-08-31",
+      "year": "1890",
+      "month": "08",
+      "day": "31",
+      "verbatimEventDate": "31. Aug 1890",
+      "minimumDepthInMeters": "1756",
+      "maximumDepthInMeters": "1756",
+      "verbatimDepth": "1756 m"
+    },
+    "prints": {
+      "BHL_page_id": 32372966,
+      "printed_year": 1890,
+      "printed_depth_m": 1765
+    },
+    "occurrences": [
+      {
+        "occurrenceID": "Pola_Mollusca_27",
+        "GBIF_id": 4875618569,
+        "GBIF_year": 1890,
+        "GBIF_date": "1890-08-31",
+        "GBIF_depth_m": 1756.0,
+        "GBIF_issues": [
+          "GEODETIC_DATUM_ASSUMED_WGS84",
+          "COUNTRY_DERIVED_FROM_COORDINATES"
+        ],
+        "OBIS_id": "da570f68-b35c-4ef5-a0df-c3e9b7ad72e4",
+        "OBIS_eventDate": "1890-08-31",
+        "OBIS_minimumDepthInMeters": 1756
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_28",
+        "GBIF_id": 4875618572,
+        "GBIF_year": 1890,
+        "GBIF_date": "1890-08-31",
+        "GBIF_depth_m": 1756.0,
+        "GBIF_issues": [
+          "GEODETIC_DATUM_ASSUMED_WGS84",
+          "COUNTRY_DERIVED_FROM_COORDINATES"
+        ],
+        "OBIS_id": "ee1bb389-977e-46b9-a9df-03e68371db55",
+        "OBIS_eventDate": "1890-08-31",
+        "OBIS_minimumDepthInMeters": 1756
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_29",
+        "GBIF_id": 4875618571,
+        "GBIF_year": 1890,
+        "GBIF_date": "1890-08-31",
+        "GBIF_depth_m": 1756.0,
+        "GBIF_issues": [
+          "GEODETIC_DATUM_ASSUMED_WGS84",
+          "COUNTRY_DERIVED_FROM_COORDINATES"
+        ],
+        "OBIS_id": "636b9782-40df-4310-81c3-8e1d88496741",
+        "OBIS_eventDate": "1890-08-31",
+        "OBIS_minimumDepthInMeters": 1756
+      }
+    ]
+  },
+  "293": {
+    "raw_event_fields": {
+      "eventID": "Pola_Adriatic Sea_1894-06-23_station293",
+      "eventDate": "1894-06-23",
+      "year": "1804",
+      "month": "06",
+      "day": "23",
+      "verbatimEventDate": "23. Juni 1894",
+      "minimumDepthInMeters": "131",
+      "maximumDepthInMeters": "131",
+      "verbatimDepth": "131 m"
+    },
+    "prints": {
+      "BHL_page_id": 32372948,
+      "printed_year": 1894,
+      "printed_depth_m": 131
+    },
+    "occurrences": [
+      {
+        "occurrenceID": "Pola_Mollusca_265",
+        "GBIF_id": 4875618447,
+        "GBIF_year": null,
+        "GBIF_date": null,
+        "GBIF_depth_m": 131.0,
+        "GBIF_issues": [
+          "GEODETIC_DATUM_ASSUMED_WGS84",
+          "COUNTRY_DERIVED_FROM_COORDINATES",
+          "CONTINENT_DERIVED_FROM_COORDINATES",
+          "RECORDED_DATE_MISMATCH"
+        ],
+        "OBIS_id": "fd5d88fd-d07d-4910-95f6-5db2cf269b44",
+        "OBIS_eventDate": "1894-06-23",
+        "OBIS_minimumDepthInMeters": 131
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_266",
+        "GBIF_id": 4875618453,
+        "GBIF_year": null,
+        "GBIF_date": null,
+        "GBIF_depth_m": 131.0,
+        "GBIF_issues": [
+          "GEODETIC_DATUM_ASSUMED_WGS84",
+          "COUNTRY_DERIVED_FROM_COORDINATES",
+          "CONTINENT_DERIVED_FROM_COORDINATES",
+          "RECORDED_DATE_MISMATCH"
+        ],
+        "OBIS_id": "d4594d97-9a6e-4f75-a34f-ef2e21c30043",
+        "OBIS_eventDate": "1894-06-23",
+        "OBIS_minimumDepthInMeters": 131
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_267",
+        "GBIF_id": 4875618451,
+        "GBIF_year": null,
+        "GBIF_date": null,
+        "GBIF_depth_m": 131.0,
+        "GBIF_issues": [
+          "GEODETIC_DATUM_ASSUMED_WGS84",
+          "COUNTRY_DERIVED_FROM_COORDINATES",
+          "CONTINENT_DERIVED_FROM_COORDINATES",
+          "RECORDED_DATE_MISMATCH"
+        ],
+        "OBIS_id": "2811c81a-62a1-432f-9b63-158308acbb7e",
+        "OBIS_eventDate": "1894-06-23",
+        "OBIS_minimumDepthInMeters": 131
+      },
+      {
+        "occurrenceID": "Pola_Mollusca_268",
+        "GBIF_id": 4875618457,
+        "GBIF_year": null,
+        "GBIF_date": null,
+        "GBIF_depth_m": 131.0,
+        "GBIF_issues": [
+          "GEODETIC_DATUM_ASSUMED_WGS84",
+          "COUNTRY_DERIVED_FROM_COORDINATES",
+          "CONTINENT_DERIVED_FROM_COORDINATES",
+          "RECORDED_DATE_MISMATCH"
+        ],
+        "OBIS_id": "d89c18eb-b8f7-419e-9568-b378e984265c",
+        "OBIS_eventDate": "1894-06-23",
+        "OBIS_minimumDepthInMeters": 131
+      }
+    ],
+    "GBIF_year_filter_counts": {
+      "1804": 0,
+      "1894": 0
+    }
+  }
+}

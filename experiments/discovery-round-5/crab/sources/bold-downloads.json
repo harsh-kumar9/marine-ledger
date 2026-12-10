@@ -1,0 +1,20 @@
+{
+  "Carcinidae": {
+    "count": 7,
+    "raw_sha256": "18da2ed25372fea04746e2b595fadec3334080eb081378a048d59297d3f7b8a3",
+    "query": "https://portal.boldsystems.org/api/query?query=tax:family:Carcinidae&extent=full",
+    "query_id": "eAErSaywSkvMzcyptHJOLErOzMtMSUy1TivNyQEAh8oKFQ=="
+  },
+  "Polybiidae": {
+    "count": 1489,
+    "raw_sha256": "bf23b763a833cf89b9f7a472841288fe2dbae5f57fd73f3dbe8ef0d01b0be0cf",
+    "query": "https://portal.boldsystems.org/api/query?query=tax:family:Polybiidae&extent=full",
+    "query_id": "eAErSaywSkvMzcyptArIz6lMysxMSUy1TivNyQEAiYwKNA=="
+  },
+  "Portunidae": {
+    "count": 7318,
+    "raw_sha256": "d826c431a5d26f5ac4027cef139d92868426ef58a05e00520da7740dee977d40",
+    "query": "https://portal.boldsystems.org/api/query?query=tax:family:Portunidae&extent=full",
+    "query_id": "eAErSaywSkvMzcyptArILyopzctMSUy1TivNyQEAiqEKTQ=="
+  }
+}

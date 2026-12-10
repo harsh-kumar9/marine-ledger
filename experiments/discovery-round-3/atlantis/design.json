@@ -1,0 +1,6 @@
+{
+  "question": "Beyond the known BT04 east/west typo, does the 2020 Atlantic–Mediterranean distribution synthesis of Opaliopsis atlantis omit, duplicate or misplace independently published material, and does this alter a biogeographic or depth conclusion?",
+  "cohort": "Every literature record in Giacobbe and Renda (2020) Table 1. Count distinct original collecting events where traceable. Review material condition and original depth units separately. Search museum vouchers and accepted and historical binomials for genuinely additional localities in pre-2020 and later publications.",
+  "known_before_review": "The BT04 hemisphere error and the living Maltese anemone-associated specimen are known. A search returned a 2009 book claiming a Madeira record before the Table 1 census; it is an exploratory lead rather than an unseen control. Distinguish a locality absent from a coordinate table from one already in the text or mapped literature.",
+  "evidence": "Require an original field record, vouchered lot or illustrated historical identification to support a new-to-synthesis event. Treat copied records as one, fossils and modern shells separately, and museum catalog depth as attributed. No new extant range if prior literature already claimed it."
+}

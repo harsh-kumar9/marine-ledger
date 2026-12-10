@@ -1,0 +1,193 @@
+{
+  "retrieved": "2026-11-26",
+  "files": [
+    {
+      "file": "mnrj-2002-0.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&year=2002&limit=300",
+      "sha256": "308ed4a13aa50ddf66721edd8a6f3c3759b814b7ed0cb43d9b04bb51a2e38fda"
+    },
+    {
+      "file": "mnrj-2002-300.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&year=2002&limit=300&offset=300",
+      "sha256": "54d9d0d68aafcda4ae7600be73f811d3f460e9218ec01dfd4be2ad7a64d39b54"
+    },
+    {
+      "file": "javania.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&scientificName=Javania%20cailleti&limit=300",
+      "sha256": "a394c800a231c8d334ff22ea80629d12d83e8612c528e924f65e38dee12bba64"
+    },
+    {
+      "file": "1987date.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&eventDate=1987-07-20&limit=300",
+      "sha256": "d0920fc92e50d66982643bbf481830361482e84e070a629bf4c06544a3433a3d"
+    },
+    {
+      "file": "ant-sw.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2259214&decimalLatitude=-60,-23&decimalLongitude=-70,-25&limit=300",
+      "sha256": "c2ea68f9862a488ccc2bebbf663e3bdee9a6b15aadeb197868ce7ca4c0a8020d"
+    },
+    {
+      "file": "ant-br.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2259214&country=BR&limit=300",
+      "sha256": "0c4fa2f4cf39e992e94ae920e763c73675be5f86bc49c989befc591f264182d4"
+    },
+    {
+      "file": "ant-worms.json.gz",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Caryophyllia%20antillarum?like=false&marine_only=true",
+      "sha256": "a8059ebf03fe3a4c4abf463ec9ee4899ac8437267c98f4befec73d2b4f4b025e"
+    },
+    {
+      "file": "ant-syn.json.gz",
+      "url": "https://www.marinespecies.org/rest/AphiaSynonymsByAphiaID/286727",
+      "sha256": "a8059ebf03fe3a4c4abf463ec9ee4899ac8437267c98f4befec73d2b4f4b025e"
+    },
+    {
+      "file": "ant-obis.json.gz",
+      "url": "https://api.obis.org/v3/occurrence?taxonid=286727&geometry=POLYGON((-70%20-60,-25%20-60,-25%20-23,-70%20-23,-70%20-60))&size=500",
+      "sha256": "5d459c90ed90f87bd7065c58e14b675a091dbe49b5e099dce9ac960512d3e727"
+    },
+    {
+      "file": "v7469.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/6581587611/verbatim",
+      "sha256": "e9644e4d53f4bb3173bc1be8a5e3f6734aac147ae0318af21270469cacc2d9c2"
+    },
+    {
+      "file": "v6442.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/6581587837/verbatim",
+      "sha256": "2970f5aa7b0d8356121de8c07c220a420590deb3c1a3b0622794f79faa9413cb"
+    },
+    {
+      "file": "v6444.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/6581587320/verbatim",
+      "sha256": "f6ec3996e38ec6d6a965456bc28622fdc3349a7b9f085dfc9776d56e2fd2ac5c"
+    },
+    {
+      "file": "v6437.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/6581591828/verbatim",
+      "sha256": "b788e293d4f2903888185b3b52ba1f05bf254198103d42139241f710d56ef29c"
+    },
+    {
+      "file": "sta50-verbatim.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/6581591589/verbatim",
+      "sha256": "c63fefa8f5d19c1d9d67aa813ea89a60f677f4d81930de53f8fc1b7b6530ac87"
+    },
+    {
+      "file": "javania-verbatim.json.gz",
+      "url": "https://api.gbif.org/v1/occurrence/6581588088/verbatim",
+      "sha256": "995f3e2cf25913926938dfd8071be6a9f524deb3f3d9188f75dec951cf319eb4"
+    },
+    {
+      "file": "etopo-2384.json.gz",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=-44.402222%2C-24.383889&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "0e156876a442104a06a52c33abcb9e82d9b4075be95147f07f700da458ea94a8"
+    },
+    {
+      "file": "etopo-station158.json.gz",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/ETOPO1_bedrock/ImageServer/identify?geometryType=esriGeometryPoint&geometry=-44.40133333%2C-34.38366667&returnGeometry=false&returnCatalogItems=false&f=pjson",
+      "sha256": "25557944962c4a14aa8ea23ec03907f2483b44e9a6355e8ce5c1558fae7a0f68"
+    },
+    {
+      "file": "kitahara-2009-pages.pdf",
+      "url": "https://www.scielo.br/j/isz/a/7FrR8w4FJSnkyqD9vJNLmZb/?format=pdf&lang=pt",
+      "sha256": "6b90de1bed097c0427886177b98c715ec20addd3fa0324050030d68b6da7e594",
+      "pdf_pages_one_based": [
+        4,
+        5,
+        6
+      ],
+      "original_sha256": "e50b60327a1a3f7ffbbde04155076499e47d61ee5b8cf91cf32783e6188c31ed"
+    },
+    {
+      "file": "kitahara-2009.txt.gz",
+      "url": "https://www.scielo.br/j/isz/a/7FrR8w4FJSnkyqD9vJNLmZb/?format=pdf&lang=pt",
+      "sha256": "a8a1a921ab487582dd62cfb78d639c4c9d2fe327eed789d2069285beff45beec",
+      "derived_from": "kitahara-2009-pages.pdf",
+      "method": "PyMuPDF get_text(sort=True), original PDF page numbers inserted; some thesis tables are image-only."
+    },
+    {
+      "file": "substrate-2008-pages.pdf",
+      "url": "https://revistas.usp.br/paz/article/download/33742/36480/39552",
+      "sha256": "eccee70368392a5e8f1b6b73cdea0b341d1ee02bd62f91587bcf5b0855c90e05",
+      "pdf_pages_one_based": [
+        4,
+        5
+      ],
+      "original_sha256": "7bc34fe680838c92d425411c3b79774f74972682bd098e76fe294acf7d1cd888"
+    },
+    {
+      "file": "substrate-2008.txt.gz",
+      "url": "https://revistas.usp.br/paz/article/download/33742/36480/39552",
+      "sha256": "baa23b8c2035395d31b01ab7cb7ab569a9d6042880b6eb7fe9bfe68fbd958d98",
+      "derived_from": "substrate-2008-pages.pdf",
+      "method": "PyMuPDF get_text(sort=True), original PDF page numbers inserted; some thesis tables are image-only."
+    },
+    {
+      "file": "pires-1997-pages.pdf",
+      "url": "https://archive.org/download/biostor-81145/biostor-81145.pdf",
+      "sha256": "7298538ebb401fbc63863969ae832e0676aaf654761b29ad1c71282099f2a1e7",
+      "pdf_pages_one_based": [
+        17
+      ],
+      "original_sha256": "2fd796d1a828c01d384ec704c4e52f40ac2d1ac7f139cf2a6bc402897ed55e4b"
+    },
+    {
+      "file": "pires-1997.txt.gz",
+      "url": "https://archive.org/download/biostor-81145/biostor-81145.pdf",
+      "sha256": "055cfc19692780e5545bcd6207fb321575d5db15ae04ee3e722779aaa6883fdb",
+      "derived_from": "pires-1997-pages.pdf",
+      "method": "PyMuPDF get_text(sort=True), original PDF page numbers inserted; some thesis tables are image-only."
+    },
+    {
+      "file": "cordeiro-2012-pages.pdf",
+      "url": "https://doi.org/10.1017/S175526721200019X",
+      "sha256": "c21c53eb4d3fe6ea5eb84ab87839a7e05f345d0ef47cc2f2acb9839fa72d0bdd",
+      "pdf_pages_one_based": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "original_sha256": "5e7eabb12b5b0819af18cb6e830e36b5529cc77d6957972383a0d9100189f811"
+    },
+    {
+      "file": "revizee-2004-pages.pdf",
+      "url": "https://www.marinha.mil.br/secirm/sites/www.marinha.mil.br.secirm/files/documentos/revizee/score-sul-16.pdf",
+      "sha256": "7139f47c3cd9825b6cdabd2bc72cfd00c4dcb871c1737cdae18c399588d8be43",
+      "pdf_pages_one_based": [
+        3,
+        25,
+        84
+      ],
+      "original_sha256": "8cac977951a8e3ecd27b93574737b730c854fc3741b01290973e67861456afb0"
+    },
+    {
+      "file": "revizee-2004.txt.gz",
+      "url": "https://www.marinha.mil.br/secirm/sites/www.marinha.mil.br.secirm/files/documentos/revizee/score-sul-16.pdf",
+      "sha256": "583bec8247879b97a376ee1e1d45795c0dcc2f5a702ea1171535984d89495c67",
+      "derived_from": "revizee-2004-pages.pdf",
+      "method": "PyMuPDF get_text(sort=True), original PDF page numbers inserted; some thesis tables are image-only."
+    },
+    {
+      "file": "kitahara-thesis-pages.pdf",
+      "url": "https://repositorio.ufsc.br/handle/123456789/88838",
+      "sha256": "6962aaf2648ae65f5e7f41361e6b354d665f4612ee7ec5dcd2ba65b8e0d3155c",
+      "pdf_pages_one_based": [
+        112,
+        113,
+        203,
+        224,
+        225,
+        226,
+        227
+      ],
+      "original_sha256": "42efee34e93939c9f7a75c12716856c853ac784f883cdea8cb97f015b2159435"
+    },
+    {
+      "file": "kitahara-thesis.txt.gz",
+      "url": "https://repositorio.ufsc.br/handle/123456789/88838",
+      "sha256": "88bb74e93db4de44d1a983d25171dd113aae701437628e57ec78b1c43280d36f",
+      "derived_from": "kitahara-thesis-pages.pdf",
+      "method": "PyMuPDF get_text(sort=True), original PDF page numbers inserted; some thesis tables are image-only."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "question": "Do any additional coral observations from the 2002 Brazilian observer-programme stations disagree with the 2009 published species-by-station table, or add independently named co-captures?",
+  "known": "Station 57 has a one-voucher match and station 61 a six-degree longitude discrepancy. Neither is an independent discovery in this round.",
+  "selection": "Take every 2009 station explicitly sourced to Bastos 2004. Match against every 2002 record from the MNRJ cnidarian dataset, without a geographic filter, and inspect the wider observer-programme records if necessary. Evaluate station dates, depths, coordinate and tow or boat evidence before species labels. Identical programme name or a day alone does not identify a tow.",
+  "criteria": "Use participant, a compatible printed position within 2 km, exact day and matching reported depth as a strict event candidate. Allow latitude/longitude transcription alternatives only when separately corroborated. Enumerate same-day decoys. Count additional species of stony coral separately from out-of-scope octocorals and other fauna. Record species redeterminations only after checking original and modern synonyms. Live status, documented contact and dead coral substrate require affirmative remarks.",
+  "control": "Include the two known stations as positive controls and all other named stations as prospective tests. Distinguish duplicated printed locations from independently sampled events. Check whether a prior paper or catalogue already reports a putative addition."
+}

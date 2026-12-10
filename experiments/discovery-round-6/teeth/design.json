@@ -1,0 +1,8 @@
+{
+ "frozen":"2026-11-26 before examining round 6 evidence",
+ "question":"Can independent data distinguish variation across the transverse row, ordinary tooth maturation along every radula, and an animal-specific developmental change confined to a life stage?",
+ "predictions":["A stage-independent maturation gradient should recur in the same homologous tooth at different longitudinal positions in multiple animal size or age classes.","A developmental transition should appear within individuals in a restricted stage, with both young and mature homogeneous controls outside it.","If a molecularly or anatomically distinguished sex has one morphology across life stages, age alone is insufficient. Sex causality requires more than an association between different-sized individuals."],
+ "selection":"First seek post-1988, independent Epitoniidae sampling. If serial positions or stage controls are absent, select independently identified caenogastropods with primary serial images/tables, prioritizing known-age rearing, paired individuals, or cross-stage data in which alternate explanations make different predictions. Search specialist ontogeny papers and cited primary datasets. Explicitly separate taxonomic relatedness from the quality of the experimental evidence.",
+ "unit":"Animal. Two positions, many teeth or a redrawing of the 1988 plate are not independent animals. Record sample counts and source classification. Require tooth homology, two longitudinal positions and at least two controlled stages for direct full discrimination. Never transfer a comparator result to either Epidendrium species.",
+ "limits":"No new collections and no OBIS queries. Exploratory figure digitization and follow-up tests will be labeled."
+}

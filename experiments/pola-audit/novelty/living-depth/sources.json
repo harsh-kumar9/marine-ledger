@@ -1,0 +1,32 @@
+{
+  "query_date": "2026-11-25",
+  "requests": [
+    {
+      "file": "gbif-station293.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=3be44a65-238e-4412-80ad-3e47c2775b85&event_id=Pola_Adriatic%20Sea_1894-06-23_station293&limit=50",
+      "sha256": "dead3c288c7622115b96601edf8f78f0fd8352d9efcbeb653c5068faffdf8589"
+    },
+    {
+      "file": "gbif-station27.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=3be44a65-238e-4412-80ad-3e47c2775b85&event_id=Pola_Surt%2C%20Khal%C4%ABj_1890-08-31_station27&limit=50",
+      "sha256": "45717a6d57704343d769b9f9e28b2959b1d122ad3a88701dd9c4e87dd8554f3f"
+    },
+    {
+      "file": "gbif-station293-year1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=3be44a65-238e-4412-80ad-3e47c2775b85&event_id=Pola_Adriatic%20Sea_1894-06-23_station293&limit=50&year=1894",
+      "sha256": "2cb45d51171c51b0360596b9bda13e471f89edc7329abb20d5ce62f3a7af6e33"
+    },
+    {
+      "file": "gbif-station293-year1804.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?dataset_key=3be44a65-238e-4412-80ad-3e47c2775b85&event_id=Pola_Adriatic%20Sea_1894-06-23_station293&limit=50&year=1804",
+      "sha256": "2cb45d51171c51b0360596b9bda13e471f89edc7329abb20d5ce62f3a7af6e33"
+    }
+  ],
+  "inputs": {
+    "design.json": "100e073bf8b5156ccd29648c2a57eacc99e6ffead0f1a489d2bb1837a659c918",
+    "station-depths.tsv": "cfbc2d6e184587c806f85c955f7316809dfa9e92c57a97829d2b2a5042e9e4f9",
+    "../census/printed.txt": "a45be571fbd802835686a2fa99d3cc970977c447fd48202feeda0c858575fec0",
+    "../../sources/pola-dwca.zip": "4d2d58533c62cf3ec6726f534187b1628558bd5706f0f8e2642b8bdb464e8783",
+    "../../../../data/source/obis-pola.json": "5680571b569676466149e5cd1c419ea29526e19b0d77e29d41c082586316cafd"
+  }
+}

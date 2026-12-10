@@ -1,0 +1,22 @@
+{
+  "icatmar": {
+    "url": "https://ipt.gbif.es/archive.do?r=bottom_trawl_survey&v=2.1",
+    "doi": "10.15470/89uh0e",
+    "release_file": "sources/icatmar-2.1.zip",
+    "release_sha256": "54173c582f86444223a0946abd9024051ea70ed636a13dfa2fd191cbae24e0e4"
+  },
+  "jrc": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/FAD/MEDBSsurvey/2025_MEDBSsurvey.zip",
+    "release_sha256": "8321af36e0c06a7bd9cea86e17609e0cb8b61091def74434089925423fda2a3f",
+    "extract_file": "sources/gsa6-hauls.json",
+    "extract_sha256": "7d80c5878544f935deeee2ce9da9f7a19d3a93e18e8fc9776d2473d14c1ee12e"
+  },
+  "lengths": {
+    "url": "https://raw.githubusercontent.com/ICATMAR/VISAP/15f140ba635ea423e92ace7330017c90185ff087/data/trawlingData/trawling_sizes.json",
+    "sha256": "039c576425b29e6ae464a2de1b274d6c8c2077d784ed50edc31b8c7989d36176"
+  },
+  "plans": {
+    "design.json": "89a27ae5b509fd323a5407dc7884781722532425575512293c4fc063a09584c3",
+    "medits-design.json": "4d595eb63b27e437d76378a7f25d0e1c8849f21ed37a4c0609c739a22e04b791"
+  }
+}

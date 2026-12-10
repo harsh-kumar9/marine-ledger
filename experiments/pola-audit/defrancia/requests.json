@@ -1,0 +1,71 @@
+{
+  "retrieved_utc_day": "2026-11-25",
+  "requests": [
+    {
+      "file": "sources/worms-apsendesia.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/468668",
+      "http_status": 200,
+      "sha256": "8a319c37338fabe3f3c5d4c150f6fde176446a74ff99e2dd50b908c6b77b63a1"
+    },
+    {
+      "file": "sources/worms-defrancia.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Defrancia?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "f796d60a3692418dfc90e830d4e5ff6e029ffed14bf2056ed08f09e4343738a7"
+    },
+    {
+      "file": "sources/worms-printed-name.empty",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Defrancia%20clathrata?like=false&marine_only=false",
+      "http_status": 204,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sources/worms-granum.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Clathromangelia%20granum?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "a54683ae3450ddead8b09ab4a98ab97cd93bd5fdaa50e9db2fb6a9e87e476967"
+    },
+    {
+      "file": "sources/gbif-station64.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=3be44a65-238e-4412-80ad-3e47c2775b85&occurrenceId=Pola_Mollusca_68&limit=2",
+      "http_status": 200,
+      "sha256": "76626a6534bc11cc4c350eaceefcd172bed895b9d69f9389af07f6a0588f1cc9"
+    },
+    {
+      "file": "sources/gbif-station194.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=3be44a65-238e-4412-80ad-3e47c2775b85&occurrenceId=Pola_Mollusca_102&limit=2",
+      "http_status": 200,
+      "sha256": "0eeadf19321ec4c3f641f3a2773fa3dda9a263f853222faf88f878549d73b8b4"
+    },
+    {
+      "file": "sources/worms-pleurotoma-clathrata.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pleurotoma%20clathrata?like=false&marine_only=false",
+      "http_status": 200,
+      "sha256": "5baff708d71f098084134f81e21bd449a2ba5be670d354eee0fa156bbe66a467"
+    },
+    {
+      "file": "sources/worms-clathromangelia-clathrata.empty",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Clathromangelia%20clathrata?like=false&marine_only=false",
+      "http_status": 204,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sources/worms-clathurella-clathrata.empty",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Clathurella%20clathrata?like=false&marine_only=false",
+      "http_status": 204,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sources/gbif-original-station64.json",
+      "url": "https://api.gbif.org/v1/occurrence/4875618310/verbatim",
+      "http_status": 200,
+      "sha256": "f9de133a3ba838dbcaa322f66b11c0016ddddc00da26e60fc6cbebfdf8d82959"
+    },
+    {
+      "file": "sources/gbif-original-station194.json",
+      "url": "https://api.gbif.org/v1/occurrence/4875618551/verbatim",
+      "http_status": 200,
+      "sha256": "bd31952b35405975aded0c2cfd72014ff16a4cd67e9a604efda54a5dd405d1d0"
+    }
+  ]
+}

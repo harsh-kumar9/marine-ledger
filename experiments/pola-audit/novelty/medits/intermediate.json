@@ -1,0 +1,722 @@
+[
+  {
+    "unit": "ESP/5",
+    "cell": [
+      399,
+      44
+    ],
+    "depth_band_lower_m": 150,
+    "first_year": 2012,
+    "last_year": 2022,
+    "start_position": [
+      39.9475,
+      4.408
+    ],
+    "endpoint_mean_depths_m": [
+      160.0,
+      160.0
+    ],
+    "intervening": [
+      {
+        "year": 2013,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2014,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2015,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2017,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2019,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2020,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2021,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      }
+    ]
+  },
+  {
+    "unit": "ESP/5",
+    "cell": [
+      400,
+      35
+    ],
+    "depth_band_lower_m": 150,
+    "first_year": 2012,
+    "last_year": 2022,
+    "start_position": [
+      40.0225,
+      3.558
+    ],
+    "endpoint_mean_depths_m": [
+      150.5,
+      152.5
+    ],
+    "intervening": [
+      {
+        "year": 2013,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2014,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2015,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2017,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2019,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2020,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2021,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      }
+    ]
+  },
+  {
+    "unit": "ESP/5",
+    "cell": [
+      401,
+      37
+    ],
+    "depth_band_lower_m": 150,
+    "first_year": 2012,
+    "last_year": 2021,
+    "start_position": [
+      40.1195,
+      3.717833
+    ],
+    "endpoint_mean_depths_m": [
+      172.0,
+      175.0
+    ],
+    "intervening": [
+      {
+        "year": 2013,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2014,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2015,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2017,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2019,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2020,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      }
+    ]
+  },
+  {
+    "unit": "ESP/5",
+    "cell": [
+      401,
+      41
+    ],
+    "depth_band_lower_m": 250,
+    "first_year": 2013,
+    "last_year": 2019,
+    "start_position": [
+      40.193,
+      4.109
+    ],
+    "endpoint_mean_depths_m": [
+      251.5,
+      261.5
+    ],
+    "intervening": [
+      {
+        "year": 2014,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2015,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2017,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      }
+    ]
+  },
+  {
+    "unit": "ESP/6",
+    "cell": [
+      398,
+      8
+    ],
+    "depth_band_lower_m": 100,
+    "first_year": 2012,
+    "last_year": 2022,
+    "start_position": [
+      39.893833,
+      0.888167
+    ],
+    "endpoint_mean_depths_m": [
+      144.5,
+      144.5
+    ],
+    "intervening": [
+      {
+        "year": 2013,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2014,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2015,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2017,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2019,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2020,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2021,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      }
+    ]
+  },
+  {
+    "unit": "ESP/6",
+    "cell": [
+      400,
+      8
+    ],
+    "depth_band_lower_m": 50,
+    "first_year": 2012,
+    "last_year": 2022,
+    "start_position": [
+      40.0,
+      0.8695
+    ],
+    "endpoint_mean_depths_m": [
+      92.0,
+      92.5
+    ],
+    "intervening": [
+      {
+        "year": 2013,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2014,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2015,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2017,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2019,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2020,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2021,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      }
+    ]
+  },
+  {
+    "unit": "ITA/10",
+    "cell": [
+      380,
+      137
+    ],
+    "depth_band_lower_m": 100,
+    "first_year": 2014,
+    "last_year": 2024,
+    "start_position": [
+      38.073333,
+      13.734667
+    ],
+    "endpoint_mean_depths_m": [
+      136.0,
+      120.5
+    ],
+    "intervening": [
+      {
+        "year": 2015,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2017,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2019,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2020,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2021,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2022,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2023,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      }
+    ]
+  },
+  {
+    "unit": "ITA/10",
+    "cell": [
+      402,
+      145
+    ],
+    "depth_band_lower_m": 150,
+    "first_year": 2011,
+    "last_year": 2024,
+    "start_position": [
+      40.288,
+      14.591833
+    ],
+    "endpoint_mean_depths_m": [
+      174.0,
+      171.5
+    ],
+    "intervening": [
+      {
+        "year": 2012,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2013,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2014,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2015,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2016,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2017,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2018,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2019,
+        "hauls": 1,
+        "positive_hauls": 1,
+        "close_hauls": 1,
+        "close_positive_hauls": 1,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2020,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2021,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      },
+      {
+        "year": 2022,
+        "hauls": 0,
+        "positive_hauls": 0,
+        "close_hauls": 0,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": false
+      },
+      {
+        "year": 2023,
+        "hauls": 1,
+        "positive_hauls": 0,
+        "close_hauls": 1,
+        "close_positive_hauls": 0,
+        "other_cell_recorded": true
+      }
+    ]
+  }
+]

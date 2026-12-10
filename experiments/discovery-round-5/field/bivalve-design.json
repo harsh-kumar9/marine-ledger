@@ -1,0 +1,4 @@
+{
+  "trigger": "An all-date search identified five bivalves at REVIZEE 6693 dated 1998-01-01. This station is the discovery set.",
+  "test": "Use all of Melo-Filho (2006) Table 1, excluding the discovery station 6693, with no choice by date or result. Search the same UNICAMP Mollusca dataset for all indexed 1997 and 1998 records. Join exact recordNumber, then require same position to within 5 km and same depth to within 1 m to support a proposed event correction. Enumerate matches, mismatches, missing events, collection date versus true published date and evaluate whether an enrichment on the first day of the month holds beyond 6693. The target family, date or mismatch direction are unrestricted. Preserve nonmatches and do not infer this issue for the wider collection."
+}

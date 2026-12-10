@@ -1,0 +1,4 @@
+{
+  "question": "At the five locally diagnostic sites known before round 5, do the West African congener and two more distant crab genera consistently carry the Florida or eastern state?",
+  "rule": "Use Guinea-Bissau COI PP133839 as the nearest sampled external species following the independent morphology topology published in 2023. As a sensitivity check use every archived Polybiidae/other family record identified as Liocarcinus corrugatus or Necora puber with COI-5P and callable sites and deduplicate exact sequences. Record FL/east/third base at each Florida coordinate. Only summarize distal concordance for a site if every retained sequence has an unambiguous base and all agree with the congener. Ancestry remains an inference and pooling distinct genera or mitochondrial coding sites does not create independent replicates."
+}

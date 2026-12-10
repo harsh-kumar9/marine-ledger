@@ -1,0 +1,437 @@
+{
+  "retrieved_utc_day": "2026-11-25",
+  "requests": [
+    {
+      "file": "sources/name-cerithium-reticulatum.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cerithium%20reticulatum?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "09e2a77197f3e92426471f5d8628e0966bf28e4e94fe493eabe54c0fcd3e0b15"
+    },
+    {
+      "file": "sources/name-defrancia-gracilis.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Defrancia%20gracilis?like=false&marine_only=false",
+      "status": 204,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sources/name-murex-gracilis.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Murex%20gracilis?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "b6f69bbe955a58b0c1105c3d198a65d92ed7ef82ff1f20ccfb0359690da01891"
+    },
+    {
+      "file": "sources/name-pecten-inflexus.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pecten%20inflexus?like=false&marine_only=false",
+      "status": 204,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sources/name-cardita-aculeata.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cardita%20aculeata?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "355a6c0c75bc92b1ff62c21a0263c13a52cad9878157d3bf0153bdc00f2bf87d"
+    },
+    {
+      "file": "sources/name-syndosmya-longicallis.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Syndosmya%20longicallis?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "32db51bae2e6d5b88e250a5c9c408092a081629b956873098f68b140dcb711ab"
+    },
+    {
+      "file": "sources/name-dentalium-panormitanum.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Dentalium%20panormitanum?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "40405f50d4c8156fe653ca67f83d9a6b3cd780950fbbf3eeb4e1ba664b8478cc"
+    },
+    {
+      "file": "sources/name-coralliophila-lamellosa.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Coralliophila%20lamellosa?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "2d2ee344a25bb5ed53480819c378fa243e04969dc39a8da2e399497ae2723a80"
+    },
+    {
+      "file": "sources/name-cytherea-mediterranea.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cytherea%20mediterranea?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "d42987ee92339ebda81674c4891792f6280c26b0e0f6c8ce347d70cb338045a6"
+    },
+    {
+      "file": "sources/name-venus-fasciata.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Venus%20fasciata?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "aed22253956b517682402aa0c872d52c1ce61d3c07b1cc5ea0b729eca47f429a"
+    },
+    {
+      "file": "sources/name-cassidaria-tyrrhena.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cassidaria%20tyrrhena?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "d3b0d0a1105018906c5d494f70c2ad9406f868acec7f95ff85356ac3f2eff704"
+    },
+    {
+      "file": "sources/name-neaera-cuspidata.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Neaera%20cuspidata?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "5e78f2a246083eecb1d0d24c15c6dc24e7b9fdcc26970ef979329e1e53f8f179"
+    },
+    {
+      "file": "sources/name-trophon-vaginatus.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Trophon%20vaginatus?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "94454848b90d11423b346aa7c6d204193ad286eff190ac6421992b1dd13bcedf"
+    },
+    {
+      "file": "sources/name-solecurtus-coarctatus.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Solecurtus%20coarctatus?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "fa7aa74820f23827f65fc415b867ace501760f532dbc24136f10a20a7a71542e"
+    },
+    {
+      "file": "sources/id-139054.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/139054",
+      "status": 200,
+      "sha256": "6478d34251975e4f0d41adacf0ca822c1c8fbb7cf8cf891c2097aef4610920fd"
+    },
+    {
+      "file": "sources/id-205042.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/205042",
+      "status": 200,
+      "sha256": "0e6d1faf74615357911a2b91c2eb7929f93da34c75a74b11695693ecbb61a0c7"
+    },
+    {
+      "file": "sources/id-468668.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/468668",
+      "status": 200,
+      "sha256": "c74f85ce810c0cf47b25f5271ede3be239299a2a52eb68744d9a9226927e57cc"
+    },
+    {
+      "file": "sources/id-1720193.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1720193",
+      "status": 200,
+      "sha256": "8a3b62cf356c72b1fa402112273f117aced4add43889c629a8e78cba6892e25d"
+    },
+    {
+      "file": "sources/id-435844.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/435844",
+      "status": 200,
+      "sha256": "aa01710e5af5d39e708a5f4f7e82fed9dd2541c0dcae93976588d67a829334b5"
+    },
+    {
+      "file": "sources/id-473172.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/473172",
+      "status": 200,
+      "sha256": "2a823059eaed42af2b690d5d0e6be590bf9f1bc14b77a97174db3bbe9fd3539b"
+    },
+    {
+      "file": "sources/id-1640979.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1640979",
+      "status": 200,
+      "sha256": "be6b0032a377ad36086478177295e894c9e58550b51d6e3ca24b10a22852d208"
+    },
+    {
+      "file": "sources/id-489096.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/489096",
+      "status": 200,
+      "sha256": "daa8140b95120d61652487f6537e4444701b90f60f73251dca07da95e8228476"
+    },
+    {
+      "file": "sources/id-139229.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/139229",
+      "status": 200,
+      "sha256": "0be7f7cef49d37c7579a81b504f85d38b531cc1092c0fc50795c2103d82ff38c"
+    },
+    {
+      "file": "sources/id-245995.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/245995",
+      "status": 200,
+      "sha256": "d32cd1f0f9569a6bb6805d679170eb16ca60d6cc492aafde00ed28eaedfd32ee"
+    },
+    {
+      "file": "sources/id-1718631.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1718631",
+      "status": 200,
+      "sha256": "9e347b2f0d8d95f060edcbff64b7cd589e0a1d441372e96d985e4b8b79dbe8d7"
+    },
+    {
+      "file": "sources/id-751354.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/751354",
+      "status": 200,
+      "sha256": "c6e2488ce2535e7094016025eb08d1a82a2b3a08d152ee2524ab1cbab5ca9f22"
+    },
+    {
+      "file": "sources/id-748399.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/748399",
+      "status": 200,
+      "sha256": "7fec9ac3babe6dd24c01de319b04d418bab466e25e624eaf9acc657d8d47cf49"
+    },
+    {
+      "file": "sources/id-748360.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/748360",
+      "status": 200,
+      "sha256": "f2f9257b89ccdebcb4bb1062a211ffb5dae213e22cad38ebe8d0c3bc00d8c668"
+    },
+    {
+      "file": "sources/id-751166.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/751166",
+      "status": 200,
+      "sha256": "ee5c1d30c123217629c55883004925c4564c90521b72409d46999a271b14ad59"
+    },
+    {
+      "file": "sources/id-751274.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/751274",
+      "status": 200,
+      "sha256": "762ef41a53d7a4de4cbc56f237a445d8ed9eb9c1a075a9ed4a4bc3e0e74f927f"
+    },
+    {
+      "file": "sources/id-463957.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/463957",
+      "status": 200,
+      "sha256": "31e69c052e938704d2546752f66db6680ee94a6199b3f847e0d516a181e22c6b"
+    },
+    {
+      "file": "sources/id-1634406.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1634406",
+      "status": 200,
+      "sha256": "6a17917016383a493f9abc2fb0b147da7ee160aed882598919d6c4c92aa670c7"
+    },
+    {
+      "file": "sources/id-151997.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/151997",
+      "status": 200,
+      "sha256": "b7721f19b73a19d6f31a8e094b03e1b0c3c1063a6dc791f5fe66da5597aa953b"
+    },
+    {
+      "file": "sources/id-1617535.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1617535",
+      "status": 200,
+      "sha256": "a6bdc7c1d9b8b9986a8a97e239f41542563c6a712730c55e72cb7da4fe434b3e"
+    },
+    {
+      "file": "sources/id-1885841.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1885841",
+      "status": 200,
+      "sha256": "1efcee561f645efb28490b3b858e87e87d155004394793e6af173b3f4b160cbe"
+    },
+    {
+      "file": "sources/id-160172.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/160172",
+      "status": 200,
+      "sha256": "042d40e113fa6463402d19456900564dcdbff3ff63fd39983c0858f77296d914"
+    },
+    {
+      "file": "sources/id-473255.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/473255",
+      "status": 200,
+      "sha256": "a85bfed95b217c99bb6200393ea02cd29fe5ca7a6d95d26ab4fb4e9609df98e9"
+    },
+    {
+      "file": "sources/id-141925.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/141925",
+      "status": 200,
+      "sha256": "7823ba49b82f5ce41460d6a0d95ca0dabae3d611d45ac84768af019f9da9d0b0"
+    },
+    {
+      "file": "sources/id-141434.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/141434",
+      "status": 200,
+      "sha256": "a888c5df0a9a7b9ca3816a989957ddc35ddf7f0896e43684bf9477a9880765a4"
+    },
+    {
+      "file": "sources/id-196378.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/196378",
+      "status": 200,
+      "sha256": "7879b5be8c6f9a7228524721fd38452d4a5abb9f8912c3e536a40d9f16a2553a"
+    },
+    {
+      "file": "sources/id-111043.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/111043",
+      "status": 200,
+      "sha256": "fbcd1e3cb5d88e96a422c7816a5a7aa21d729b877895c69579a2669bce1ef87f"
+    },
+    {
+      "file": "sources/id-582718.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/582718",
+      "status": 200,
+      "sha256": "358e8bc94f4ea7096c104e826b95b81293abc7d37889e2d0cd3b50086ef1fdbb"
+    },
+    {
+      "file": "sources/id-1638676.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1638676",
+      "status": 200,
+      "sha256": "4a856f6300df85b877d72f9ef57cffaee67616c339a4caf77b42f0ec18ad10fe"
+    },
+    {
+      "file": "sources/name-venus-mediterranea.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Venus%20mediterranea?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "8d71441defc152630794773131f479a7a3c7bf0ab2b6e2f8d0b542279d3c6b11"
+    },
+    {
+      "file": "sources/name-ostrea-inflexa.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ostrea%20inflexa?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "3a3b6f47c6a3c614ceff309d784f48d789b7782df00ae6544a5b9c439c4e3b54"
+    },
+    {
+      "file": "sources/name-fusus-vaginatus.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Fusus%20vaginatus?like=false&marine_only=false",
+      "status": 204,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sources/name-solen-coarctatus.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Solen%20coarctatus?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "fea841158bc9362f2e59b5de80ac12403d6c7d15432bb440236d4ccce3d30b2a"
+    },
+    {
+      "file": "sources/gbif-vouchers-1894-06-21.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?basis_of_record=PRESERVED_SPECIMEN&event_date=1894-06-21&decimal_latitude=40,46&decimal_longitude=12,20&limit=300",
+      "status": 200,
+      "sha256": "8a34357ead1095a74960e6cd51d6e4d294bc3e2e2b0395756f1849eed170b1f3"
+    },
+    {
+      "file": "sources/gbif-nhmw-1894-06-21.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?basis_of_record=PRESERVED_SPECIMEN&institution_code=NHMW&event_date=1894-06-21&limit=300",
+      "status": 200,
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+    },
+    {
+      "file": "sources/gbif-nhmw-pola-1894.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?basis_of_record=PRESERVED_SPECIMEN&institution_code=NHMW&q=Pola&year=1894&limit=300",
+      "status": 200,
+      "sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+    },
+    {
+      "file": "sources/32372946.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0037.jp2",
+      "status": 200,
+      "sha256": "6102383449d227a5babfd0801901a5b8cb0822722b0b8bff95b64b1994699456"
+    },
+    {
+      "file": "sources/32372945.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0038.jp2",
+      "status": 200,
+      "sha256": "8c4b217350dcf3eb89d0ebfb6ea7ee0f756c223a0d02c574ee29d773eeefc257"
+    },
+    {
+      "file": "sources/32372912.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0039.jp2",
+      "status": 200,
+      "sha256": "6ca10af4160ef339160b4252e23785c8359161b11e5343ba7998aab1bd8beb7e"
+    },
+    {
+      "file": "sources/32372913.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0040.jp2",
+      "status": 200,
+      "sha256": "8d3012b5e91ca3b96b1d644521ae87251c773eaba64208e3726cb1caf881a369"
+    },
+    {
+      "file": "sources/32372914.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0041.jp2",
+      "status": 200,
+      "sha256": "cbf882db12e0e83a5d3aaaa5bbd5f59b57396b5ae37b48f97193adf194cc4deb"
+    },
+    {
+      "file": "sources/32372916.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0043.jp2",
+      "status": 200,
+      "sha256": "b2aeb2988ba635d22ba6a4d36db75aff7cc96d6b550f7476484c174eb12116ac"
+    },
+    {
+      "file": "sources/32372917.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0044.jp2",
+      "status": 200,
+      "sha256": "54fb1f84f8c9961664ea65c531d79db02dc396a2dcb5b3ef6f474eea0c6cde4e"
+    },
+    {
+      "file": "sources/32372918.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0045.jp2",
+      "status": 200,
+      "sha256": "61bf141c163bca4c07d7d8e3f722be2d9d617eecfc4eecd82a28e1f5068219e5"
+    },
+    {
+      "file": "sources/32372919.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0046.jp2",
+      "status": 200,
+      "sha256": "66987616b84ad28833d0257b1e10ee0d1367ff1a66712a340cbd76ddc584ae00"
+    },
+    {
+      "file": "../../sources/32372949.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0034.jp2",
+      "status": 200,
+      "sha256": "917c3dd969cea9d09ffda1e82ae1f856bd0f6b31470b14125988f3b7dc44bb65"
+    },
+    {
+      "file": "../../sources/32372948.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0035.jp2",
+      "status": 200,
+      "sha256": "b0599e39dbe6af62e9cc333294e9a8d22a528c943cbd80af0b3eb424368f2efc"
+    },
+    {
+      "file": "../../sources/32372947.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0036.jp2",
+      "status": 200,
+      "sha256": "5cb7c3ff365f4232935719d863fa07964474093460efcc0aec22621ab0e75bb0"
+    },
+    {
+      "file": "../../sources/32372915.jp2",
+      "url": "https://bhl-open-data.s3.amazonaws.com/images/polaexpeditionmo00wien/polaexpeditionmo00wien_0042.jp2",
+      "status": 200,
+      "sha256": "7e7af19b8123c6ad446eb5803ee931134ead7e095cfded6f616cd577d75c3db0"
+    },
+    {
+      "file": "../../sources/pola-dwca.zip",
+      "url": "https://ipt.medobis.eu/archive.do?r=pola",
+      "status": 200,
+      "sha256": "4d2d58533c62cf3ec6726f534187b1628558bd5706f0f8e2642b8bdb464e8783"
+    },
+    {
+      "file": "sources/gbif-provider-194.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=3be44a65-238e-4412-80ad-3e47c2775b85&occurrenceId=Pola_Mollusca_194&limit=2",
+      "status": 200,
+      "sha256": "0ec8d9ea89ede4eea2aa48da801b1247d30bce644ba31248ea96c4650f049a21"
+    },
+    {
+      "file": "sources/gbif-provider-230.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=3be44a65-238e-4412-80ad-3e47c2775b85&occurrenceId=Pola_Mollusca_230&limit=2",
+      "status": 200,
+      "sha256": "dc09d3c0770da40e084c4f5be3d13813cba55a5750dc2793fbd3a12d05aa8443"
+    },
+    {
+      "file": "sources/gbif-provider-236.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=3be44a65-238e-4412-80ad-3e47c2775b85&occurrenceId=Pola_Mollusca_236&limit=2",
+      "status": 200,
+      "sha256": "9f43904fe73a5b905db35734308eb454345d4253f89f98670a9d97c94c6f2111"
+    },
+    {
+      "file": "sources/gbif-provider-243.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=3be44a65-238e-4412-80ad-3e47c2775b85&occurrenceId=Pola_Mollusca_243&limit=2",
+      "status": 200,
+      "sha256": "06bb29aedc970e59f5e2dc40897991fe65beacde324bd8c669680aba072bd56e"
+    },
+    {
+      "file": "sources/gbif-provider-250.json",
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=3be44a65-238e-4412-80ad-3e47c2775b85&occurrenceId=Pola_Mollusca_250&limit=2",
+      "status": 200,
+      "sha256": "5eaac05e9d5097764178c8f3f913534fd37abfffe7b024dfb2e35937f7409d55"
+    },
+    {
+      "file": "sources/name-bittium-latreillii.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Bittium%20latreillii?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "deaae63f21a7a7f892c6f2dd972303df115a61d943b9f0175d1f2037bcded7c4"
+    },
+    {
+      "file": "sources/name-cerithium-latreillii.json",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cerithium%20latreillii?like=false&marine_only=false",
+      "status": 200,
+      "sha256": "8c43d01380c76c37da4934ef6aef757362f56b14ec92d8a5fe21ace7bb9c3d9a"
+    },
+    {
+      "file": "../../../../data/source/obis-pola.json",
+      "url": "https://api.obis.org/v3/occurrence?datasetid=e0de7c96-c16f-4815-b4f4-2d2a24e497dc&size=500&fields=id%2CoccurrenceID%2CeventID%2CeventDate%2CscientificName%2CoriginalScientificName%2CacceptedNameUsage%2CaphiaID%2CverbatimIdentification%2CdecimalLatitude%2CdecimalLongitude%2CminimumDepthInMeters%2Clocality%2CcatalogNumber",
+      "sha256": "5680571b569676466149e5cd1c419ea29526e19b0d77e29d41c082586316cafd",
+      "reuse": "Previously frozen OBIS response, no live OBIS requests in this test."
+    }
+  ]
+}

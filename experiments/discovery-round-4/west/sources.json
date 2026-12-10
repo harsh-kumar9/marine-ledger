@@ -1,0 +1,132 @@
+{
+  "accessed": "2026-11-26",
+  "methods": "Download selections are reported as reproducible filters. Portal timestamps, optional pagination and response fields can vary. BOLD query token then documents/{token}/download?format=tsv. Smithsonian Open Access requires a query key. NOAA/OBIS derivatives are not independent museum accessions. PDFs contain source-page extracts.",
+  "files": [
+    {
+      "file": "cuba3330.json.gz",
+      "source": "https://api.gbif.org/v1/occurrence/search?event_date=1939-04-05&decimalLatitude=21.8,22.6&decimalLongitude=-81.7,-80.5&limit=300",
+      "sha256": "71da48a0e0d5829b231788af9aff9029c25f7a105112649e0387a7704a055f9a"
+    },
+    {
+      "file": "cup.json.gz",
+      "source": "https://api.gbif.org/v1/occurrence/search?taxonKey=2259218&decimalLatitude=19,32&decimalLongitude=-85,-77&limit=300",
+      "sha256": "8d23e33ddba5dbda006f3d4f8feca68800bf1d00a070de7ed8cd36aec9d7649e"
+    },
+    {
+      "file": "obis-cup.json.gz",
+      "source": "https://api.obis.org/v3/occurrence?taxonid=286731&geometry=POLYGON((-85%2019,-77%2019,-77%2032,-85%2032,-85%2019))",
+      "sha256": "e2c34256cc5f3cd5c161df48aef0a2c32ce919a75371c0b04b17b6ee00b249b0"
+    },
+    {
+      "file": "obis-atl-date.json.gz",
+      "source": "https://api.obis.org/v3/occurrence?startdate=1939-04-05&enddate=1939-04-05&geometry=POLYGON((-81.7%2021.8,-80.5%2021.8,-80.5%2022.6,-81.7%2022.6,-81.7%2021.8))",
+      "sha256": "a868072eb5c2af6cab9734b052b1337ba2267daec99e4e00ef51f7ecc608724e"
+    },
+    {
+      "file": "mara.json.gz",
+      "source": "https://api.gbif.org/v1/occurrence/search?taxonKey=4307400&decimalLatitude=-55,70&decimalLongitude=-100,-40&limit=300",
+      "sha256": "ac0605f3242e56e929185334611d237f5d468230582eef524666bbb30e53895d"
+    },
+    {
+      "file": "long.json.gz",
+      "source": "https://api.gbif.org/v1/occurrence/search?taxonKey=2225603&decimalLatitude=-55,70&decimalLongitude=-100,-40&limit=300",
+      "sha256": "08d8da7a6c9a0e82461de98cf568fe13a07302b2a04f0d49c0cf5acc999b68a5"
+    },
+    {
+      "file": "obis-mara.json.gz",
+      "source": "https://api.obis.org/v3/occurrence?taxonid=107377&geometry=POLYGON((-100%20-55,-40%20-55,-40%2070,-100%2070,-100%20-55))",
+      "sha256": "5947bd4cfd8f31b309e36605d1745fdfd94732bfddd008ea954f2cd9d6634b9a"
+    },
+    {
+      "file": "mara-name.json.gz",
+      "source": "https://www.marinespecies.org/rest/AphiaRecordsByName/Bathynectes%20maravigna",
+      "sha256": "a6d877f2be5c7fc28c1037e9e3a8e00abe185e1d55b636150f6453456fe04820"
+    },
+    {
+      "file": "superba-name.json.gz",
+      "source": "https://www.marinespecies.org/rest/AphiaRecordsByName/Bathynectes%20superba",
+      "sha256": "01ed3b90ff191c0fa640c06f8b8c2cfda31e04e10d217fbf263040ca57f845d6"
+    },
+    {
+      "file": "long-name.json.gz",
+      "source": "https://www.marinespecies.org/rest/AphiaRecordsByName/Bathynectes%20longispina",
+      "sha256": "655a3544fc521a4b08ed17da50e834370af8163373007a2625219d052f7c3761"
+    },
+    {
+      "file": "si-genus.json.gz",
+      "source": "https://api.si.edu/openaccess/api/v1.0/search?q=unit_code%3ANMNHINV%20AND%20Bathynectes&rows=500",
+      "sha256": "a8817e7e075f3b19ee780fa4ebf6d23dcf349b980f541f6b8c8e1d25a4ba26f2"
+    },
+    {
+      "file": "gb-names.json.gz",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=Bathynectes%5BOrganism%5D&retmode=json&retmax=500",
+      "sha256": "ee30baaabf580e5a94330316eb17e6a59728bae3380a2aa05f662eeab5c62ccf"
+    },
+    {
+      "file": "gb-seqs.xml.gz",
+      "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&rettype=gb&retmode=xml&id=2915717339,2648583996,2647705745,1134934967,1060602968,1060602898,371532504,371532502,371532500,371532498,367056807,367056805,367056803,353686163,353686149,353686125,353686101,353686066,353686034,353686007,353685983,374717412,374717410,312828024,219930695",
+      "sha256": "0820126b024fba1bce2422aeafc8ca3cec702251c61556fd6e111c2d5c37e188"
+    },
+    {
+      "file": "bold.tsv.gz",
+      "source": "https://portal.boldsystems.org/api/query?query=tax:genus:Bathynectes&extent=full",
+      "sha256": "d83186bc46500c4fe956bdf88e79e883e98d92e759959181e0930dcb7f1547c8"
+    },
+    {
+      "file": "mcz-nicella.html.gz",
+      "source": "https://mczbase.mcz.harvard.edu/guid/MCZ:IZ:CNID-3630",
+      "sha256": "c61f814057952db3939af135f0a3ff7ebda5513e9c3e369dc753030ec45be65e"
+    },
+    {
+      "file": "johnsonia-extract.pdf",
+      "source": "https://www.vliz.be/imisdocs/publications/390049.pdf",
+      "sha256": "3fbcf7ce591966fa8747829cde46bd4750f9590fc5a910ed6f479e0fbc5b6513",
+      "original_pdf_pages_one_based": [
+        55,
+        56
+      ],
+      "original_pdf_sha256": "c2f142a86bb74a4e63e27142ec3b15e0f41d059f93247438923e3f4ae5259aea"
+    },
+    {
+      "file": "chace-extract.pdf",
+      "source": "https://decapoda.nhm.org/pdfs/27353/27353.pdf",
+      "sha256": "c7daa331611271b3be6d1fb3f574bbb3ba1d296ad67232d6934128ec3d3c5924",
+      "original_pdf_pages_one_based": [
+        29
+      ],
+      "original_pdf_sha256": "05250f1fd3d74e8bbb38eeae62a1bb97e0422e63a21444b85cce0e0cb3790a80"
+    },
+    {
+      "file": "revision-extract.pdf",
+      "source": "https://www.vliz.be/imisdocs/publications/381309.pdf",
+      "sha256": "5dd002bfa27c4761e534be83ba1bc5f8078b79e16210ae406973f72e2e23c50d",
+      "original_pdf_pages_one_based": [
+        91,
+        94,
+        95,
+        96,
+        97
+      ],
+      "original_pdf_sha256": "b7be12441395b10d0b4d6a9eb94b3ad3cc33a7feab78952cdbc504af57db252e"
+    },
+    {
+      "file": "AAC9108.tsv.gz",
+      "source": "https://portal.boldsystems.org/api/query?query=bin:uri:BOLD:AAC9108&extent=full",
+      "sha256": "5d811c4fd39ac884427e314e3664579aaaa74c19f245c26baa44698f87678444"
+    },
+    {
+      "file": "AGE8185.tsv.gz",
+      "source": "https://portal.boldsystems.org/api/query?query=bin:uri:BOLD:AGE8185&extent=full",
+      "sha256": "e106d0b02ba113ccf6fe380e1de1381a6ebade9fc881a609bf44a9af25a6acbe"
+    },
+    {
+      "file": "giacobbe-renda-table1-extract.pdf",
+      "source": "https://iris.unime.it/retrieve/de3e52b3-7174-762d-e053-3705fe0a30e0/x145%20Giacobbe%20%20Renda%202020%20Opaliopsis.pdf",
+      "sha256": "d7f8b068cbaa3cd996dae105097c118d5eedec501888fc7d80f4fd81f61125e2",
+      "original_pdf_pages_one_based": [
+        5
+      ],
+      "original_pdf_sha256": "217ca4bf0711b3f781571b8436e74c0ebfa3fd7d494a1a478d8e9b467734a784"
+    }
+  ]
+}

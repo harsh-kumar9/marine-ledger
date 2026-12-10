@@ -1,0 +1,11 @@
+{
+  "target": "living Abra longicallus and Leptometra phalangium",
+  "selection_basis": "Metadata-only selection prior to inspecting any taxon-by-haul outcome in these surveys.",
+  "primary": "CINCS continental margin of Crete 1994–1995, EDMED 1165. Depth 40–1570 m, quantitative, multiple seasons and stations in the Cretan Sea.",
+  "other_designs": [
+    "HCMR central Aegean soft-bottom survey July 1986 (IMIS 625), explicitly covers Mollusca and Echinodermata.",
+    "HCMR Benthos Cretan Continental Shelf archival series. Check methodology, effort, dates and whether it duplicates CINCS.",
+    "Millot et al. standardized Mediterranean epibenthic trawl surveys, Aegean stratum. Check taxonomic coverage and original catch access."
+  ],
+  "eligible": "Independent, bounded Aegean cruise with sampled hauls, coverage of both groups, named taxa, bivalve live capture or a protocol excluding empty valves, matching gear, measured effort, depth and sediment. Preserve missingness. Record nominal outcome for weaker designs separately."
+}

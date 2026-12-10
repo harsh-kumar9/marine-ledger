@@ -1,0 +1,46 @@
+{
+  "focal_attached_living_snail_locations_in_checked_sources": [
+    "West Malta, August 2008"
+  ],
+  "australian_snails_total": 26,
+  "intermediate_size_snails": 9,
+  "intermediate_same_ribbon_observations": 6,
+  "transition_fraction_in_middle_size_bin": 0.6666666666666666,
+  "figure_only_individuals": 1,
+  "figure_rows": {
+    "1": {
+      "teeth_with_denticles": 2,
+      "projected_chords_px": [
+        241.76021178018522,
+        221.35943621178654
+      ]
+    },
+    "7": {
+      "teeth_with_denticles": 2,
+      "projected_chords_px": [
+        234.0299126180241,
+        182.49657531033287
+      ]
+    },
+    "28": {
+      "teeth_with_denticles": 0,
+      "projected_chords_px": [
+        335.72161086233336,
+        323.6355975476122
+      ]
+    }
+  },
+  "mean_projected_chord_ratio_28_over_1": 1.4237297235581237,
+  "endpoint_sensitivity_ratio_bounds": [
+    1.338054039199649,
+    1.515923249712153
+  ],
+  "openalex_citing_list_sizes": [
+    10,
+    48
+  ],
+  "openalex_shared_citing_works": [
+    "https://openalex.org/W2138262897",
+    "https://openalex.org/W3092057295"
+  ]
+}

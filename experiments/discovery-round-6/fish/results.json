@@ -1,0 +1,1520 @@
+{
+  "primary": {
+    "N": 92,
+    "positive": 33,
+    "other": 59,
+    "positive_mean": 196.44588345416787,
+    "other_mean": 191.82035067977577,
+    "mixed_strata": 16,
+    "mixed_N": 51,
+    "weighted_conditional_difference": 17.575184407763338,
+    "rank_score": 7,
+    "permutations": 125971200,
+    "two_sided_exact_rank_p": 0.4308261570898745,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-1",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -138.245
+      },
+      {
+        "stratum": [
+          "1996-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": -102.626
+      },
+      {
+        "stratum": [
+          "1996-2",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 19.326
+      },
+      {
+        "stratum": [
+          "1996-2",
+          2
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -505.643
+      },
+      {
+        "stratum": [
+          "1996-2",
+          3
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -99.189
+      },
+      {
+        "stratum": [
+          "1996-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": -51.889
+      },
+      {
+        "stratum": [
+          "1996-3",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 266.0
+      },
+      {
+        "stratum": [
+          "1996-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 59.5
+      },
+      {
+        "stratum": [
+          "1997-1",
+          3
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -202.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 125.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 76.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          0
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 61.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 22.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": 696.75
+      },
+      {
+        "stratum": [
+          "1997-3",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 25.5
+      },
+      {
+        "stratum": [
+          "1997-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": -201.333
+      }
+    ]
+  },
+  "coral": {
+    "N": 92,
+    "positive": 28,
+    "other": 64,
+    "positive_mean": 183.06121978526926,
+    "other_mean": 198.03751078291828,
+    "mixed_strata": 17,
+    "mixed_N": 55,
+    "weighted_conditional_difference": -16.857475727684534,
+    "rank_score": 3,
+    "permutations": 377913600,
+    "two_sided_exact_rank_p": 0.7978272917407577,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-1",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -138.245
+      },
+      {
+        "stratum": [
+          "1996-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": -102.626
+      },
+      {
+        "stratum": [
+          "1996-2",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 19.326
+      },
+      {
+        "stratum": [
+          "1996-2",
+          2
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -505.643
+      },
+      {
+        "stratum": [
+          "1996-2",
+          3
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -99.189
+      },
+      {
+        "stratum": [
+          "1996-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": -51.889
+      },
+      {
+        "stratum": [
+          "1996-3",
+          4
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": -147.5
+      },
+      {
+        "stratum": [
+          "1996-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 59.5
+      },
+      {
+        "stratum": [
+          "1997-1",
+          1
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -143.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          4
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": -139.333
+      },
+      {
+        "stratum": [
+          "1997-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 76.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          0
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 61.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 22.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": 696.75
+      },
+      {
+        "stratum": [
+          "1997-3",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 25.5
+      },
+      {
+        "stratum": [
+          "1997-3",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 165.5
+      },
+      {
+        "stratum": [
+          "1997-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": -201.333
+      }
+    ]
+  },
+  "sponge": {
+    "N": 92,
+    "positive": 20,
+    "other": 72,
+    "positive_mean": 163.23111332007952,
+    "other_mean": 201.88184135684332,
+    "mixed_strata": 13,
+    "mixed_N": 39,
+    "weighted_conditional_difference": -17.578623774781043,
+    "rank_score": 9,
+    "permutations": 1679616,
+    "two_sided_exact_rank_p": 0.19778330285017529,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-2",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 19.326
+      },
+      {
+        "stratum": [
+          "1996-2",
+          2
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": -543.072
+      },
+      {
+        "stratum": [
+          "1996-2",
+          3
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -99.189
+      },
+      {
+        "stratum": [
+          "1996-3",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 266.0
+      },
+      {
+        "stratum": [
+          "1996-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 59.5
+      },
+      {
+        "stratum": [
+          "1997-1",
+          1
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 77.5
+      },
+      {
+        "stratum": [
+          "1997-1",
+          2
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 11.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          3
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -202.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          4
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": 306.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          0
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 61.0
+      },
+      {
+        "stratum": [
+          "1997-3",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 25.5
+      },
+      {
+        "stratum": [
+          "1997-3",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -64.0
+      },
+      {
+        "stratum": [
+          "1997-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": -201.333
+      }
+    ]
+  },
+  "kg1000hr": {
+    "N": 92,
+    "positive": 33,
+    "other": 59,
+    "positive_mean": 72.72501682031863,
+    "other_mean": 69.44892121600455,
+    "mixed_strata": 16,
+    "mixed_N": 51,
+    "weighted_conditional_difference": 3.276599409913463,
+    "rank_score": 7,
+    "permutations": 125971200,
+    "two_sided_exact_rank_p": 0.4308261570898745,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-1",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -69.307
+      },
+      {
+        "stratum": [
+          "1996-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": -37.486
+      },
+      {
+        "stratum": [
+          "1996-2",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 10.345
+      },
+      {
+        "stratum": [
+          "1996-2",
+          2
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -181.608
+      },
+      {
+        "stratum": [
+          "1996-2",
+          3
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -18.393
+      },
+      {
+        "stratum": [
+          "1996-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": -8.805
+      },
+      {
+        "stratum": [
+          "1996-3",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 96.017
+      },
+      {
+        "stratum": [
+          "1996-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 27.443
+      },
+      {
+        "stratum": [
+          "1997-1",
+          3
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -68.957
+      },
+      {
+        "stratum": [
+          "1997-1",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 44.735
+      },
+      {
+        "stratum": [
+          "1997-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 24.391
+      },
+      {
+        "stratum": [
+          "1997-2",
+          0
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 24.085
+      },
+      {
+        "stratum": [
+          "1997-2",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 8.305
+      },
+      {
+        "stratum": [
+          "1997-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": 171.542
+      },
+      {
+        "stratum": [
+          "1997-3",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 11.598
+      },
+      {
+        "stratum": [
+          "1997-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": -58.947
+      }
+    ]
+  },
+  "occupied1000": {
+    "N": 92,
+    "positive": 33,
+    "other": 59,
+    "positive_mean": 144.8440757646326,
+    "other_mean": 135.84177442207488,
+    "mixed_strata": 16,
+    "mixed_N": 51,
+    "weighted_conditional_difference": 16.09064053523545,
+    "rank_score": 13,
+    "permutations": 125971200,
+    "two_sided_exact_rank_p": 0.11173145925417874,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-1",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 12.457
+      },
+      {
+        "stratum": [
+          "1996-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": -50.704
+      },
+      {
+        "stratum": [
+          "1996-2",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 24.388
+      },
+      {
+        "stratum": [
+          "1996-2",
+          2
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -115.479
+      },
+      {
+        "stratum": [
+          "1996-2",
+          3
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 63.939
+      },
+      {
+        "stratum": [
+          "1996-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": -37.277
+      },
+      {
+        "stratum": [
+          "1996-3",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 191.0
+      },
+      {
+        "stratum": [
+          "1996-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 61.5
+      },
+      {
+        "stratum": [
+          "1997-1",
+          3
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -326.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 122.5
+      },
+      {
+        "stratum": [
+          "1997-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 64.5
+      },
+      {
+        "stratum": [
+          "1997-2",
+          0
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 65.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -5.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": 177.25
+      },
+      {
+        "stratum": [
+          "1997-3",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 1.5
+      },
+      {
+        "stratum": [
+          "1997-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": -132.0
+      }
+    ]
+  },
+  "1996": {
+    "N": 45,
+    "positive": 15,
+    "other": 30,
+    "positive_mean": 228.91427693250262,
+    "other_mean": 263.34668967022566,
+    "mixed_strata": 8,
+    "mixed_N": 26,
+    "weighted_conditional_difference": -61.41066007830898,
+    "rank_score": -3,
+    "permutations": 14580,
+    "two_sided_exact_rank_p": 0.7164609053497942,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-1",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -138.245
+      },
+      {
+        "stratum": [
+          "1996-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": -102.626
+      },
+      {
+        "stratum": [
+          "1996-2",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 19.326
+      },
+      {
+        "stratum": [
+          "1996-2",
+          2
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -505.643
+      },
+      {
+        "stratum": [
+          "1996-2",
+          3
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -99.189
+      },
+      {
+        "stratum": [
+          "1996-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": -51.889
+      },
+      {
+        "stratum": [
+          "1996-3",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 266.0
+      },
+      {
+        "stratum": [
+          "1996-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 59.5
+      }
+    ]
+  },
+  "1997": {
+    "N": 47,
+    "positive": 18,
+    "other": 29,
+    "positive_mean": 169.38888888888889,
+    "other_mean": 117.82758620689656,
+    "mixed_strata": 8,
+    "mixed_N": 25,
+    "weighted_conditional_difference": 100.22910216718266,
+    "rank_score": 10,
+    "permutations": 8640,
+    "two_sided_exact_rank_p": 0.08726851851851852,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1997-1",
+          3
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -202.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 2,
+        "difference": 125.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 76.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          0
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 61.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          1
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": 22.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 4,
+        "difference": 696.75
+      },
+      {
+        "stratum": [
+          "1997-3",
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 25.5
+      },
+      {
+        "stratum": [
+          "1997-3",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 3,
+        "difference": -201.333
+      }
+    ]
+  },
+  "other_benthic_record_as_control": {
+    "N": 46,
+    "positive": 33,
+    "other": 13,
+    "positive_mean": 196.44588345416787,
+    "other_mean": 217.9959892478785,
+    "mixed_strata": 5,
+    "mixed_N": 14,
+    "weighted_conditional_difference": 72.3908550623762,
+    "rank_score": 3,
+    "permutations": 162,
+    "two_sided_exact_rank_p": 0.5679012345679012,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-2",
+          2
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": -505.643
+      },
+      {
+        "stratum": [
+          "1997-1",
+          3
+        ],
+        "n_positive": 1,
+        "n_other": 1,
+        "difference": -202.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 1,
+        "difference": 184.0
+      },
+      {
+        "stratum": [
+          "1997-1",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 76.0
+      },
+      {
+        "stratum": [
+          "1997-2",
+          5
+        ],
+        "n_positive": 1,
+        "n_other": 2,
+        "difference": 741.0
+      }
+    ]
+  },
+  "season_depth_only": {
+    "N": 92,
+    "positive": 33,
+    "other": 59,
+    "positive_mean": 196.44588345416787,
+    "other_mean": 191.82035067977577,
+    "mixed_strata": 12,
+    "mixed_N": 92,
+    "weighted_conditional_difference": 11.537242223752596,
+    "rank_score": 27,
+    "permutations": 645723595440000000,
+    "two_sided_exact_rank_p": 0.23072020265589982,
+    "stratum_effects": [
+      {
+        "stratum": [
+          1996,
+          0
+        ],
+        "n_positive": 2,
+        "n_other": 6,
+        "difference": -73.789
+      },
+      {
+        "stratum": [
+          1996,
+          1
+        ],
+        "n_positive": 2,
+        "n_other": 3,
+        "difference": 132.412
+      },
+      {
+        "stratum": [
+          1996,
+          2
+        ],
+        "n_positive": 4,
+        "n_other": 2,
+        "difference": -142.008
+      },
+      {
+        "stratum": [
+          1996,
+          3
+        ],
+        "n_positive": 2,
+        "n_other": 5,
+        "difference": -72.789
+      },
+      {
+        "stratum": [
+          1996,
+          4
+        ],
+        "n_positive": 2,
+        "n_other": 6,
+        "difference": -148.959
+      },
+      {
+        "stratum": [
+          1996,
+          5
+        ],
+        "n_positive": 3,
+        "n_other": 8,
+        "difference": -39.57
+      },
+      {
+        "stratum": [
+          1997,
+          0
+        ],
+        "n_positive": 3,
+        "n_other": 4,
+        "difference": -8.417
+      },
+      {
+        "stratum": [
+          1997,
+          1
+        ],
+        "n_positive": 4,
+        "n_other": 3,
+        "difference": 105.333
+      },
+      {
+        "stratum": [
+          1997,
+          2
+        ],
+        "n_positive": 2,
+        "n_other": 4,
+        "difference": -52.5
+      },
+      {
+        "stratum": [
+          1997,
+          3
+        ],
+        "n_positive": 1,
+        "n_other": 6,
+        "difference": 47.0
+      },
+      {
+        "stratum": [
+          1997,
+          4
+        ],
+        "n_positive": 5,
+        "n_other": 3,
+        "difference": 130.867
+      },
+      {
+        "stratum": [
+          1997,
+          5
+        ],
+        "n_positive": 3,
+        "n_other": 9,
+        "difference": 173.778
+      }
+    ]
+  },
+  "cruise_only": {
+    "N": 92,
+    "positive": 33,
+    "other": 59,
+    "positive_mean": 196.44588345416787,
+    "other_mean": 191.82035067977577,
+    "mixed_strata": 6,
+    "mixed_N": 92,
+    "weighted_conditional_difference": 19.129064128126824,
+    "rank_score": 31,
+    "permutations": 395589839930725440000,
+    "two_sided_exact_rank_p": 0.4610492842269042,
+    "stratum_effects": [
+      {
+        "stratum": [
+          "1996-1"
+        ],
+        "n_positive": 4,
+        "n_other": 11,
+        "difference": -169.554
+      },
+      {
+        "stratum": [
+          "1996-2"
+        ],
+        "n_positive": 8,
+        "n_other": 9,
+        "difference": -47.192
+      },
+      {
+        "stratum": [
+          "1996-3"
+        ],
+        "n_positive": 3,
+        "n_other": 10,
+        "difference": 173.633
+      },
+      {
+        "stratum": [
+          "1997-1"
+        ],
+        "n_positive": 9,
+        "n_other": 7,
+        "difference": 35.619
+      },
+      {
+        "stratum": [
+          "1997-2"
+        ],
+        "n_positive": 3,
+        "n_other": 12,
+        "difference": 206.417
+      },
+      {
+        "stratum": [
+          "1997-3"
+        ],
+        "n_positive": 6,
+        "n_other": 10,
+        "difference": 9.367
+      }
+    ]
+  },
+  "revisits": {
+    "pairs": [
+      {
+        "station96": 1,
+        "station97": 96,
+        "km": 1.11,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 2,
+        "station97": 97,
+        "km": 0.14,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 3,
+        "station97": 98,
+        "km": 1.73,
+        "positive96": false,
+        "positive97": true,
+        "positive_minus_other_kg1000": -322.33933933933935
+      },
+      {
+        "station96": 4,
+        "station97": 99,
+        "km": 3.57,
+        "positive96": true,
+        "positive97": true,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 5,
+        "station97": 100,
+        "km": 4.0,
+        "positive96": true,
+        "positive97": true,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 6,
+        "station97": 95,
+        "km": 8.17,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 7,
+        "station97": 101,
+        "km": 1.16,
+        "positive96": true,
+        "positive97": false,
+        "positive_minus_other_kg1000": 64.87438665358194
+      },
+      {
+        "station96": 9,
+        "station97": 104,
+        "km": 0.08,
+        "positive96": false,
+        "positive97": true,
+        "positive_minus_other_kg1000": -356.0
+      },
+      {
+        "station96": 10,
+        "station97": 105,
+        "km": 12.29,
+        "positive96": true,
+        "positive97": true,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 11,
+        "station97": 103,
+        "km": 4.6,
+        "positive96": false,
+        "positive97": true,
+        "positive_minus_other_kg1000": -400.2083333333333
+      },
+      {
+        "station96": 13,
+        "station97": 106,
+        "km": 11.84,
+        "positive96": false,
+        "positive97": true,
+        "positive_minus_other_kg1000": -859.0
+      },
+      {
+        "station96": 14,
+        "station97": 108,
+        "km": 1.99,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 16,
+        "station97": 115,
+        "km": 0.66,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 17,
+        "station97": 114,
+        "km": 0.38,
+        "positive96": false,
+        "positive97": true,
+        "positive_minus_other_kg1000": 632.0
+      },
+      {
+        "station96": 18,
+        "station97": 113,
+        "km": 0.46,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 19,
+        "station97": 112,
+        "km": 0.58,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 20,
+        "station97": 111,
+        "km": 13.79,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 21,
+        "station97": 116,
+        "km": 0.28,
+        "positive96": true,
+        "positive97": false,
+        "positive_minus_other_kg1000": -92.0
+      },
+      {
+        "station96": 22,
+        "station97": 117,
+        "km": 0.94,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 23,
+        "station97": 118,
+        "km": 0.34,
+        "positive96": true,
+        "positive97": false,
+        "positive_minus_other_kg1000": 154.62226640159045
+      },
+      {
+        "station96": 24,
+        "station97": 119,
+        "km": 0.37,
+        "positive96": true,
+        "positive97": true,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 25,
+        "station97": 120,
+        "km": 0.06,
+        "positive96": true,
+        "positive97": true,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 27,
+        "station97": 124,
+        "km": 0.97,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 28,
+        "station97": 125,
+        "km": 2.37,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 29,
+        "station97": 123,
+        "km": 0.87,
+        "positive96": true,
+        "positive97": false,
+        "positive_minus_other_kg1000": 48.0
+      },
+      {
+        "station96": 30,
+        "station97": 122,
+        "km": 8.75,
+        "positive96": true,
+        "positive97": false,
+        "positive_minus_other_kg1000": 149.0
+      },
+      {
+        "station96": 33,
+        "station97": 127,
+        "km": 0.62,
+        "positive96": true,
+        "positive97": true,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 34,
+        "station97": 128,
+        "km": 2.48,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 35,
+        "station97": 129,
+        "km": 0.76,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 36,
+        "station97": 130,
+        "km": 8.3,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 37,
+        "station97": 131,
+        "km": 1.56,
+        "positive96": false,
+        "positive97": true,
+        "positive_minus_other_kg1000": -141.0
+      },
+      {
+        "station96": 38,
+        "station97": 132,
+        "km": 1.2,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 40,
+        "station97": 134,
+        "km": 7.52,
+        "positive96": true,
+        "positive97": false,
+        "positive_minus_other_kg1000": -246.0
+      },
+      {
+        "station96": 41,
+        "station97": 135,
+        "km": 2.72,
+        "positive96": false,
+        "positive97": true,
+        "positive_minus_other_kg1000": 36.0
+      },
+      {
+        "station96": 42,
+        "station97": 136,
+        "km": 2.87,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 43,
+        "station97": 137,
+        "km": 9.11,
+        "positive96": true,
+        "positive97": true,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 44,
+        "station97": 138,
+        "km": 0.54,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      },
+      {
+        "station96": 45,
+        "station97": 140,
+        "km": 0.26,
+        "positive96": false,
+        "positive97": false,
+        "positive_minus_other_kg1000": null
+      }
+    ],
+    "matched": 38,
+    "discordant": 13,
+    "positive_year1996": 6,
+    "paired_mean": -102.46546304750002,
+    "higher": 6,
+    "non_ties": 13,
+    "sign_test_two_sided": 1
+  },
+  "coverage": {
+    "hooks": 91873,
+    "fish_kg": 17733,
+    "fish_hooks": 12758,
+    "other_only": 13
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "western_hauls": {
+    "day_and_rectangle_rows": 76,
+    "explicit_3330_station_number_field": [
+      "MCZ:Mala:191239",
+      "MCZ:Mala:191240",
+      "MCZ:Mala:191237",
+      "MCZ:Mala:187988",
+      "MCZ:Mala:316794",
+      "MCZ:IZ:CRU-10861",
+      "MCZ:IZ:CNID-3630",
+      "MCZ:IZ:CRU-10970",
+      "MCZ:IZ:CRU-10711"
+    ],
+    "cnidarians": [
+      {
+        "gbif": 699120131,
+        "name": "Nicella Gray, 1870",
+        "station_field": "3330",
+        "km_from_holotype": 0.0
+      },
+      {
+        "gbif": 2557314177,
+        "name": "Nicella Gray, 1870",
+        "station_field": "",
+        "km_from_holotype": 0.0
+      },
+      {
+        "gbif": 4510807304,
+        "name": "Coenocyathus parvulus (Cairns, 1979)",
+        "station_field": "3332",
+        "km_from_holotype": 0.86
+      },
+      {
+        "gbif": 5028647439,
+        "name": "Deltocyathus calcar Pourtalès, 1874",
+        "station_field": "3331",
+        "km_from_holotype": 1.26
+      },
+      {
+        "gbif": 5028647505,
+        "name": "Deltocyathus calcar Pourtalès, 1874",
+        "station_field": "3332",
+        "km_from_holotype": 0.86
+      },
+      {
+        "gbif": 5054534304,
+        "name": "Caryophylliidae",
+        "station_field": "3331",
+        "km_from_holotype": 1.26
+      },
+      {
+        "gbif": 5054537307,
+        "name": "Paracyathus pulchellus (Philippi, 1842)",
+        "station_field": "3332",
+        "km_from_holotype": 0.86
+      },
+      {
+        "gbif": 5061868304,
+        "name": "Deltocyathus Milne Edwards & Haime, 1848",
+        "station_field": "3332",
+        "km_from_holotype": 0.86
+      },
+      {
+        "gbif": 5098830311,
+        "name": "Pourtalocyathus hispidus (Pourtalès, 1878)",
+        "station_field": "3332",
+        "km_from_holotype": 0.86
+      }
+    ],
+    "obis_derivative": [
+      [
+        "NOAA_DSCRTP:739488",
+        "MCZ_IZ",
+        "Nicella"
+      ]
+    ],
+    "same_day_target_coral": 0,
+    "regional_target_coral_rows": {
+      "GBIF": 138,
+      "OBIS": 137
+    },
+    "closest_target_coral": [
+      4510806331,
+      "1939-04-07",
+      "3341",
+      25.39
+    ],
+    "same_expedition_target_coral": [
+      4510806331,
+      "RV Atlantis, Harvard-Havana Expedition",
+      "3341",
+      "1939-04-07",
+      25.39
+    ],
+    "florida": [
+      {
+        "gbif": 899363380,
+        "catalogue": "205060-Mollusca",
+        "remarks": null,
+        "type": null,
+        "date": "1949-12-15",
+        "nearest_cup_coral_km": 43.88
+      },
+      {
+        "gbif": 899313918,
+        "catalogue": "155540-Mollusca",
+        "remarks": null,
+        "type": "Paratype",
+        "date": "1940-07-09",
+        "nearest_cup_coral_km": 45.06
+      },
+      {
+        "gbif": 1318571103,
+        "catalogue": "USNM 417267",
+        "remarks": "off Fowey Light; Eolis Sta 371; fms 110; 1917; Henderson Coll;",
+        "type": null,
+        "date": "1917-08",
+        "nearest_cup_coral_km": 37.15
+      },
+      {
+        "gbif": 1320699168,
+        "catalogue": "USNM 417386",
+        "remarks": "Eolis sta. 321; 65 fms; 1916",
+        "type": null,
+        "date": "1916",
+        "nearest_cup_coral_km": 97.65
+      },
+      {
+        "gbif": 1319435420,
+        "catalogue": "USNM 417384",
+        "remarks": "Eolis sta. 43; 63 fms; 1911",
+        "type": null,
+        "date": "1911",
+        "nearest_cup_coral_km": 108.97
+      }
+    ]
+  },
+  "western_crab_labels": {
+    "bedford_survey_events": {
+      "maravigna": {
+        "240f38f1-ada4-4eac-a9b5-28dd8308d01d/NED2019102:13": {
+          "date": "2019-03-08T14:55",
+          "lat": 42.734333,
+          "lon": -64.0665,
+          "occurrence_ids": [
+            "NED2019102:13:6006:total",
+            "NED2019102:13:6006:1:subsample"
+          ]
+        },
+        "ec186b76-898c-435b-9aea-ebbd5785a25f/TEL2018023:88": {
+          "date": "2018-07-27T07:32",
+          "lat": 42.598667,
+          "lon": -64.473167,
+          "occurrence_ids": [
+            "TEL2018023:88:6006:1:subsample",
+            "TEL2018023:88:6006:total"
+          ]
+        },
+        "ec186b76-898c-435b-9aea-ebbd5785a25f/NED2017020:124": {
+          "date": "2017-07-17T02:30",
+          "lat": 42.780333,
+          "lon": -63.985333,
+          "occurrence_ids": [
+            "NED2017020:124:6006:total",
+            "NED2017020:124:6006:1:subsample"
+          ]
+        },
+        "240f38f1-ada4-4eac-a9b5-28dd8308d01d/TEL2016003:24": {
+          "date": "2016-03-17T11:51",
+          "lat": 42.5265,
+          "lon": -64.555833,
+          "occurrence_ids": [
+            "TEL2016003:24:6006:total",
+            "TEL2016003:24:6006:1:subsample"
+          ]
+        }
+      },
+      "longispina": {
+        "ec186b76-898c-435b-9aea-ebbd5785a25f/NED2019030:113": {
+          "date": "2019-07-15T14:31",
+          "lat": 43.1395,
+          "lon": -63.424167,
+          "occurrence_ids": [
+            "NED2019030:113:2506:total",
+            "NED2019030:113:2506:1:subsample"
+          ]
+        }
+      }
+    },
+    "bedford_tows_with_both_labels": [],
+    "western_box_under_eastern_name_GBIF": 93,
+    "submitted_names": {
+      "Bathynectes maravigna (Prestandrea, 1839)": 50,
+      "Bathynectes superba (Costa, 1853)": 43
+    },
+    "western_box_under_eastern_name_OBIS": 74,
+    "under_western_name_GBIF": 263,
+    "overlap_on_institution_and_catalogue": [],
+    "smithsonian_genus_rows": 177,
+    "smithsonian_matched": 44,
+    "smithsonian_titles": {
+      "Bathynectes superbus": 18,
+      "Bathynectes maravigna": 26
+    },
+    "also_indexed_under_longispina": {
+      "1419082": {
+        "title": "Bathynectes superbus",
+        "names": [
+          "Bathynectes longispina Stimpson, 1871",
+          "Bathynectes maravigna (Prestandrea, 1839)",
+          "Bathynectes superbus (Costa in Costa & Costa, 1853)"
+        ]
+      },
+      "213043": {
+        "title": "Bathynectes maravigna",
+        "names": [
+          "Bathynectes longispina Stimpson, 1871",
+          "Bathynectes maravigna (Prestandrea, 1839)",
+          "Bathynectes superbus (Costa in Costa & Costa, 1853)"
+        ]
+      },
+      "136880": {
+        "title": "Bathynectes maravigna",
+        "names": [
+          "Bathynectes longispina Stimpson, 1871",
+          "Bathynectes maravigna (Prestandrea, 1839)",
+          "Bathynectes superbus (Costa in Costa & Costa, 1853)"
+        ]
+      },
+      "136879": {
+        "title": "Bathynectes maravigna",
+        "names": [
+          "Bathynectes longispina Stimpson, 1871",
+          "Bathynectes maravigna (Prestandrea, 1839)",
+          "Bathynectes superbus (Costa in Costa & Costa, 1853)"
+        ]
+      }
+    },
+    "chace_cuba": [
+      [
+        "MCZ:IZ:CRU-10860",
+        "station number=3303",
+        699116668
+      ],
+      [
+        "MCZ:IZ:CRU-10861",
+        "station number=3330",
+        699119954
+      ]
+    ],
+    "florida_molecular_vouchers": [
+      [
+        "9383-Arthropoda",
+        899567376
+      ],
+      [
+        "15140-Arthropoda",
+        899601700
+      ]
+    ],
+    "worms_accepted_id": {
+      "mara-name": 107377,
+      "superba-name": 107377,
+      "long-name": 394995
+    }
+  },
+  "crab_COI": {
+    "genbank_genus_nucleotide": 25,
+    "genbank_coi_species_comparison": {
+      "east": 9,
+      "west": 1
+    },
+    "one_based_reference_window_inclusive": [
+      124,
+      606
+    ],
+    "unambiguous_sites_in_window": 482,
+    "masked_positions": [
+      223
+    ],
+    "positions": [
+      {
+        "position": 231,
+        "Florida": "T",
+        "eastern": "C",
+        "piperitus": "C",
+        "Florida_codon": "GCT",
+        "eastern_codons": [
+          "GCC"
+        ]
+      },
+      {
+        "position": 306,
+        "Florida": "C",
+        "eastern": "A",
+        "piperitus": "C",
+        "Florida_codon": "GTC",
+        "eastern_codons": [
+          "GTA"
+        ]
+      },
+      {
+        "position": 444,
+        "Florida": "C",
+        "eastern": "T",
+        "piperitus": "T",
+        "Florida_codon": "TTC",
+        "eastern_codons": [
+          "TTT"
+        ]
+      },
+      {
+        "position": 513,
+        "Florida": "C",
+        "eastern": "G",
+        "piperitus": "C",
+        "Florida_codon": "TCC",
+        "eastern_codons": [
+          "TCG"
+        ]
+      },
+      {
+        "position": 546,
+        "Florida": "C",
+        "eastern": "T",
+        "piperitus": "C",
+        "Florida_codon": "TCC",
+        "eastern_codons": [
+          "TCT"
+        ]
+      }
+    ],
+    "GenBank_reference_placements": {
+      "PP133839": {
+        "reference_start_one_based": 0,
+        "length": 663,
+        "geo": null,
+        "voucher": "IEOCD-CCLME11-503",
+        "window_differences_from_Florida": 16
+      },
+      "KT365693": {
+        "reference_start_one_based": 1,
+        "length": 657,
+        "geo": "USA: Florida",
+        "voucher": "UF:15140",
+        "window_differences_from_Florida": 0
+      },
+      "JQ348849": {
+        "reference_start_one_based": 0,
+        "length": 621,
+        "geo": "Spain: Gulf of Cadiz, FAO27-IXa",
+        "voucher": "AVE:809.01.V02",
+        "window_differences_from_Florida": 5
+      },
+      "JQ348848": {
+        "reference_start_one_based": 0,
+        "length": 640,
+        "geo": "Spain: Gulf of Cadiz, FAO27-IXa",
+        "voucher": "AVE:809.01.V01",
+        "window_differences_from_Florida": 5
+      },
+      "JQ348847": {
+        "reference_start_one_based": 0,
+        "length": 640,
+        "geo": "Portugal: Gulf of Cadiz, FAO27-IXa",
+        "voucher": "FCDPH11-339D1",
+        "window_differences_from_Florida": 6
+      },
+      "JQ348846": {
+        "reference_start_one_based": 0,
+        "length": 607,
+        "geo": "Portugal: Gulf of Cadiz, FAO27-IXa, Merian",
+        "voucher": "AVE:810.01.V01",
+        "window_differences_from_Florida": 5
+      },
+      "JQ305966": {
+        "reference_start_one_based": 1,
+        "length": 656,
+        "geo": "Ireland: S Donegal, 39D9",
+        "voucher": "JSDUKdeep_47",
+        "window_differences_from_Florida": 5
+      },
+      "JQ305965": {
+        "reference_start_one_based": 124,
+        "length": 522,
+        "geo": "Ireland: S Donegal, 39D9",
+        "voucher": "JSDUKdeep_48",
+        "window_differences_from_Florida": 6
+      },
+      "JQ305964": {
+        "reference_start_one_based": 1,
+        "length": 656,
+        "geo": "Ireland: S Donegal, 39D9",
+        "voucher": "JSDUKdeep_46",
+        "window_differences_from_Florida": 5
+      },
+      "JQ306192": {
+        "reference_start_one_based": 84,
+        "length": 540,
+        "geo": "Portugal: south coast Portugal, FAO27-IXa",
+        "voucher": "FCFOPC041-20",
+        "window_differences_from_Florida": 5
+      },
+      "JQ306191": {
+        "reference_start_one_based": 96,
+        "length": 519,
+        "geo": "Portugal: south coast Portugal, FAO27-IXa",
+        "voucher": "FCFOPC041-22",
+        "window_differences_from_Florida": 5
+      }
+    },
+    "BOLD_genus_rows": 19,
+    "BOLD_nonduplicating_eastern": [
+      {
+        "process": "BIM375-13",
+        "specimen": "BIM DS 14",
+        "country": "Israel",
+        "differences_from_florida": 5,
+        "matches_all_five": true
+      },
+      {
+        "process": "DECNB302-17",
+        "specimen": "ZMBN_108020",
+        "country": "Norway",
+        "differences_from_florida": 5,
+        "matches_all_five": true
+      },
+      {
+        "process": "DECNB303-17",
+        "specimen": "ZMBN_108021",
+        "country": "Norway",
+        "differences_from_florida": 5,
+        "matches_all_five": true
+      },
+      {
+        "process": "IPID083-10",
+        "specimen": "ASCB110-83",
+        "country": "Portugal",
+        "differences_from_florida": 5,
+        "matches_all_five": true
+      },
+      {
+        "process": "IPID084-10",
+        "specimen": "ASCB110-84",
+        "country": "Portugal",
+        "differences_from_florida": 5,
+        "matches_all_five": true
+      },
+      {
+        "process": "IPID085-10",
+        "specimen": "ASCB110-85",
+        "country": "Portugal",
+        "differences_from_florida": 5,
+        "matches_all_five": true
+      },
+      {
+        "process": "IPID086-10",
+        "specimen": "ASCB110-86",
+        "country": "Portugal",
+        "differences_from_florida": 5,
+        "matches_all_five": true
+      }
+    ],
+    "BOLD_complete_cluster_checks": {
+      "AAC9108": {
+        "public_records": 16,
+        "additional_ids": []
+      },
+      "AGE8185": {
+        "public_records": 1,
+        "additional_ids": []
+      }
+    },
+    "eastern_pairwise_differences": {
+      "0": 91,
+      "1": 28,
+      "2": 1
+    },
+    "eastern_vs_florida_differences": {
+      "5": 14,
+      "6": 2
+    },
+    "different_eastern_window_haplotypes": 3
+  }
+}

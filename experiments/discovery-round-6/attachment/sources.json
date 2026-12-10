@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-26 UTC",
+  "queries_and_sources": {
+    "all-antillarum.json.gz": "https://api.gbif.org/v1/occurrence/search?taxonKey=2259214&limit=300",
+    "all-berteriana.json.gz": "https://api.gbif.org/v1/occurrence/search?scientificName=Caryophyllia%20berteriana&limit=300",
+    "all-berteriana-offset300.json.gz": "https://api.gbif.org/v1/occurrence/search?scientificName=Caryophyllia%20berteriana&limit=300&offset=300",
+    "zopyros.json.gz": "https://api.gbif.org/v1/occurrence/search?institutionCode=MCZ&scientificName=Caryophyllia%20zopyros&limit=300",
+    "barbadensis.json.gz": "https://api.gbif.org/v1/occurrence/search?institutionCode=MCZ&scientificName=Caryophyllia%20barbadensis&limit=300",
+    "barbadensis-key-mcz.json.gz": "https://api.gbif.org/v1/occurrence/search?taxonKey=2259159&institutionCode=MCZ&limit=300",
+    "set25-event.json.gz": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-31.5%2C-31.08&decimalLongitude=-49.9%2C-49.5&eventDate=1996-09-12&limit=300",
+    "mnrj1996.json.gz": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&year=1996&limit=300",
+    "mnrj1996-offset300.json.gz": "https://api.gbif.org/v1/occurrence/search?datasetKey=eb2e874c-ecb8-4969-9e37-a4f3694cf174&year=1996&limit=300&offset=300",
+    "sme1776.json.gz": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-25.1%2C-24.7&decimalLongitude=-44.65%2C-44.2&eventDate=1962-01-25&limit=300",
+    "sme-text.json.gz": "https://api.gbif.org/v1/occurrence/search?q=SME1776&limit=300",
+    "gulf-exact-2018.json.gz": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=26.99%2C27.03&decimalLongitude=-93.95%2C-93.89&eventDate=2018-04-17&limit=300",
+    "paris-verbatim.json": "https://api.gbif.org/v1/occurrence/4866176470/verbatim",
+    "legacy-1000-verbatim.json": "https://api.gbif.org/v1/occurrence/2520739319/verbatim",
+    "gulf-rock-verbatim.json": "https://api.gbif.org/v1/occurrence/2382909435/verbatim",
+    "gulf-usnm-verbatim.json": "https://api.gbif.org/v1/occurrence/2236007437/verbatim",
+    "worms-formosa.json": "https://www.marinespecies.org/rest/AphiaRecordsByName/Caryophyllia%20formosa?like=false&marine_only=true",
+    "worms-zopyros.json": "https://www.marinespecies.org/rest/AphiaRecordsByName/Caryophyllia%20zopyros?like=false&marine_only=true",
+    "worms-barbadensis.json": "https://www.marinespecies.org/rest/AphiaRecordsByName/Caryophyllia%20barbadensis?like=false&marine_only=true",
+    "barbadensis-name.json": "https://api.gbif.org/v1/species/match?name=Caryophyllia%20barbadensis",
+    "noaa-dive04.pdf": "https://repository.library.noaa.gov/view/noaa/21405/noaa_21405_DS1.pdf"
+  },
+  "packet": [
+    {
+      "url": "https://darwin-online.org.uk/converted/pdf/1874_Agassiz_EchiniCrinoidsCorals_DlibD_A3004.pdf",
+      "original_pdf_sha256": "75c736df9721d7908ccf187e10698564bdcfd9a79be75a0011e88b4918c6a274",
+      "source_pdf_pages": [
+        40
+      ],
+      "packet_pages": [
+        1
+      ]
+    },
+    {
+      "url": "https://repository.naturalis.nl/pub/506218/SFAC1979057001001.pdf",
+      "original_pdf_sha256": "bfb8fabb42239d1f1e2b1c2e3143e503a28a0e42a56b3877cbb5cb149e048b49",
+      "source_pdf_pages": [
+        52,
+        53,
+        60,
+        63,
+        64
+      ],
+      "packet_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "url": "https://repository.naturalis.nl/pub/503189/SNHC2000075001001.pdf",
+      "original_pdf_sha256": "ef2f669b16fd4985f014d54e91cdce281ef95c862566a2bbd9d67c4812051a26",
+      "source_pdf_pages": [
+        64,
+        66,
+        67
+      ],
+      "packet_pages": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "url": "https://www.marinha.mil.br/secirm/sites/www.marinha.mil.br.secirm/files/documentos/revizee/score-sul-16.pdf",
+      "original_pdf_sha256": "8cac977951a8e3ecd27b93574737b730c854fc3741b01290973e67861456afb0",
+      "source_pdf_pages": [
+        25,
+        27,
+        83,
+        84
+      ],
+      "packet_pages": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "url": "https://repositorio.ufsc.br/bitstream/handle/123456789/88838/245625.pdf?sequence=1&isAllowed=y",
+      "original_pdf_sha256": "42efee34e93939c9f7a75c12716856c853ac784f883cdea8cb97f015b2159435",
+      "source_pdf_pages": [
+        144,
+        145,
+        153
+      ],
+      "packet_pages": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "url": "https://researchonline.jcu.edu.au/39370/2/JCU_39370-kitahara-2011-volume-2.pdf",
+      "original_pdf_sha256": "3ec735a9ab9bb0c1a345a08ee05fe5bab9160e688b9a1593845a246bcae87b80",
+      "source_pdf_pages": [
+        67
+      ],
+      "packet_pages": [
+        17
+      ]
+    },
+    {
+      "url": "https://doi.org/10.3390/d15020177",
+      "original_pdf_sha256": "b0fc29e025ec95c628ecb1679c41f933c0c880d10c40da8a21a54cc1096ff880",
+      "source_pdf_pages": [
+        4,
+        5
+      ],
+      "packet_pages": [
+        18,
+        19
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1007/s10347-023-00665-8",
+      "original_pdf_sha256": "e46b5175751bd0fbbb125e02cd8c3d6da5373b1ecd83c10df91cb9c6a167fb0a",
+      "source_pdf_pages": [
+        6,
+        7
+      ],
+      "packet_pages": [
+        20,
+        21
+      ]
+    }
+  ],
+  "harvard_html_urls": "mcz-source-facts.json",
+  "historical_Cordeiro_table": "../../discovery-round-5/bycatch/sources/cordeiro-2012-pages.pdf",
+  "sha256": {
+    "all-antillarum.json.gz": "7d8c15f1cc883eefc3fcabf7d4fa44b924432b96e727de4840ac3297a14bd26e",
+    "all-berteriana-offset300.json.gz": "cf102dc5047f096159ee0f4a500927f98583d38d0962b0a636b33221c5d9d004",
+    "all-berteriana.json.gz": "967c6d5f4ed587168eb1e1d17b19668b10a27aace390a8041ee0e3c7f957dfe6",
+    "barbadensis-key-mcz.json.gz": "ee9275159b69dbf44d57cea409b9226b01732896cabf5a2fdb72fa4c2ba944cf",
+    "barbadensis-name.json": "dc627c6d0b0e1a0ef1815fe93126baa32fff903d4b89dc871846886e382fb188",
+    "barbadensis.json.gz": "ee9275159b69dbf44d57cea409b9226b01732896cabf5a2fdb72fa4c2ba944cf",
+    "comparator-design.json": "583e407744bcf439f2b292c6c30d33c1f83c9941ef5578fe6e0798e822ea7df7",
+    "design.json": "852de07a20bec57e8582f27bbea20bf5084d7016969244818f6ef8a51900ca52",
+    "gulf-exact-2018.json.gz": "32017922675dc3bd41def7ee402fdb92e1a7ddc2689a566742c34bf024b63130",
+    "gulf-rock-verbatim.json": "7930dbd0539b74ebd1887f083225d972b4ad52010fb16db1233097052c7730a9",
+    "gulf-usnm-verbatim.json": "f651cb2066317bc4b8f53065ef1ba49d9bc2baa5d4b4bffff9f216982dff6229",
+    "legacy-1000-verbatim.json": "7e2edbf80ab1b8da783b7b039e8173b1a7b75ba2a1da9fa62f46e1ff9eb9b0fc",
+    "mcz-nine-upstream-pages.json.gz": "f0065eb99b9b0f95f20855a61c2ec56de3ec6d25a22b571f50ba907e76bd9608",
+    "mcz-source-facts.json": "5dd06e77a7fff92040f069aa2ac535e6c333f3afb144e0107d9783de21ba8527",
+    "mnrj1996-offset300.json.gz": "f87e8bad135309ce3dabf7270d579e1bbbf13abbc789926a90c3c428e94a6ca3",
+    "mnrj1996.json.gz": "e3eb1bed9ba215963d9b1d437c785a30f4ce0f05962bfb07a92c153280270278",
+    "noaa-dive04.pdf": "2f130cb809ec4362236af41c38f8c41564bcd4ac0d1c8c64395f460c38d4e2e0",
+    "paris-verbatim.json": "aa9da8330102ad3b632951e1445ebd6c2470022df82be3cb1495e3c8bf690d05",
+    "set25-event.json.gz": "ee9275159b69dbf44d57cea409b9226b01732896cabf5a2fdb72fa4c2ba944cf",
+    "sme-text.json.gz": "84de2dee01496c0d7222083dee56372c0d99a7652feb6b7eed936196c4d50d16",
+    "sme1776.json.gz": "2b31a626cb2414d49c221f0efc5b91cf0f0f551b7763889bec5fff5036639777",
+    "source-pages.pdf": "9364798191b2f89da1555c8cf139c3e13ad810a413f731f37594896578314f01",
+    "type-audit-design.json": "0c6cfbd5614c31cf797c22f76574a0930a82f2d6f53dee8cc57fe5a5541029b0",
+    "worms-barbadensis.json": "009c1a87a78b8f08d8825312ea18f5d7114f2be4e0e6cf3bcf84f4a8a0c45793",
+    "worms-formosa.json": "d7b0ab063533f6d405809eed77d09859393d4820ad58ae4bf127161b6e5aaea5",
+    "worms-zopyros.json": "2bd04dfc6ecf4331b88d1277cccb1695d07fef8055568f3296acce91fcf786df",
+    "zopyros.json.gz": "437944b7943a33766113bd349f9d91d22fb449aa2613e3ddb53d85ac39b65fbd"
+  }
+}

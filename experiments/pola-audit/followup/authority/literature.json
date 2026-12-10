@@ -1,0 +1,44 @@
+[
+  {
+    "key": "landau-harzhauser",
+    "reference": "Landau & Harzhauser (2022), printed p. 130",
+    "url": "https://natuurtijdschriften.nl/pub/1020186/CR2022022002001-.pdf",
+    "sha256_download": "2015f22fa5a0384668c19b2fd117ab3fd51a9514fc60c55644a045cd3b8b78e4",
+    "finding": "This synonymy groups Jeffreys’s Defrancia gracilis Montagu with Murex gracilis Montagu and Pleurotomoides gracilis."
+  },
+  {
+    "key": "coan-philippi",
+    "reference": "Coan & Kabat (2017), printed p. 185, Fusus lamellosus",
+    "url": "https://olivirv.myspecies.info/sites/olivirv.myspecies.info/files/The%20malacological%20contributions%20-%20Coan%2C%20Eugene%20G_.pdf",
+    "sha256_download": "2085067fadc6ea50b9bcbccc906519af36e822e1ac3660bf68f836232ae71eb6",
+    "finding": "Philippi described the name from Cristofori and Jan manuscript material. The 2025 revision distinguishes historical applications."
+  },
+  {
+    "key": "horsnes-ocr",
+    "reference": "Hörnes (1870), printed p. 42, account 1",
+    "url": "https://archive.org/download/abhandlungenderg42geol/abhandlungenderg42geol_djvu.txt",
+    "sha256_download": "685c0c45befcf77c722773f3975016145f296a7d4e51976865a7bd8470c9cc44",
+    "finding": "The synonymy includes both Olivi’s Tellina cuspidata and Hinds’s 1843 Neaera usage."
+  },
+  {
+    "key": "turton-ocr",
+    "reference": "Turton (1822), account of Venus fasciata, plate 8 figure 9",
+    "url": "https://archive.org/download/conchyliadithyra00turt/conchyliadithyra00turt_djvu.txt",
+    "sha256_download": "f1946eb765d3c651b94d3113954e89bc4a8a66197b71c679946b7a4b3f06e947",
+    "finding": "The synonymy includes Donovan’s usage and da Costa’s Pectunculus fasciatus."
+  },
+  {
+    "key": "cassidaria-catalog",
+    "reference": "Bayer (1935), printed p. 120",
+    "url": "https://repository.naturalis.nl/pub/318698/ZM1935018002.pdf",
+    "sha256_download": "9606726e4d59630baf398f09c2ba7eabf99756b5bccc0a01384422a7618ab80b",
+    "finding": "The synonymy of rugosa includes an illustrated Chemnitz usage and Cassidaria tyrrhena."
+  },
+  {
+    "key": "fao-cassidaria",
+    "reference": "FAO Mediterranean identification sheets, p. 556",
+    "url": "https://www.fao.org/4/x0169f/x0169f63.pdf",
+    "sha256_download": "6b4ae201fc1c414405152f689fe6c7cc4932b4c4551ca02c11d4851bfa635a8f",
+    "finding": "The entry gives Chemnitz for tyrrhena, with rugosa as a synonym."
+  }
+]

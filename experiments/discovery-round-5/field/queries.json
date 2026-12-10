@@ -1,0 +1,9 @@
+{
+  "all-57.json": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-27.366667%2C-27.166667&decimalLongitude=-47.066667%2C-46.866667&limit=300&eventDate=2002-06-29",
+  "all-61-deep.json": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-27.686333%2C-27.486333&decimalLongitude=-41.278667%2C-41.078667&limit=300&eventDate=2002-09-14",
+  "all-61-shelf.json": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-27.686333%2C-27.486333&decimalLongitude=-47.278667%2C-47.078667&limit=300&eventDate=2002-09-14",
+  "july13-catch.json": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-27.023667%2C-26.823667&decimalLongitude=-47.097167%2C-46.897167&limit=300&eventDate=2002-07-13",
+  "calypso1775-catch.json": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-27.183333%2C-26.983333&decimalLongitude=-47.000000%2C-46.800000&limit=300&eventDate=1962-01-19",
+  "station6693-catch.json": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-26.787883%2C-26.587883&decimalLongitude=-46.558333%2C-46.358333&limit=300&eventDate=1998-01-19",
+  "station6693-all-dates.json": "https://api.gbif.org/v1/occurrence/search?decimalLatitude=-26.787883%2C-26.587883&decimalLongitude=-46.558333%2C-46.358333&limit=300"
+}

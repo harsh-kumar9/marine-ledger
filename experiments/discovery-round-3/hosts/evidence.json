@@ -1,0 +1,49 @@
+{
+  "pola": {
+    "eastern_oyster_stations_pooled": [194, 210],
+    "historical_oyster": "Anomia squamula",
+    "oyster_headline": "Anomia ephippium",
+    "eastern_substrate_as_reported": "echinoderm spines",
+    "echinoderm_rosters": {
+      "194": ["Pentagonaster placenta", "Ophidiaster attenuatus", "Stolasterias neglecta", "Ophiothrix alopecurus", "Dorocidaris papillata"],
+      "210": ["Antedon phalangium", "Dorocidaris papillata"]
+    },
+    "adriatic_named_shell_station": 243,
+    "historic_shell_name": "Nassa limata",
+    "shell_occupancy": "Pooled shell account describes the oysters on the exterior of empty shells. Occupancy at the time of settlement is unknown.",
+    "adriatic_spine_stations": null
+  },
+  "ingolf": {
+    "source_years": {"expedition": [1895,1896], "echinoids_published": 1903, "bivalves_published": 1912},
+    "jensen_spine_stations": [
+      {"station":1,"depth_danish_fathoms":132,"total_oysters_across_substrates":5,"other_substrates":["Pecten septemradiatus shell"]},
+      {"station":16,"depth_danish_fathoms":250,"total_oysters_across_substrates":7,"other_substrates":["Serpula","Tubularia"]},
+      {"station":55,"depth_danish_fathoms":316,"total_oysters_across_substrates":4,"other_substrates":["Oculina"]},
+      {"station":89,"depth_danish_fathoms":310,"total_oysters_across_substrates":2,"other_substrates":["brachiopod"]}
+    ],
+    "mortensen_stations_reported_for_cidarids": {
+      "Dorocidaris papillata": [1,54],
+      "Stereocidaris ingolfiana": [9,16,81,84,85,89,97],
+      "Porocidaris purpurata": [73],
+      "Cidaris affinis": []
+    },
+    "ingolfiana_specimen_counts": {"16":4,"89":4},
+    "vouchers": {"16":["NHMD000089942","Munich 218/1"],"89":["NHMD000089943"]},
+    "direct_id_of_spine_on_oyster_specimen": null
+  },
+  "station_16": {
+    "hydrographic_date": "1895-06-05",
+    "hydrographic_local_time": "08:00",
+    "hydrographic_depth_m":471,
+    "positions_degrees_minutes_north_west": {
+      "Knudsen cast and station register":[65,43,26,58],
+      "Mortensen 1903 p. 40":[65,28,27,5],
+      "Munich catalogue p. 301":[65,28,27,54]
+    }
+  },
+  "bt04": {
+    "event": "2009-04-04 DEEPER 0409 BT04",
+    "fig7d": {"attachment": "Cibicidoides sp.", "substrate": "Graphis pruinosa", "substrate_collected_alive":true, "attachment_living_status":null, "snail_paratype_height_mm":2.2,"snail_paratype_lot":"MNCN 15.05/60140P","live_specimens_in_lot":1,"shells_in_lot":6},
+    "negative_host_test":{"snail":"Melanella scarifata","co_caught_Parastichopus_regalis":2,"co_caught_Leptometra_phalangium":815,"direct_contact_either":false}
+  }
+}

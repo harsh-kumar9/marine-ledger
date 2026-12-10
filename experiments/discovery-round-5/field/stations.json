@@ -1,0 +1,20 @@
+{
+  "kitahara_2009": {
+    "55":{"lat":-26.6833333333,"lon":-46.4666666667,"depth":430,"date":"2002-07-13","taxon":"Enallopsammia rostrata","count":2},
+    "56":{"lat":-26.9236666667,"lon":-46.9971666667,"depth":766,"date":"1962-01-19","taxon":"Dasmosmilia lymani","count":1},
+    "57":{"lat":-27.2666666667,"lon":-46.9666666667,"depth":470,"date":"2002-06-29","taxon":"Caryophyllia sp.","count":1},
+    "61":{"lat":-27.5863333333,"lon":-47.1786666667,"depth":400,"date":"2002-09-14","taxon":"Caryophyllia berteriana","count":1}
+  },
+  "kitahara_2006": {
+    "55":{"lat_s_dm":[26,55.42],"lon_w_dm":[46,59.8],"depth":766,"source":"Bastos 2004","repository":"MNRJ","vessel":"Mar Salada","gear":"covos","table5_count":2},
+    "56":{"lat_s_dm":[27,5],"lon_w_dm":[46,54],"depth":252,"source":"Cairns 1979","field_station":"SME1775","vessel":"Calypso","gear":"arrasto","table5_count":1},
+    "57":{"lat_s_dm":[27,16],"lon_w_dm":[46,58],"depth":470,"source":"Bastos 2004","repository":"MNRJ","vessel":"Sin Comentários","gear":"emalhe","table2_taxon":"Caryophylliidae ind.","table5_count":1},
+    "61":{"lat_s_dm":[27,35.18],"lon_dm":[47,10.7],"printed_longitude_hemisphere":"S","depth":400,"source":"Bastos 2004","repository":"MNRJ","vessel":"Sin Comentários","gear":"arrasto","table5_count":1}
+  },
+  "melo_2006": {
+    "6693":{"lat_s_dm":[26,41],"lon_w_dm":[46,27],"date":"1998-01-19","depth":430,"vessel":"Prof. W. Besnard","program":"REVIZEE","Munida forceps":"MZUSP 13217","Munidopsis polita":"MZUSP 13252","remarks_also_assign_MZUSP_13217_to":"Uruguay north of Rio de la Plata"}
+  },
+  "melo_2001": {
+    "465":{"lat_s_dm":[34,35],"lon_w_dm":[51,56],"date":"1968-12-11","depth":338,"vessel":"Prof. W. Besnard","program":"GEDIP","Munida forceps":"MZUSP 5171","country_in_source":"Uruguay"}
+  }
+}

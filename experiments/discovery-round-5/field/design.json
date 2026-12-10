@@ -1,0 +1,5 @@
+{
+  "physical_link": "Accept an individually identified museum voucher or explicit shipment/haul identifier cross-referenced to the printed station index by a source predating, or independent of, the earlier survey-to-GBIF join. A repeated coordinate, date and depth without an independent field code remains event-level corroboration.",
+  "surfaces": ["Bastos 2004 thesis and contemporaneous congress papers or observer reports", "UNIVALI catalogue and Kitahara UFSC thesis and specimen catalogues", "all public GBIF occurrence records near the two field positions on collection day including the printed and catalogued station 61 longitudes", "Brazilian museum observer-programme record metadata and other public data publishers"],
+  "alternate": "If event identifiers are missing, test if the vessel's actual sampling gear and vessel-day records constrain the spatial and biological interpretation of these sites. If source station codes can be recovered for other dated observer lots, compare independent records with primary taxon tables. Retain negative tests."
+}

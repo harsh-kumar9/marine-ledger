@@ -1,0 +1,264 @@
+{
+  "frozen_design": "design.json",
+  "design_erratum": "The seed described Fig. 3 in error. The Raphitoma composite is Fig. 8. The name and accessions identify the seed unambiguously. Design retained verbatim.",
+  "reviews": [
+    {
+      "figure": 2,
+      "name": "Jujubinus igneus",
+      "caption_check": "NHMW 72399a, station 260",
+      "account_check": "NHMW 72399: 3 syntypes",
+      "label_reading": "260, 128 m; figured comparison lot 27441 separate",
+      "result": "agreement"
+    },
+    {
+      "figure": 3,
+      "name": "Scalaria cerigottana",
+      "caption_check": "Holotype NHMW 13001",
+      "account_check": "Holotype: NHMW 13001",
+      "label_reading": "194, 160 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 4,
+      "name": "Pseudomurex ruderatus",
+      "caption_check": "Specimen NHMW 28222a",
+      "account_check": "NHMW 28222: 2 syntypes, Corsica",
+      "label_reading": "28222, Corse",
+      "result": "Corsican comparison series. Original drawings are A, F. Panel I is a modern photograph of the second specimen."
+    },
+    {
+      "figure": 4,
+      "name": "Fusus craticulatus var. pianosana",
+      "caption_check": "Station 243",
+      "account_check": "Type material. not found.",
+      "label_reading": "No photographed lot. Plate II drawings 40–41 correspond to K and G.",
+      "result": "Station agrees; material unavailable."
+    },
+    {
+      "figure": 5,
+      "name": "Fusus bengasiensis",
+      "caption_check": "Holotype NHMW 13000",
+      "account_check": "Holotype: NHMW 13000",
+      "label_reading": "36, 680 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 6,
+      "name": "Marginella occulta var. minor",
+      "caption_check": "NHMW 13012",
+      "account_check": "NHMW 13012: 2 specimens, station 194",
+      "label_reading": "194, 160 m",
+      "result": "Agreement for examined specimens. Catalogue treats the name as unavailable."
+    },
+    {
+      "figure": 7,
+      "name": "Defrancia implicisculpta",
+      "caption_check": "Holotype NHMW 13003",
+      "account_check": "Holotype: NHMW 13003",
+      "label_reading": "82, 2420 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 8,
+      "name": "Raphitoma nuperrima var. corallinoides",
+      "caption_check": "holotype NHMW 13013, Station 36",
+      "account_check": "Holotype: NHMW 13013",
+      "label_reading": "36, 680 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 8,
+      "name": "Raphitoma nuperrima var. pseudacanthodes",
+      "caption_check": "syntype NHMW 13014a, Station 213",
+      "account_check": "NHMW 13015: 9 syntypes, station 213",
+      "label_reading": "213, 12 August 1893, 597 m. Modern inventory number absent from visible label.",
+      "result": "Conflicting accession. Historical Fig. 6 (modern panel K) securely identifies station 1. Modern photos have different measured sizes."
+    },
+    {
+      "figure": 9,
+      "name": "Taranis alexandrina",
+      "caption_check": "Holotype NHMW 13002",
+      "account_check": "Holotype: NHMW 13002",
+      "label_reading": "82, 2420 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 10,
+      "name": "Myrina modiolaeformis",
+      "caption_check": "Syntype NHMW 13011a",
+      "account_check": "NHMW 13011: 2 syntypes",
+      "label_reading": "82, 2420 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 11,
+      "name": "Lucina amorpha",
+      "caption_check": "Holotype NHMW 13008",
+      "account_check": "Holotype: NHMW 13008",
+      "label_reading": "82, 2420 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 12,
+      "name": "Axinus flexuosus var. striatus",
+      "caption_check": "Holotype NHMW 13009",
+      "account_check": "Holotype: NHMW 13009",
+      "label_reading": "82, 2420 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 13,
+      "name": "Isorropodon perplexum",
+      "caption_check": "Syntype NHMW 13010a",
+      "account_check": "NHMW 13010: 11 syntypes",
+      "label_reading": "82, 2420 m",
+      "result": "agreement"
+    },
+    {
+      "figure": 14,
+      "name": "Lyonsia aegeensis",
+      "caption_check": "Syntype NHMW 13004",
+      "account_check": "NHMW 13004: 1 syntype (a complete specimen), station 199",
+      "label_reading": "199, 27 July 1893, 23°50′E 36°9′N, 875 m.",
+      "result": "English compass direction conflicts with original station and coordinates. Scale of figured shell conflicts with original measurement."
+    },
+    {
+      "figure": 15,
+      "name": "Pecchiolia berenicensis",
+      "caption_check": "Holotype NHMW 13007",
+      "account_check": "NHMW 13007: holotype",
+      "label_reading": "37, 700 m",
+      "result": "agreement; English north omits the more precise northwest in Table 2 German."
+    }
+  ],
+  "image_measurements": [
+    {
+      "panel": "fig14-C",
+      "measure": "width",
+      "bar_seed_xy": [
+        390,
+        244
+      ],
+      "bar_mm": 2,
+      "comparison_mm": 17
+    },
+    {
+      "panel": "fig14-C",
+      "measure": "height",
+      "bar_seed_xy": [
+        390,
+        244
+      ],
+      "bar_mm": 2,
+      "comparison_mm": 10
+    },
+    {
+      "panel": "fig14-E",
+      "measure": "width",
+      "bar_seed_xy": [
+        390,
+        244
+      ],
+      "bar_mm": 2,
+      "comparison_mm": 17,
+      "shared_bar_panel": "fig14-C"
+    },
+    {
+      "panel": "fig14-E",
+      "measure": "height",
+      "bar_seed_xy": [
+        390,
+        244
+      ],
+      "bar_mm": 2,
+      "comparison_mm": 10,
+      "shared_bar_panel": "fig14-C"
+    },
+    {
+      "panel": "fig8-L",
+      "measure": "height",
+      "bar_seed_xy": [
+        150,
+        360
+      ],
+      "bar_mm": 1
+    },
+    {
+      "panel": "fig8-Q",
+      "measure": "height",
+      "bar_seed_xy": [
+        141,
+        351
+      ],
+      "bar_mm": 1
+    },
+    {
+      "panel": "fig5-B",
+      "measure": "height",
+      "bar_seed_xy": [
+        114,
+        385
+      ],
+      "bar_mm": 5,
+      "comparison_mm": 45.23
+    },
+    {
+      "panel": "fig7-B",
+      "measure": "height",
+      "bar_seed_xy": [
+        194,
+        295
+      ],
+      "bar_mm": 1,
+      "comparison_mm": 3.39
+    },
+    {
+      "panel": "fig11-B",
+      "measure": "width",
+      "bar_seed_xy": [
+        335,
+        302
+      ],
+      "bar_mm": 1,
+      "comparison_mm": 10.4
+    },
+    {
+      "panel": "fig12-B",
+      "measure": "height",
+      "bar_seed_xy": [
+        246,
+        225
+      ],
+      "bar_mm": 1,
+      "comparison_mm": 7.09
+    }
+  ],
+  "findings": [
+    {
+      "status": "confirmed textual locality correction",
+      "taxon": "Lyonsia aegeensis",
+      "claim": "The English text at Table 2, in the species account and in the Fig. 14 caption should place station 199 southeast of Kythira. Sturany gives the German southeast, the 1893 date and coordinates. The photographed label independently preserves the station, date and coordinate evidence. Getty TGN identifies Cerigo as the same island. It is the one complete syntype, originally reported alive. The correct station number, position and recorded depth in the modern catalogue are unaffected. Prior work here already established the depth and the condition of this lot."
+    },
+    {
+      "status": "seeded candidate, historical drawing resolved and inventory unresolved",
+      "taxon": "Raphitoma nuperrima var. pseudacanthodes",
+      "claim": "Figure 8K reproduces plate I fig. 6. Sturany explicitly assigns his illustrated 11.0 mm individual to station 1 west of Corfu. Figure 8V labels a separate 597 m station 213 lot in the Dodecanese. The caption groups both with two putative 13014a and b individuals. The material account records a singleton in 13014 at station 1 and nine in 13015 at station 213. Scale-derived modern heights also distinguish both photographed individuals from the original 11.0 mm individual. The label crop shows no accession. The catalogue register, vial or new measurement is needed to assign modern inventory numbers."
+    },
+    {
+      "status": "unseeded exploratory image discrepancy",
+      "taxon": "Lyonsia aegeensis",
+      "claim": "Fig. 14C and E yield about 12.9 mm long from the 2 mm bar shared by these panels. Sturany measured the sole complete station-199 individual at 17 mm long, 10 mm high. The 11.5 mm loose right valve at station 237 is architecturally insufficient to explain matching left and right views. A repeat physical measurement or accessioned image with verified calibration is needed to distinguish object mismatch, historic measurement difference, or scale error. No estimate from a printed panel is a new physical measurement."
+    },
+    {
+      "status": "figure reference correction only",
+      "taxon": "Pseudomurex ruderatus",
+      "claim": "Figure 4 caption calls A and I reproductions of 1896 drawings. Panel F reproduces original plate II fig. 43. Panel I is the side-view photograph of 28222b, as identified later in the same caption. This changes figure provenance, with no station correction."
+    }
+  ],
+  "scale_method": "Raster widths/heights of exterior shell silhouettes and white bars, measured on the same panel. The scale for Fig. 14E is the single scale the caption assigns jointly to C and E. Outer axes projected on the page can differ from caliper measurements. Use three grayscale thresholds (26,38,55), median smoothing, and two pixel variation in each measured extent for a sensitivity envelope. This tests pixel placement, not correctness of the printed scale. No population-wide rate inferred; scale checks are exploratory and controls are selected.",
+  "priority": "Targeted article-title/erratum, species, inventory and place-name searches found the 2018 catalogue and its duplicates. Crossref shows no update relation in the saved response. OpenAlex lists nine citing works with titles in the archive. These checks cannot establish literature-wide priority. Museum DIVINA searches for 13014, 13015, pseudacanthodes and Lyonsia returned zero results. Its positive search control Helix returned a collection record. Incomplete digitisation limits inference.",
+  "next_tests": [
+    "Remeasure the complete station-199 lot with the accession card and an in-frame metric scale. Compare the original plate and independent photo of each valve.",
+    "Read the NHMW accession register for 13014 and 13015 including item counts, station/date and largest shell, and distinguish historic fig. 6 from photo panels L and Q."
+  ]
+}

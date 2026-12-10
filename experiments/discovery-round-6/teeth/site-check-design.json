@@ -1,0 +1,6 @@
+{
+ "status":"Exploratory, after reading the treatment accounts. Neither tests nor size-bin cutoffs are prospectively independent of this PDF.",
+ "question":"Does the reported False Bay vs Pile Point difference in how often Lacuna vincta changed teeth persist among snails starting with the same tooth form?",
+ "primary_comparison":"Reconstruct trajectories for both sites from every treatment, checking text against plots. Diets whose recorded transitions are all toward pointed teeth also form a descriptive subset. Retain the alginate-plus-diatoms arm separately, since it contains reversals. Show any source inconsistencies rather than silently reconciling them.",
+ "endpoint":"A snail changed if at least one change occurred along its ribbon. Independently report its initial and final tooth states, so a return to the original form is not erased. Avoid attributing site differences to heredity or diet causation from the observational source-site comparison."
+}

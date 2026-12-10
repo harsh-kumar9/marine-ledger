@@ -1,0 +1,6 @@
+{
+ "question":"Can documented physical contact in the Pola or BT04 primary accounts support a specific marine host–epibiont or host–parasite association that was overlooked in subsequent species accounts?",
+ "selection":"Begin with Sturany's Anomia accounts, including the pooled echinoderm-spine reference and the individually assigned gastropod substrate, and the explicitly host-associated gastropods and limpets in the Gofas et al. BT04 paper. Record candidate, historical and current species names, time and place, nature of the contact, and whether a living host was observed. A shared trawl without direct contact does not identify a host.",
+ "replication":"Seek an independently collected individual or a named source study that reports physical association for the same species pair. Maintain a distinction between named shell substrate, inferred animal host and experimentally demonstrated parasitism. Search species revisions/primary ecological studies and historical synonyms for priority. If primary accounts explicitly reported the association, only a new cross-source interpretation could have priority.",
+ "negative_controls":["For the same cut, a named mollusc shell with no host condition identified is an attachment substrate only.","A mixed haul carrying an echinoderm and a free-collected eulimid is not a confirmed host link."]
+}

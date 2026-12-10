@@ -1,0 +1,146 @@
+{
+  "retrieved_utc": "2026-11-26",
+  "catalogues": {
+    "match.json.gz": {
+      "url": "https://api.gbif.org/v1/species/match?name=Cephalodiscus",
+      "raw_sha256": "9c5f9c0017b7e8b47ed4a644bd56f233501bb9576646e8d4ca467d02607eed12"
+    },
+    "match-explicit.json.gz": {
+      "url": "https://api.gbif.org/v1/species/match?name=Cephalodiscus&rank=GENUS&kingdom=Animalia&phylum=Hemichordata&verbose=true",
+      "raw_sha256": "3ce8ca5a60cb04b7d7ca41a8aa0f342ac10909bf42a4fb7cabc0ea5b6d3f0748"
+    },
+    "aphia.json.gz": {
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Cephalodiscus?like=false&marine_only=true",
+      "raw_sha256": "70c7b3308aee1b5de89ae11aa41b9e5d7836682048f9b9778a001b299f0fa1c4"
+    },
+    "ptero-aphia.json.gz": {
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pterobranchia?like=false&marine_only=true",
+      "raw_sha256": "79bd6bd9e4e866eba564cccd91f2111cc00dec165cbf1d2dcd6cdb024694fc47"
+    },
+    "ptero-key.json.gz": {
+      "url": "https://api.gbif.org/v1/species/match?name=Pterobranchia",
+      "raw_sha256": "4d95d899d666951eec270b8f655920140f7a4b24dd5c49d445da2fd29b823a95"
+    },
+    "ceph-names.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2254434&country=BR&limit=300",
+      "raw_sha256": "1c786e7f174d5a471e69a728ed0e52b1188cc53ef85122f536d9747c0c68be21"
+    },
+    "ceph-sw.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2254434&decimalLatitude=-40,-20&decimalLongitude=-58,-35&limit=300",
+      "raw_sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+    },
+    "ptero-br.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=278&country=BR&limit=300",
+      "raw_sha256": "1c786e7f174d5a471e69a728ed0e52b1188cc53ef85122f536d9747c0c68be21"
+    },
+    "ptero-sw.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=278&decimalLatitude=-40,-20&decimalLongitude=-58,-35&limit=300",
+      "raw_sha256": "4e9d62cf33ab00efd0cb70a57c563932ddfa78107f2feb9e02125fb2c6eae0a2"
+    },
+    "qm1.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/1066751729/verbatim",
+      "raw_sha256": "1c3e7502aeb845bd3def5417355a9883a405e53a1ba889e7ccbc4465af52d1ad"
+    },
+    "qm2.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/1066751685/verbatim",
+      "raw_sha256": "524e04c5b7dda7bfdd176a556807814812d2ad7355f816163c3c5a3ab235f4f1"
+    },
+    "dated.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1931-03-14&decimalLatitude=-59,-50&decimalLongitude=-66,-50&limit=300",
+      "raw_sha256": "088cbae3d4e0f320bc0348f94ed94c692ee2c06c43e0a8f73aac82bb375721a6"
+    },
+    "ceph-obisglob.json.gz": {
+      "url": "https://api.obis.org/v3/occurrence?taxonid=264904&size=1000",
+      "raw_sha256": "77773c3a300ee3545ac3f15b11aec28d88c3109953429c704f7f5aece172777a"
+    },
+    "event7.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1996-08-30&decimalLatitude=-33.85,-33.53&decimalLongitude=-51.22,-50.90&limit=300",
+      "raw_sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+    },
+    "event114.json.gz": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1997-04-22&decimalLatitude=-32.34,-32.02&decimalLongitude=-50.28,-49.95&limit=300",
+      "raw_sha256": "895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a"
+    }
+  },
+  "publication_pages": {
+    "trawl-pages.pdf": {
+      "url": "https://demersais.furg.br/images/producao/2008_haimovici_prospeccao_especies_demersais_arrasto_de_fundo_revizee.pdf",
+      "source_pdf_pages_one_based": [
+        28,
+        38,
+        39
+      ],
+      "original_sha256": "0399822e67479bef9fd59047313a7f2dd6b80d838472758b3b388a1c1c6783b2",
+      "extract_sha256": "7f200297155b166bdc3a3f21d84fd5b7600e0e210194187c67b1e91668f9f01e"
+    },
+    "discovery-pages.pdf": {
+      "url": "https://archive.org/details/discoveryreports04inst/page/n157/mode/2up",
+      "source_pdf_pages_one_based": [
+        158,
+        159
+      ],
+      "original_sha256": "cb59f9d8373bfde31b6cef6a279adb384dcd6d294a1981c87ee1f0c933c9da9b",
+      "extract_sha256": "e04cf080410e7739c51666b38ae066a6f3ddafe8637cbb39fb643c54490b35df"
+    },
+    "prior-pages.pdf": {
+      "url": "https://www.ib.unicamp.br/museu_zoologia/system/files/2022-01/35.1%20Hemichordata.pdf",
+      "source_pdf_pages_one_based": [
+        2
+      ],
+      "original_sha256": "89f7d0f680d70caa80d960ca769f7b76270a52c1188a4bfe012e849edcf072d0",
+      "extract_sha256": "71c64cc5070e34b5674ed22075267a1e580704ed8b944296d68f16f4af6f916d"
+    },
+    "checklist-pages.pdf": {
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/300276.pdf",
+      "source_pdf_pages_one_based": [
+        10
+      ],
+      "original_sha256": "e11cf4f93844569c2b8d23dfc1a75ee08aa164fe8784e95c412a121a82953cbd",
+      "extract_sha256": "0a3332e7fbe4e00d2f38423c8999a8de442fee9b4a43b4a246e5118499acb6a4"
+    },
+    "john-pages.pdf": {
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/273296.pdf",
+      "source_pdf_pages_one_based": [
+        4,
+        14
+      ],
+      "original_sha256": "6a4f41fb05033e84fabd1bee261c0b3b7c910a97ecd783a85d4ba1beb23d0f97",
+      "extract_sha256": "4ebe4985a063767038be5768104de4dfb9b4f008a4e723b49c63b633ab8a79a6"
+    },
+    "gulf-pages.pdf": {
+      "url": "https://espis.boem.gov/Final%20Reports/3210.pdf",
+      "source_pdf_pages_one_based": [
+        2,
+        177,
+        178,
+        182,
+        183
+      ],
+      "original_sha256": "d7923a9c15be901249bf68678b46375ea769bae8c6c6707765289ae76b6e60d3",
+      "extract_sha256": "c38e78787a90b89425c0a369f829078469a967fbbbe0be3e1dfe099e09a48779"
+    },
+    "gulf-final-pages.pdf": {
+      "url": "https://espis.boem.gov/final%20reports/3136.pdf",
+      "source_pdf_pages_one_based": [
+        256,
+        257,
+        260,
+        269,
+        271,
+        272,
+        274,
+        275,
+        276,
+        294
+      ],
+      "original_sha256": "38fafe37d4cebda075d16cd764762ec682144eb3dd060301a8665e19595b009b",
+      "extract_sha256": "ca7df7651b39d5ce7c8a18eefdc1773bcd929322b1556e59286c5242b58f7139"
+    }
+  },
+  "additional_downloads": {
+    "m3-coral-survey.csv.gz": {
+      "url": "https://www.ncei.noaa.gov/erddap/tabledap/deep_sea_corals.csv?ScientificName,VerbatimScientificName,Station,EventID,SampleID,AssociatedTaxa,OccurrenceComments,DepthInMeters,IndividualCount,ImageURL&DatasetID=%22USGS_TM-98-08%22",
+      "raw_sha256": "0d00a53600943d47b8f7707872a1449cc731948c383631e895ce60e0e358311a"
+    }
+  }
+}

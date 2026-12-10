@@ -1,0 +1,4 @@
+{
+  "trigger":"The target species export includes Harvard's CNID-5432-c, the published name-bearing type of a different species in the revision. This record is the discovery case.",
+  "test":"For every remaining Harvard-preserved lot in the exact target-name GBIF export, compare published type designations, current provider labels, dated name histories and expedition station lists to the 1979 and 2000 revisions. An explicit holotype of a currently valid, distinct species in a later revision overrides historical syntype membership for the occurrence identification. Report unresolved material separately. Check sibling records under the correct species to distinguish taxonomic misapplication from duplicate citation or outdated annotations."
+}

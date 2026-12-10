@@ -1,0 +1,1796 @@
+{
+  "listed_events": 91,
+  "pair_count": 21,
+  "total_sites_with_matched_pair": 15,
+  "results": {
+    "kelliella": {
+      "printed_occurrences": 77,
+      "line_sum": 562,
+      "matched_events": 72,
+      "unmapped": {
+        "94A1": 1,
+        "94A2": 1,
+        "94A5": 12,
+        "94A6": 1,
+        "97H13": 1
+      },
+      "all_pairs": {
+        "retained_pairs": 20,
+        "blocks": {
+          "A/95/96": 4,
+          "H/94/95": 2,
+          "H/97/98": 3,
+          "H/98/99": 9,
+          "H/95/96": 2
+        },
+        "r": 0.012006148722622142
+      },
+      "first_pair": {
+        "retained_pairs": 9,
+        "blocks": {
+          "A/95/96": 4,
+          "H/98/99": 5
+        },
+        "r": 0.2558408596267325,
+        "exact_arrangements": 2880,
+        "two_sided_p": 0.6125
+      },
+      "omit_area": {
+        "A": -0.03830654388414369,
+        "H": 0.816496580927726
+      },
+      "omit_year_pair_start": {
+        "94": 0.004034357652299392,
+        "95": -0.047221174319818746,
+        "96": 0.012006148722622142,
+        "97": 0.01235415527768502,
+        "98": 0.6172133998483676
+      },
+      "omit_95_Atlit": -0.03830654388414369
+    },
+    "cardiomya": {
+      "printed_occurrences": 76,
+      "line_sum": 437,
+      "matched_events": 71,
+      "unmapped": {
+        "94A1": 3,
+        "94A4": 6,
+        "94A5": 3,
+        "94A6": 5,
+        "97H13": 3
+      },
+      "all_pairs": {
+        "retained_pairs": 20,
+        "blocks": {
+          "A/95/96": 4,
+          "H/94/95": 2,
+          "H/97/98": 3,
+          "H/98/99": 9,
+          "H/95/96": 2
+        },
+        "r": 0.0722480464772593
+      },
+      "first_pair": {
+        "retained_pairs": 9,
+        "blocks": {
+          "A/95/96": 4,
+          "H/98/99": 5
+        },
+        "r": -0.034482758620689655,
+        "exact_arrangements": 2880,
+        "two_sided_p": 0.9611111111111111
+      },
+      "omit_area": {
+        "A": 0.06967447176975614,
+        "H": 0.10540925533894598
+      },
+      "omit_year_pair_start": {
+        "94": 0.06513840273182457,
+        "95": 0.06198558796005809,
+        "96": 0.0722480464772593,
+        "97": 0.09766817311218655,
+        "98": 0.0
+      },
+      "omit_95_Atlit": 0.06967447176975614
+    }
+  },
+  "events": [
+    {
+      "code": "97HF2",
+      "year": 1997,
+      "month": "September",
+      "depth": 1374,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "33"
+      ],
+      "nominal": "HF2"
+    },
+    {
+      "code": "94H3",
+      "year": 1994,
+      "month": "December",
+      "depth": 1336,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "14"
+      ],
+      "nominal": "H3"
+    },
+    {
+      "code": "97HF3",
+      "year": 1997,
+      "month": "September",
+      "depth": 1349,
+      "dms": [
+        "32",
+        "57",
+        "34",
+        "34"
+      ],
+      "nominal": "HF3"
+    },
+    {
+      "code": "94H4",
+      "year": 1994,
+      "month": "December",
+      "depth": 1290,
+      "dms": [
+        "32",
+        "28",
+        "34",
+        "16"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "97HF4",
+      "year": 1997,
+      "month": "September",
+      "depth": 1389,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "33"
+      ],
+      "nominal": "HF4"
+    },
+    {
+      "code": "94H5",
+      "year": 1994,
+      "month": "December",
+      "depth": 1374,
+      "dms": [
+        "32",
+        "32",
+        "34",
+        "07"
+      ],
+      "nominal": "H5"
+    },
+    {
+      "code": "97HF6",
+      "year": 1997,
+      "month": "September",
+      "depth": 1434,
+      "dms": [
+        "32",
+        "00",
+        "34",
+        "30"
+      ],
+      "nominal": "HF6"
+    },
+    {
+      "code": "94H6",
+      "year": 1994,
+      "month": "December",
+      "depth": 1456,
+      "dms": [
+        "32",
+        "36",
+        "34",
+        "02"
+      ],
+      "nominal": "H6"
+    },
+    {
+      "code": "97HF7",
+      "year": 1997,
+      "month": "September",
+      "depth": 1227,
+      "dms": [
+        "32",
+        "57",
+        "34",
+        "40"
+      ],
+      "nominal": "HF7"
+    },
+    {
+      "code": "94H7",
+      "year": 1994,
+      "month": "December",
+      "depth": 1482,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "04"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "97HF8",
+      "year": 1997,
+      "month": "September",
+      "depth": 1313,
+      "dms": [
+        "32",
+        "86",
+        "34",
+        "36"
+      ],
+      "nominal": "HF8"
+    },
+    {
+      "code": "94H15",
+      "year": 1994,
+      "month": "December",
+      "depth": 1439,
+      "dms": [
+        "32",
+        "42",
+        "34",
+        "11"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "97HF9",
+      "year": 1997,
+      "month": "September",
+      "depth": 1439,
+      "dms": [
+        "32",
+        "1",
+        "34",
+        "28"
+      ],
+      "nominal": "HF9"
+    },
+    {
+      "code": "94H16",
+      "year": 1994,
+      "month": "December",
+      "depth": 1403,
+      "dms": [
+        "32",
+        "39",
+        "34",
+        "16"
+      ],
+      "nominal": "H16"
+    },
+    {
+      "code": "97H7",
+      "year": 1997,
+      "month": "September",
+      "depth": 1493,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "3"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "94H19",
+      "year": 1994,
+      "month": "December",
+      "depth": 1390,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "06"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "97H1",
+      "year": 1997,
+      "month": "September",
+      "depth": 1467,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "10"
+      ],
+      "nominal": "H1"
+    },
+    {
+      "code": "95A1",
+      "year": 1995,
+      "month": "January",
+      "depth": 1437,
+      "dms": [
+        "32",
+        "47",
+        "34",
+        "20"
+      ],
+      "nominal": "A1"
+    },
+    {
+      "code": "97H14",
+      "year": 1997,
+      "month": "September",
+      "depth": 1415,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "13"
+      ],
+      "nominal": "H14"
+    },
+    {
+      "code": "95A2",
+      "year": 1995,
+      "month": "January",
+      "depth": 1454,
+      "dms": [
+        "32",
+        "51",
+        "34",
+        "20"
+      ],
+      "nominal": "A2"
+    },
+    {
+      "code": "97H19",
+      "year": 1997,
+      "month": "September",
+      "depth": 1421,
+      "dms": [
+        "32",
+        "33",
+        "34",
+        "4"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "95A3",
+      "year": 1995,
+      "month": "January",
+      "depth": 1487,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "18"
+      ],
+      "nominal": "A3"
+    },
+    {
+      "code": "97H21",
+      "year": 1997,
+      "month": "September",
+      "depth": 1272,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "17"
+      ],
+      "nominal": "H21"
+    },
+    {
+      "code": "95A4",
+      "year": 1995,
+      "month": "January",
+      "depth": 1503,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "17"
+      ],
+      "nominal": "A4"
+    },
+    {
+      "code": "97H51",
+      "year": 1997,
+      "month": "September",
+      "depth": 1362,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "4"
+      ],
+      "nominal": "H51"
+    },
+    {
+      "code": "95A5",
+      "year": 1995,
+      "month": "January",
+      "depth": 1533,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "14"
+      ],
+      "nominal": "A5"
+    },
+    {
+      "code": "97H52",
+      "year": 1997,
+      "month": "September",
+      "depth": 1269,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "19"
+      ],
+      "nominal": "H52"
+    },
+    {
+      "code": "95A6",
+      "year": 1995,
+      "month": "January",
+      "depth": 1558,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "10"
+      ],
+      "nominal": "A6"
+    },
+    {
+      "code": "98H4",
+      "year": 1998,
+      "month": "November",
+      "depth": 1296,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "15"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "95A7",
+      "year": 1995,
+      "month": "January",
+      "depth": 1012,
+      "dms": [
+        "32",
+        "45",
+        "34",
+        "36"
+      ],
+      "nominal": "A7"
+    },
+    {
+      "code": "98H7",
+      "year": 1998,
+      "month": "November",
+      "depth": 1500,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "2"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "95HF1",
+      "year": 1995,
+      "month": "September",
+      "depth": 1362,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "34"
+      ],
+      "nominal": "HF1"
+    },
+    {
+      "code": "98H15",
+      "year": 1998,
+      "month": "November",
+      "depth": 1243,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "13"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "95HF2",
+      "year": 1995,
+      "month": "November",
+      "depth": 1337,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "35"
+      ],
+      "nominal": "HF2"
+    },
+    {
+      "code": "98H19",
+      "year": 1998,
+      "month": "November",
+      "depth": 1462,
+      "dms": [
+        "32",
+        "33",
+        "34",
+        "3"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "95HF3",
+      "year": 1995,
+      "month": "September",
+      "depth": 1311,
+      "dms": [
+        "32",
+        "57",
+        "34",
+        "37"
+      ],
+      "nominal": "HF3"
+    },
+    {
+      "code": "98H20",
+      "year": 1998,
+      "month": "November",
+      "depth": 1344,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "3"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "95HF4",
+      "year": 1995,
+      "month": "September",
+      "depth": 1384,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "33"
+      ],
+      "nominal": "HF4"
+    },
+    {
+      "code": "98H21",
+      "year": 1998,
+      "month": "November",
+      "depth": 1276,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "15"
+      ],
+      "nominal": "H21"
+    },
+    {
+      "code": "95HF5",
+      "year": 1995,
+      "month": "November",
+      "depth": 1456,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "28"
+      ],
+      "nominal": "HF5"
+    },
+    {
+      "code": "98H22",
+      "year": 1998,
+      "month": "November",
+      "depth": 1450,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "2"
+      ],
+      "nominal": "H22"
+    },
+    {
+      "code": "95HF6",
+      "year": 1995,
+      "month": "September",
+      "depth": 1433,
+      "dms": [
+        "32",
+        "59",
+        "34",
+        "30"
+      ],
+      "nominal": "HF6"
+    },
+    {
+      "code": "98H23",
+      "year": 1998,
+      "month": "November",
+      "depth": 1389,
+      "dms": [
+        "32",
+        "28",
+        "34",
+        "2"
+      ],
+      "nominal": "H23"
+    },
+    {
+      "code": "95HF7",
+      "year": 1995,
+      "month": "September",
+      "depth": 1175,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "41"
+      ],
+      "nominal": "HF7"
+    },
+    {
+      "code": "98H24",
+      "year": 1998,
+      "month": "November",
+      "depth": 1391,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "3"
+      ],
+      "nominal": "H24"
+    },
+    {
+      "code": "95HF8",
+      "year": 1995,
+      "month": "November",
+      "depth": 1345,
+      "dms": [
+        "33",
+        "00",
+        "34",
+        "35"
+      ],
+      "nominal": "HF8"
+    },
+    {
+      "code": "98H25",
+      "year": 1998,
+      "month": "November",
+      "depth": 1351,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "6"
+      ],
+      "nominal": "H25"
+    },
+    {
+      "code": "95HF9",
+      "year": 1995,
+      "month": "November",
+      "depth": 1471,
+      "dms": [
+        "33",
+        "01",
+        "34",
+        "28"
+      ],
+      "nominal": "HF9"
+    },
+    {
+      "code": "98H26",
+      "year": 1998,
+      "month": "November",
+      "depth": 1277,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "16"
+      ],
+      "nominal": "H26"
+    },
+    {
+      "code": "95HA",
+      "year": 1995,
+      "month": "November",
+      "depth": 1350,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "11"
+      ],
+      "nominal": "HA"
+    },
+    {
+      "code": "98H27",
+      "year": 1998,
+      "month": "November",
+      "depth": 1251,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "19"
+      ],
+      "nominal": "H27"
+    },
+    {
+      "code": "95H4",
+      "year": 1995,
+      "month": "November",
+      "depth": 1300,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "15"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "98H28",
+      "year": 1998,
+      "month": "November",
+      "depth": 1319,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "5"
+      ],
+      "nominal": "H28"
+    },
+    {
+      "code": "95H7",
+      "year": 1995,
+      "month": "November",
+      "depth": 1480,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "11"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "99A1",
+      "year": 1999,
+      "month": "November",
+      "depth": 1413,
+      "dms": [
+        "32",
+        "47",
+        "34",
+        "21"
+      ],
+      "nominal": "A1"
+    },
+    {
+      "code": "95H13",
+      "year": 1995,
+      "month": "November",
+      "depth": 1485,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "11"
+      ],
+      "nominal": "H13"
+    },
+    {
+      "code": "99A3",
+      "year": 1999,
+      "month": "November",
+      "depth": 1484,
+      "dms": [
+        "32",
+        "51",
+        "34",
+        "17"
+      ],
+      "nominal": "A3"
+    },
+    {
+      "code": "95H14",
+      "year": 1995,
+      "month": "November",
+      "depth": 1400,
+      "dms": [
+        "32",
+        "38",
+        "34",
+        "15"
+      ],
+      "nominal": "H14"
+    },
+    {
+      "code": "99A4",
+      "year": 1999,
+      "month": "November",
+      "depth": 1486,
+      "dms": [
+        "32",
+        "51",
+        "34",
+        "16"
+      ],
+      "nominal": "A4"
+    },
+    {
+      "code": "95H15",
+      "year": 1995,
+      "month": "November",
+      "depth": 1450,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "14"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "99A5",
+      "year": 1999,
+      "month": "November",
+      "depth": 1509,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "15"
+      ],
+      "nominal": "A5"
+    },
+    {
+      "code": "95H19",
+      "year": 1995,
+      "month": "November",
+      "depth": 1400,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "7"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "99A6",
+      "year": 1999,
+      "month": "November",
+      "depth": 1522,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "13"
+      ],
+      "nominal": "A6"
+    },
+    {
+      "code": "95H20",
+      "year": 1995,
+      "month": "November",
+      "depth": 1279,
+      "dms": [
+        "32",
+        "32",
+        "34",
+        "18"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "99A7",
+      "year": 1999,
+      "month": "November",
+      "depth": 1557,
+      "dms": [
+        "32",
+        "53",
+        "34",
+        "10"
+      ],
+      "nominal": "A7"
+    },
+    {
+      "code": "95700",
+      "year": 1995,
+      "month": "November",
+      "depth": 734,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "40"
+      ],
+      "nominal": "700"
+    },
+    {
+      "code": "99H4",
+      "year": 1999,
+      "month": "November",
+      "depth": 1296,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "17"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "96A1",
+      "year": 1996,
+      "month": "September",
+      "depth": 1427,
+      "dms": [
+        "32",
+        "46",
+        "34",
+        "20"
+      ],
+      "nominal": "A1"
+    },
+    {
+      "code": "99H7",
+      "year": 1999,
+      "month": "November",
+      "depth": 1485,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "3"
+      ],
+      "nominal": "H7"
+    },
+    {
+      "code": "96A2",
+      "year": 1996,
+      "month": "September",
+      "depth": 1453,
+      "dms": [
+        "32",
+        "54",
+        "34",
+        "22"
+      ],
+      "nominal": "A2"
+    },
+    {
+      "code": "99H15",
+      "year": 1999,
+      "month": "November",
+      "depth": 1448,
+      "dms": [
+        "32",
+        "41",
+        "34",
+        "13"
+      ],
+      "nominal": "H15"
+    },
+    {
+      "code": "96A3",
+      "year": 1996,
+      "month": "September",
+      "depth": 1471,
+      "dms": [
+        "32",
+        "50",
+        "34",
+        "17"
+      ],
+      "nominal": "A3"
+    },
+    {
+      "code": "99H19",
+      "year": 1999,
+      "month": "November",
+      "depth": 1421,
+      "dms": [
+        "32",
+        "33",
+        "34",
+        "4"
+      ],
+      "nominal": "H19"
+    },
+    {
+      "code": "96A4",
+      "year": 1996,
+      "month": "September",
+      "depth": 1501,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "17"
+      ],
+      "nominal": "A4"
+    },
+    {
+      "code": "99H20",
+      "year": 1999,
+      "month": "November",
+      "depth": 1394,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "5"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "96A5",
+      "year": 1996,
+      "month": "September",
+      "depth": 1518,
+      "dms": [
+        "32",
+        "52",
+        "34",
+        "14"
+      ],
+      "nominal": "A5"
+    },
+    {
+      "code": "99H21",
+      "year": 1999,
+      "month": "November",
+      "depth": 1284,
+      "dms": [
+        "32",
+        "29",
+        "34",
+        "16"
+      ],
+      "nominal": "H21"
+    },
+    {
+      "code": "96A6",
+      "year": 1996,
+      "month": "September",
+      "depth": 1528,
+      "dms": [
+        "32",
+        "54",
+        "34",
+        "15"
+      ],
+      "nominal": "A6"
+    },
+    {
+      "code": "99H23",
+      "year": 1999,
+      "month": "November",
+      "depth": 1412,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "58"
+      ],
+      "nominal": "H23"
+    },
+    {
+      "code": "96HA",
+      "year": 1996,
+      "month": "October",
+      "depth": 1365,
+      "dms": [
+        "32",
+        "31",
+        "34",
+        "12"
+      ],
+      "nominal": "HA"
+    },
+    {
+      "code": "99H24",
+      "year": 1999,
+      "month": "November",
+      "depth": 1398,
+      "dms": [
+        "32",
+        "28",
+        "34",
+        "4"
+      ],
+      "nominal": "H24"
+    },
+    {
+      "code": "96H4",
+      "year": 1996,
+      "month": "October",
+      "depth": 1292,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "17"
+      ],
+      "nominal": "H4"
+    },
+    {
+      "code": "99H25",
+      "year": 1999,
+      "month": "November",
+      "depth": 1344,
+      "dms": [
+        "32",
+        "26",
+        "34",
+        "4"
+      ],
+      "nominal": "H25"
+    },
+    {
+      "code": "96H6",
+      "year": 1996,
+      "month": "October",
+      "depth": 1505,
+      "dms": [
+        "32",
+        "39",
+        "34",
+        "02"
+      ],
+      "nominal": "H6"
+    },
+    {
+      "code": "99H26",
+      "year": 1999,
+      "month": "November",
+      "depth": 1272,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "18"
+      ],
+      "nominal": "H26"
+    },
+    {
+      "code": "96H14",
+      "year": 1996,
+      "month": "October",
+      "depth": 1397,
+      "dms": [
+        "32",
+        "40",
+        "34",
+        "11"
+      ],
+      "nominal": "H14"
+    },
+    {
+      "code": "99H27",
+      "year": 1999,
+      "month": "November",
+      "depth": 1260,
+      "dms": [
+        "32",
+        "27",
+        "34",
+        "18"
+      ],
+      "nominal": "H27"
+    },
+    {
+      "code": "96H20",
+      "year": 1996,
+      "month": "October",
+      "depth": 1374,
+      "dms": [
+        "32",
+        "30",
+        "34",
+        "06"
+      ],
+      "nominal": "H20"
+    },
+    {
+      "code": "99H28",
+      "year": 1999,
+      "month": "November",
+      "depth": 1330,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "5"
+      ],
+      "nominal": "H28"
+    },
+    {
+      "code": "97HF1",
+      "year": 1997,
+      "month": "September",
+      "depth": 1299,
+      "dms": [
+        "32",
+        "58",
+        "34",
+        "37"
+      ],
+      "nominal": "HF1"
+    },
+    {
+      "code": "99H29",
+      "year": 1999,
+      "month": "November",
+      "depth": 1353,
+      "dms": [
+        "32",
+        "25",
+        "34",
+        "2"
+      ],
+      "nominal": "H29"
+    }
+  ],
+  "pairs": [
+    {
+      "area": "A",
+      "site": "A1",
+      "km": 1.853251337225669,
+      "depth_difference": 10,
+      "from": "95A1",
+      "to": "96A1",
+      "kelliella": [
+        1,
+        7
+      ],
+      "cardiomya": [
+        3,
+        3
+      ]
+    },
+    {
+      "area": "A",
+      "site": "A3",
+      "km": 4.02021312191775,
+      "depth_difference": 16,
+      "from": "95A3",
+      "to": "96A3",
+      "kelliella": [
+        0,
+        2
+      ],
+      "cardiomya": [
+        0,
+        2
+      ]
+    },
+    {
+      "area": "A",
+      "site": "A4",
+      "km": 1.853251337225669,
+      "depth_difference": 2,
+      "from": "95A4",
+      "to": "96A4",
+      "kelliella": [
+        0,
+        1
+      ],
+      "cardiomya": [
+        6,
+        4
+      ]
+    },
+    {
+      "area": "A",
+      "site": "A5",
+      "km": 0.0,
+      "depth_difference": 15,
+      "from": "95A5",
+      "to": "96A5",
+      "kelliella": [
+        0,
+        1
+      ],
+      "cardiomya": [
+        0,
+        5
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H14",
+      "km": 3.1202263735041806,
+      "depth_difference": 18,
+      "from": "96H14",
+      "to": "97H14",
+      "kelliella": [
+        3,
+        6
+      ],
+      "cardiomya": [
+        5,
+        1
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H19",
+      "km": 1.5627266047528339,
+      "depth_difference": 10,
+      "from": "94H19",
+      "to": "95H19",
+      "kelliella": [
+        5,
+        11
+      ],
+      "cardiomya": [
+        3,
+        10
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H19",
+      "km": 1.5621467712569514,
+      "depth_difference": 41,
+      "from": "97H19",
+      "to": "98H19",
+      "kelliella": [
+        0,
+        3
+      ],
+      "cardiomya": [
+        3,
+        7
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H19",
+      "km": 1.5621467712569514,
+      "depth_difference": 41,
+      "from": "98H19",
+      "to": "99H19",
+      "kelliella": [
+        3,
+        5
+      ],
+      "cardiomya": [
+        7,
+        17
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H20",
+      "km": 3.125453199954631,
+      "depth_difference": 50,
+      "from": "98H20",
+      "to": "99H20",
+      "kelliella": [
+        6,
+        6
+      ],
+      "cardiomya": [
+        1,
+        22
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H21",
+      "km": 4.8494827811390735,
+      "depth_difference": 4,
+      "from": "97H21",
+      "to": "98H21",
+      "kelliella": [
+        7,
+        6
+      ],
+      "cardiomya": [
+        4,
+        0
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H21",
+      "km": 4.022809016449514,
+      "depth_difference": 8,
+      "from": "98H21",
+      "to": "99H21",
+      "kelliella": [
+        6,
+        8
+      ],
+      "cardiomya": [
+        0,
+        2
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H24",
+      "km": 2.4246481032264593,
+      "depth_difference": 7,
+      "from": "98H24",
+      "to": "99H24",
+      "kelliella": [
+        6,
+        0
+      ],
+      "cardiomya": [
+        2,
+        6
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H25",
+      "km": 3.6363317740470427,
+      "depth_difference": 7,
+      "from": "98H25",
+      "to": "99H25",
+      "kelliella": [
+        8,
+        0
+      ],
+      "cardiomya": [
+        0,
+        6
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H27",
+      "km": 4.022809016449746,
+      "depth_difference": 9,
+      "from": "98H27",
+      "to": "99H27",
+      "kelliella": [
+        6,
+        3
+      ],
+      "cardiomya": [
+        6,
+        8
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H28",
+      "km": 0.0,
+      "depth_difference": 11,
+      "from": "98H28",
+      "to": "99H28",
+      "kelliella": [
+        4,
+        0
+      ],
+      "cardiomya": [
+        3,
+        0
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H4",
+      "km": 2.4246481032264593,
+      "depth_difference": 10,
+      "from": "94H4",
+      "to": "95H4",
+      "kelliella": [
+        3,
+        10
+      ],
+      "cardiomya": [
+        0,
+        6
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H4",
+      "km": 3.634340547417497,
+      "depth_difference": 8,
+      "from": "95H4",
+      "to": "96H4",
+      "kelliella": [
+        10,
+        14
+      ],
+      "cardiomya": [
+        6,
+        9
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H4",
+      "km": 4.848736073530425,
+      "depth_difference": 0,
+      "from": "98H4",
+      "to": "99H4",
+      "kelliella": [
+        5,
+        3
+      ],
+      "cardiomya": [
+        3,
+        8
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H7",
+      "km": 2.4224036965305737,
+      "depth_difference": 7,
+      "from": "97H7",
+      "to": "98H7",
+      "kelliella": [
+        9,
+        3
+      ],
+      "cardiomya": [
+        10,
+        0
+      ]
+    },
+    {
+      "area": "H",
+      "site": "H7",
+      "km": 2.4224036965305737,
+      "depth_difference": 15,
+      "from": "98H7",
+      "to": "99H7",
+      "kelliella": [
+        3,
+        2
+      ],
+      "cardiomya": [
+        0,
+        19
+      ]
+    },
+    {
+      "area": "H",
+      "site": "HA",
+      "km": 2.4242746843651033,
+      "depth_difference": 15,
+      "from": "95HA",
+      "to": "96HA",
+      "kelliella": [
+        8,
+        13
+      ],
+      "cardiomya": [
+        4,
+        1
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "a": "96A1",
+      "b": "99A1",
+      "km": 2.4212780029372385,
+      "depth_difference": 14
+    },
+    {
+      "a": "95A2",
+      "b": "96A2",
+      "km": 6.371907510662357,
+      "depth_difference": 1
+    },
+    {
+      "a": "96A3",
+      "b": "99A3",
+      "km": 1.853251337225669,
+      "depth_difference": 13
+    },
+    {
+      "a": "96A4",
+      "b": "99A4",
+      "km": 2.420338157725409,
+      "depth_difference": 15
+    },
+    {
+      "a": "96A5",
+      "b": "99A5",
+      "km": 1.5566120104314605,
+      "depth_difference": 9
+    },
+    {
+      "a": "95A6",
+      "b": "96A6",
+      "km": 7.998524794343383,
+      "depth_difference": 30
+    },
+    {
+      "a": "96A6",
+      "b": "99A6",
+      "km": 3.622324982745396,
+      "depth_difference": 6
+    },
+    {
+      "a": "95A7",
+      "b": "99A7",
+      "km": 43.123412197486935,
+      "depth_difference": 545
+    },
+    {
+      "a": "95H14",
+      "b": "96H14",
+      "km": 7.259196489113671,
+      "depth_difference": 3
+    },
+    {
+      "a": "94H15",
+      "b": "95H15",
+      "km": 5.969553303742572,
+      "depth_difference": 11
+    },
+    {
+      "a": "95H15",
+      "b": "98H15",
+      "km": 2.42240369653019,
+      "depth_difference": 207
+    },
+    {
+      "a": "98H15",
+      "b": "99H15",
+      "km": 0.0,
+      "depth_difference": 205
+    },
+    {
+      "a": "95H19",
+      "b": "97H19",
+      "km": 5.975703961576134,
+      "depth_difference": 21
+    },
+    {
+      "a": "95H20",
+      "b": "96H20",
+      "km": 19.115504626747903,
+      "depth_difference": 95
+    },
+    {
+      "a": "96H20",
+      "b": "98H20",
+      "km": 5.041591534195482,
+      "depth_difference": 30
+    },
+    {
+      "a": "98H23",
+      "b": "99H23",
+      "km": 87.71311976162877,
+      "depth_difference": 23
+    },
+    {
+      "a": "98H26",
+      "b": "99H26",
+      "km": 6.378743999496139,
+      "depth_difference": 5
+    },
+    {
+      "a": "96H4",
+      "b": "98H4",
+      "km": 3.634340547417497,
+      "depth_difference": 4
+    },
+    {
+      "a": "94H6",
+      "b": "96H6",
+      "km": 5.559754011676299,
+      "depth_difference": 49
+    },
+    {
+      "a": "94H7",
+      "b": "95H7",
+      "km": 11.075919244363993,
+      "depth_difference": 2
+    },
+    {
+      "a": "95H7",
+      "b": "97H7",
+      "km": 12.616594863750404,
+      "depth_difference": 13
+    },
+    {
+      "a": "95HF1",
+      "b": "97HF1",
+      "km": 5.018822743375929,
+      "depth_difference": 63
+    },
+    {
+      "a": "95HF2",
+      "b": "97HF2",
+      "km": 3.109121776338884,
+      "depth_difference": 37
+    },
+    {
+      "a": "95HF3",
+      "b": "97HF3",
+      "km": 4.665442715042561,
+      "depth_difference": 38
+    },
+    {
+      "a": "95HF4",
+      "b": "97HF4",
+      "km": 1.853251337225669,
+      "depth_difference": 5
+    },
+    {
+      "a": "95HF6",
+      "b": "97HF6",
+      "km": 109.34182889630739,
+      "depth_difference": 1
+    },
+    {
+      "a": "95HF7",
+      "b": "97HF7",
+      "km": 5.77303906900574,
+      "depth_difference": 52
+    },
+    {
+      "a": "95HF8",
+      "b": "97HF8",
+      "km": null,
+      "depth_difference": 32
+    },
+    {
+      "a": "95HF9",
+      "b": "97HF9",
+      "km": 111.19508023353235,
+      "depth_difference": 32
+    }
+  ]
+}

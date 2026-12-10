@@ -1,0 +1,17 @@
+{
+ "pages":"Page & Willan 1988, p.226 full formulas and Table 1 p.227. Gittenberger & Gittenberger 2005, Table 2 p.135 and Figure 162 caption p.183. Count means teeth to one side of a transverse row. The number of longitudinal rows in an Australian radula is distinct.",
+ "australian":[
+  {"shell_mm":6.4,"rows":30,"teeth_half_row":30,"middle":"denticulate","assignment_basis":"size class and Fig. 2A"},
+  {"shell_mm":8.6,"rows":39,"teeth_half_row":40,"middle":"unassigned","assignment_basis":"intermediate size class pools morphologies"},
+  {"shell_mm":15.9,"rows":57,"teeth_half_row":62,"middle":"smooth","assignment_basis":"reported phenotype of all >12.3-mm specimens; no individually tied photomicrograph for this one"}
+ ],
+ "references":[
+  {"species":"E. aureum","shell_mm":14.5,"site":"Thailand","teeth_half_row":30,"count_is_lower_bound":false,"middle":"smooth","largest_tooth_position":21,"largest_tooth_mm":0.119,"note":"Table 2 reports 14.5 mm and the Thai figured-shell caption reports 14.9 mm; either lies above 12.3 mm."},
+  {"species":"E. aureum","shell_mm":11.8,"site":"South Sulawesi","teeth_half_row":30,"count_is_lower_bound":false,"middle":"smooth","largest_tooth_position":13,"largest_tooth_mm":0.127},
+  {"species":"E. aureum","shell_mm":12.3,"site":"South Sulawesi","teeth_half_row":34,"count_is_lower_bound":false,"middle":"smooth","largest_tooth_position":22,"largest_tooth_mm":0.143},
+  {"species":"E. sordidum","shell_mm":16.0,"site":"South Sulawesi (table label)","teeth_half_row":59,"count_is_lower_bound":false,"middle":"denticulate","largest_tooth_position":46,"largest_tooth_mm":0.108,"note":"Taxonomic description and Fig. 162 legend call the 16-mm radula the holotype from Sulawesi. The material list gives N Sulawesi as the holotype locality; prefer Sulawesi without a subregion for it."},
+  {"species":"E. sordidum","shell_mm":13.1,"site":"Philippines","teeth_half_row":55,"count_is_lower_bound":true,"middle":"not individually quantified by table","note":"The account describes the other preparations as similar."},
+  {"species":"E. sordidum","shell_mm":12.0,"site":"South Sulawesi","teeth_half_row":50,"count_is_lower_bound":true,"middle":"denticulation reported, exact tooth position unspecified for this individual","note":"Table gives up to nine secondary cusps per tooth."}
+ ],
+ "overlap":"The 2005 table labels the host only as Dendrophylliidae. The two 12-mm animals may have had different species of coral, and the transverse descriptions do not record anterior-to-posterior changes."
+}

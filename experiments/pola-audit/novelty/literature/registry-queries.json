@@ -1,0 +1,315 @@
+[
+  {
+    "file": "western-01.json",
+    "names": [
+      "Neomenia carinata",
+      "Unciherpia hirsuta",
+      "Propilidium exiguum",
+      "Iothia fulva",
+      "Bogia labronica",
+      "Puncturella noachina",
+      "Emarginula fissura",
+      "Fissurisepta granulosa",
+      "Anatoma aspera",
+      "Anatoma tenuisculpta",
+      "Addisonia excentrica",
+      "Lepetella laterocompressa"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Neomenia+carinata&scientificnames%5B%5D=Unciherpia+hirsuta&scientificnames%5B%5D=Propilidium+exiguum&scientificnames%5B%5D=Iothia+fulva&scientificnames%5B%5D=Bogia+labronica&scientificnames%5B%5D=Puncturella+noachina&scientificnames%5B%5D=Emarginula+fissura&scientificnames%5B%5D=Fissurisepta+granulosa&scientificnames%5B%5D=Anatoma+aspera&scientificnames%5B%5D=Anatoma+tenuisculpta&scientificnames%5B%5D=Addisonia+excentrica&scientificnames%5B%5D=Lepetella+laterocompressa&marine_only=true",
+    "sha256": "a4458c2c8d0a9f4839bc32237b1bc8ec4c296094378b5ae0924c87f344d69049"
+  },
+  {
+    "file": "western-02.json",
+    "names": [
+      "Calliostoma granulatum",
+      "Calumbonella suturalis",
+      "Clelandella miliaris",
+      "Danilia tinei",
+      "Adeuomphalus ammoniformis",
+      "Cirsonella romettensis",
+      "Lissotesta gittenbergeri",
+      "Anekes sculpturata",
+      "Turritella communis",
+      "Strobiligera brychia",
+      "Cerithiella metula",
+      "Alvania cimicoides"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Calliostoma+granulatum&scientificnames%5B%5D=Calumbonella+suturalis&scientificnames%5B%5D=Clelandella+miliaris&scientificnames%5B%5D=Danilia+tinei&scientificnames%5B%5D=Adeuomphalus+ammoniformis&scientificnames%5B%5D=Cirsonella+romettensis&scientificnames%5B%5D=Lissotesta+gittenbergeri&scientificnames%5B%5D=Anekes+sculpturata&scientificnames%5B%5D=Turritella+communis&scientificnames%5B%5D=Strobiligera+brychia&scientificnames%5B%5D=Cerithiella+metula&scientificnames%5B%5D=Alvania+cimicoides&marine_only=true",
+    "sha256": "ab8628c9b1130d633dce02a2c0dc1808d5bad00b43bcafcc09a67a038f5ac68b"
+  },
+  {
+    "file": "western-03.json",
+    "names": [
+      "Alvania testae",
+      "Alvania porcupinae",
+      "Alvania zetlandica",
+      "Talassia dagueneti",
+      "Euspira fusca",
+      "Protatlanta souleyeti",
+      "Aclis attenuans",
+      "Aclis gulsonae",
+      "Epitonium algerianum",
+      "Epitonium celesti",
+      "Epitonium linctum",
+      "Epitonium clathratulum"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Alvania+testae&scientificnames%5B%5D=Alvania+porcupinae&scientificnames%5B%5D=Alvania+zetlandica&scientificnames%5B%5D=Talassia+dagueneti&scientificnames%5B%5D=Euspira+fusca&scientificnames%5B%5D=Protatlanta+souleyeti&scientificnames%5B%5D=Aclis+attenuans&scientificnames%5B%5D=Aclis+gulsonae&scientificnames%5B%5D=Epitonium+algerianum&scientificnames%5B%5D=Epitonium+celesti&scientificnames%5B%5D=Epitonium+linctum&scientificnames%5B%5D=Epitonium+clathratulum&marine_only=true",
+    "sha256": "b6067c26bb80c5763835262d4e822d42ca74f31ced75e88f50d61be342a96e54"
+  },
+  {
+    "file": "western-04.json",
+    "names": [
+      "Epitonium hispidulum",
+      "Acirsa subdecussata",
+      "Opaliopsis atlantis",
+      "Eulima fuscozonata",
+      "Eulima bilineata",
+      "Melanella frielei",
+      "Melanella scarifata",
+      "Melanella petitiana",
+      "Curveulima beneitoi",
+      "Curveulima devians",
+      "Trophonopsis barvicensis",
+      "Pagodula echinata"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Epitonium+hispidulum&scientificnames%5B%5D=Acirsa+subdecussata&scientificnames%5B%5D=Opaliopsis+atlantis&scientificnames%5B%5D=Eulima+fuscozonata&scientificnames%5B%5D=Eulima+bilineata&scientificnames%5B%5D=Melanella+frielei&scientificnames%5B%5D=Melanella+scarifata&scientificnames%5B%5D=Melanella+petitiana&scientificnames%5B%5D=Curveulima+beneitoi&scientificnames%5B%5D=Curveulima+devians&scientificnames%5B%5D=Trophonopsis+barvicensis&scientificnames%5B%5D=Pagodula+echinata&marine_only=true",
+    "sha256": "4af6048d07b56a9eebed7215f23c69ea5c86e0d79b03b6ba5796451e1eadc2c8"
+  },
+  {
+    "file": "western-05.json",
+    "names": [
+      "Mitrella profundi",
+      "Amphissa acutecostata",
+      "Pseudobabylonella minima",
+      "Drilliola loprestiana",
+      "Drilliola emendata",
+      "Spirotropis monterosatoi",
+      "Spirotropis modiolus",
+      "Mangelia nuperrima",
+      "Mangelia costata",
+      "Teretia teres",
+      "Raphitoma echinata",
+      "Bela atlantidea"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Mitrella+profundi&scientificnames%5B%5D=Amphissa+acutecostata&scientificnames%5B%5D=Pseudobabylonella+minima&scientificnames%5B%5D=Drilliola+loprestiana&scientificnames%5B%5D=Drilliola+emendata&scientificnames%5B%5D=Spirotropis+monterosatoi&scientificnames%5B%5D=Spirotropis+modiolus&scientificnames%5B%5D=Mangelia+nuperrima&scientificnames%5B%5D=Mangelia+costata&scientificnames%5B%5D=Teretia+teres&scientificnames%5B%5D=Raphitoma+echinata&scientificnames%5B%5D=Bela+atlantidea&marine_only=true",
+    "sha256": "596568af5bd22023959bda2bc72ee5e7b69938f5df8657a9d386448c06ff2a74"
+  },
+  {
+    "file": "western-06.json",
+    "names": [
+      "Pleurotomella gibbera",
+      "Gymnobela abyssorum",
+      "Spirolaxis clenchi",
+      "Spirolaxis lamellifer",
+      "Mathilda coronata",
+      "Graphis pruinosa",
+      "Graphis gracilis",
+      "Turbonilla magnifica",
+      "Turbonilla vaillanti",
+      "Eulimella ventricosa",
+      "Tiberia minuscula",
+      "Chrysallida fenestrata"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Pleurotomella+gibbera&scientificnames%5B%5D=Gymnobela+abyssorum&scientificnames%5B%5D=Spirolaxis+clenchi&scientificnames%5B%5D=Spirolaxis+lamellifer&scientificnames%5B%5D=Mathilda+coronata&scientificnames%5B%5D=Graphis+pruinosa&scientificnames%5B%5D=Graphis+gracilis&scientificnames%5B%5D=Turbonilla+magnifica&scientificnames%5B%5D=Turbonilla+vaillanti&scientificnames%5B%5D=Eulimella+ventricosa&scientificnames%5B%5D=Tiberia+minuscula&scientificnames%5B%5D=Chrysallida+fenestrata&marine_only=true",
+    "sha256": "396c1fb075fb7108e0262b5abb16d662cc3379112eb3476bb263dbc0906e0ad7"
+  },
+  {
+    "file": "western-07.json",
+    "names": [
+      "Chrysallida flexuosa",
+      "Actaeon monterosatoi",
+      "Cylichna cylindracea",
+      "Scaphander lignarius",
+      "Roxania utriculus",
+      "Ringicula ciommeii",
+      "Philine monterosati",
+      "Philine punctata",
+      "Philine scabra",
+      "Limacina retroversa",
+      "Clio pyramidata",
+      "Clio cuspidata"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Chrysallida+flexuosa&scientificnames%5B%5D=Actaeon+monterosatoi&scientificnames%5B%5D=Cylichna+cylindracea&scientificnames%5B%5D=Scaphander+lignarius&scientificnames%5B%5D=Roxania+utriculus&scientificnames%5B%5D=Ringicula+ciommeii&scientificnames%5B%5D=Philine+monterosati&scientificnames%5B%5D=Philine+punctata&scientificnames%5B%5D=Philine+scabra&scientificnames%5B%5D=Limacina+retroversa&scientificnames%5B%5D=Clio+pyramidata&scientificnames%5B%5D=Clio+cuspidata&marine_only=true",
+    "sha256": "c0c73ed3b53137591baae444dcbaa37c1dd39f4d3b12ff1287194169e03b18cc"
+  },
+  {
+    "file": "western-08.json",
+    "names": [
+      "Peracle reticulata",
+      "Cavolinia inflexa",
+      "Nucula tumidula",
+      "Ennucula decipiens",
+      "Ennucula aegeensis",
+      "Ennucula corbuloides",
+      "Yoldiella philippiana",
+      "Yoldiella sp.",
+      "Ledella messanensis",
+      "Microgloma pusilla",
+      "Bathyarca pectunculoides",
+      "Bathyarca philippiana"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Peracle+reticulata&scientificnames%5B%5D=Cavolinia+inflexa&scientificnames%5B%5D=Nucula+tumidula&scientificnames%5B%5D=Ennucula+decipiens&scientificnames%5B%5D=Ennucula+aegeensis&scientificnames%5B%5D=Ennucula+corbuloides&scientificnames%5B%5D=Yoldiella+philippiana&scientificnames%5B%5D=Yoldiella+sp.&scientificnames%5B%5D=Ledella+messanensis&scientificnames%5B%5D=Microgloma+pusilla&scientificnames%5B%5D=Bathyarca+pectunculoides&scientificnames%5B%5D=Bathyarca+philippiana&marine_only=true",
+    "sha256": "e357f5b71aa2034a4016f4badb07cdd4f9bdb01b394ed3339da36bcab066743c"
+  },
+  {
+    "file": "western-09.json",
+    "names": [
+      "Bathyarca frielei",
+      "Asperarca nodulosa",
+      "Limopsis aurita",
+      "Limposis minuta",
+      "Limopsis friedbergi",
+      "Pseudamussium clavatum",
+      "Pseudamussium sulcatum",
+      "Delectopecten vitreus",
+      "Parvamussium fenestratum",
+      "Cyclopecten hoskynsi",
+      "Similipecten similis",
+      "Heteranomia squamula"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Bathyarca+frielei&scientificnames%5B%5D=Asperarca+nodulosa&scientificnames%5B%5D=Limopsis+aurita&scientificnames%5B%5D=Limposis+minuta&scientificnames%5B%5D=Limopsis+friedbergi&scientificnames%5B%5D=Pseudamussium+clavatum&scientificnames%5B%5D=Pseudamussium+sulcatum&scientificnames%5B%5D=Delectopecten+vitreus&scientificnames%5B%5D=Parvamussium+fenestratum&scientificnames%5B%5D=Cyclopecten+hoskynsi&scientificnames%5B%5D=Similipecten+similis&scientificnames%5B%5D=Heteranomia+squamula&marine_only=true",
+    "sha256": "d14a49a67745a1337f90881e37998dceedd3daf56222931f3a5d9208d123d7a8"
+  },
+  {
+    "file": "western-10.json",
+    "names": [
+      "Dacrydium ockelmanni",
+      "Crenella pellucida",
+      "Notolimea crassa",
+      "Limatula gwyni",
+      "Limatula subovata",
+      "Astarte sulcata",
+      "Myrtea spinifera",
+      "Lucinoma borealis",
+      "Thyasira biplicata",
+      "Thyasira granulosa",
+      "Thyasira succisa",
+      "Thyasira subovata"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Dacrydium+ockelmanni&scientificnames%5B%5D=Crenella+pellucida&scientificnames%5B%5D=Notolimea+crassa&scientificnames%5B%5D=Limatula+gwyni&scientificnames%5B%5D=Limatula+subovata&scientificnames%5B%5D=Astarte+sulcata&scientificnames%5B%5D=Myrtea+spinifera&scientificnames%5B%5D=Lucinoma+borealis&scientificnames%5B%5D=Thyasira+biplicata&scientificnames%5B%5D=Thyasira+granulosa&scientificnames%5B%5D=Thyasira+succisa&scientificnames%5B%5D=Thyasira+subovata&marine_only=true",
+    "sha256": "5f49c8127dc7ddc71aefa0c1aa15de20dfd5d880ab8666350a3e5d794dc9fd77"
+  },
+  {
+    "file": "western-11.json",
+    "names": [
+      "Thyasira obsoleta",
+      "Thyasira sp.",
+      "Mendicula ferruginosa",
+      "Axinulus croulinensis",
+      "Axinulus eumyarius",
+      "Solecardia rotunda",
+      "Montacuta substriata",
+      "Kurtiella pellucida",
+      "Kurtiella bidentata",
+      "Epilepton clarkiae",
+      "Tellimya tenella",
+      "Parvicardium minimum"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Thyasira+obsoleta&scientificnames%5B%5D=Thyasira+sp.&scientificnames%5B%5D=Mendicula+ferruginosa&scientificnames%5B%5D=Axinulus+croulinensis&scientificnames%5B%5D=Axinulus+eumyarius&scientificnames%5B%5D=Solecardia+rotunda&scientificnames%5B%5D=Montacuta+substriata&scientificnames%5B%5D=Kurtiella+pellucida&scientificnames%5B%5D=Kurtiella+bidentata&scientificnames%5B%5D=Epilepton+clarkiae&scientificnames%5B%5D=Tellimya+tenella&scientificnames%5B%5D=Parvicardium+minimum&marine_only=true",
+    "sha256": "7251fe1476338ca55b4377ff888f83dfc0f137f80fb0b084c1b93360b75f3ffd"
+  },
+  {
+    "file": "western-12.json",
+    "names": [
+      "Arcopagia balaustina",
+      "Tellina distorta",
+      "Abra longicallus",
+      "Kelliella miliaris",
+      "Pitar mediterranea",
+      "Hiatella arctica",
+      "Saxicavella jeffreysi",
+      "Thracia sp.",
+      "Xylophaga dorsalis",
+      "Panacca sp.",
+      "Lyonsia norwegica",
+      "Verticordia granulata"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Arcopagia+balaustina&scientificnames%5B%5D=Tellina+distorta&scientificnames%5B%5D=Abra+longicallus&scientificnames%5B%5D=Kelliella+miliaris&scientificnames%5B%5D=Pitar+mediterranea&scientificnames%5B%5D=Hiatella+arctica&scientificnames%5B%5D=Saxicavella+jeffreysi&scientificnames%5B%5D=Thracia+sp.&scientificnames%5B%5D=Xylophaga+dorsalis&scientificnames%5B%5D=Panacca+sp.&scientificnames%5B%5D=Lyonsia+norwegica&scientificnames%5B%5D=Verticordia+granulata&marine_only=true",
+    "sha256": "9c5afe16a219ab816aaf10f5f5f35e544a6211a65c067a667b594dd6f38df172"
+  },
+  {
+    "file": "western-13.json",
+    "names": [
+      "Polycordia gemma",
+      "Poromya granulata",
+      "Cuspidaria cuspidata",
+      "Cuspidaria rostrata",
+      "Tropidomya abbreviata",
+      "Cardiomya costellata",
+      "Antalis panorma",
+      "Cadulus jeffreysi",
+      "Pulsellum lofotense"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Polycordia+gemma&scientificnames%5B%5D=Poromya+granulata&scientificnames%5B%5D=Cuspidaria+cuspidata&scientificnames%5B%5D=Cuspidaria+rostrata&scientificnames%5B%5D=Tropidomya+abbreviata&scientificnames%5B%5D=Cardiomya+costellata&scientificnames%5B%5D=Antalis+panorma&scientificnames%5B%5D=Cadulus+jeffreysi&scientificnames%5B%5D=Pulsellum+lofotense&marine_only=true",
+    "sha256": "02b42a02882a1809d46581889f4932e7726598660ebecc8c46525e365db35f21"
+  },
+  {
+    "file": "historical-01.json",
+    "names": [
+      "Nassa limata",
+      "Dentalium agile",
+      "Neaera rostrata",
+      "Pecten hoskynsi",
+      "Arca koreni",
+      "Lyonsia aegeensis",
+      "Nucula aegeensis",
+      "Trophon vaginatus",
+      "Trophon muricatus",
+      "Pleurotoma loprestianum",
+      "Pleurotoma loprestiana",
+      "Defrancia anceps"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Nassa+limata&scientificnames%5B%5D=Dentalium+agile&scientificnames%5B%5D=Neaera+rostrata&scientificnames%5B%5D=Pecten+hoskynsi&scientificnames%5B%5D=Arca+koreni&scientificnames%5B%5D=Lyonsia+aegeensis&scientificnames%5B%5D=Nucula+aegeensis&scientificnames%5B%5D=Trophon+vaginatus&scientificnames%5B%5D=Trophon+muricatus&scientificnames%5B%5D=Pleurotoma+loprestianum&scientificnames%5B%5D=Pleurotoma+loprestiana&scientificnames%5B%5D=Defrancia+anceps&marine_only=true",
+    "sha256": "729639f7f4f96ccfc94e555040c014544eef62db6f58f6e1095a8179ed9e0cf2"
+  },
+  {
+    "file": "historical-02.json",
+    "names": [
+      "Raphitoma nuperrima",
+      "Raphitoma nuperrima pseudacanthodes",
+      "Pleurotoma macra",
+      "Rissoa cimicoides",
+      "Scissurella aspera",
+      "Tectura unicolor",
+      "Actaeon pusillus",
+      "Siphonodentalium quinquangulare",
+      "Neaera abbreviata",
+      "Kelliella miliaris",
+      "Arca scabra",
+      "Arca pectunculoides"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Raphitoma+nuperrima&scientificnames%5B%5D=Raphitoma+nuperrima+pseudacanthodes&scientificnames%5B%5D=Pleurotoma+macra&scientificnames%5B%5D=Rissoa+cimicoides&scientificnames%5B%5D=Scissurella+aspera&scientificnames%5B%5D=Tectura+unicolor&scientificnames%5B%5D=Actaeon+pusillus&scientificnames%5B%5D=Siphonodentalium+quinquangulare&scientificnames%5B%5D=Neaera+abbreviata&scientificnames%5B%5D=Kelliella+miliaris&scientificnames%5B%5D=Arca+scabra&scientificnames%5B%5D=Arca+pectunculoides&marine_only=true",
+    "sha256": "8fd75730338420ea50473161689edbd569eac9c5419b6609cb8922cdcf39c7c1"
+  },
+  {
+    "file": "historical-03.json",
+    "names": [
+      "Pecten abyssorum",
+      "Lima sarsii",
+      "Lima subauriculata",
+      "Aporrhais serreseanus",
+      "Aporrhais serresiana",
+      "Natica fusca",
+      "Nucula sulcata",
+      "Anomia ephippium",
+      "Cyclopecten hoskynsi",
+      "Cuspidaria rostrata",
+      "Antalis agilis",
+      "Allogramma formosa"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Pecten+abyssorum&scientificnames%5B%5D=Lima+sarsii&scientificnames%5B%5D=Lima+subauriculata&scientificnames%5B%5D=Aporrhais+serreseanus&scientificnames%5B%5D=Aporrhais+serresiana&scientificnames%5B%5D=Natica+fusca&scientificnames%5B%5D=Nucula+sulcata&scientificnames%5B%5D=Anomia+ephippium&scientificnames%5B%5D=Cyclopecten+hoskynsi&scientificnames%5B%5D=Cuspidaria+rostrata&scientificnames%5B%5D=Antalis+agilis&scientificnames%5B%5D=Allogramma+formosa&marine_only=true",
+    "sha256": "a7f192d755272b72a4a374e7baa1f3e605936344a2c3e08dba42eab0aa2ce9b6"
+  },
+  {
+    "file": "historical-04.json",
+    "names": [
+      "Bathyarca pectunculoides",
+      "Benthomangelia macra",
+      "Lachesis nuperrima",
+      "Epitonium limatum",
+      "Entalina tetragona"
+    ],
+    "url": "https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?scientificnames%5B%5D=Bathyarca+pectunculoides&scientificnames%5B%5D=Benthomangelia+macra&scientificnames%5B%5D=Lachesis+nuperrima&scientificnames%5B%5D=Epitonium+limatum&scientificnames%5B%5D=Entalina+tetragona&marine_only=true",
+    "sha256": "eb6cd2f5ae6b1db25a0499eca91553b019ae6f0f3d561fac7215deb5506d7193"
+  }
+]

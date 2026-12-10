@@ -1,0 +1,759 @@
+{
+  "heraklion": {
+    "replicates": 118,
+    "occurrences": 1551,
+    "crinoid_occurrences": 0,
+    "bivalve_replicates": 86,
+    "echinoderm_replicates": 30,
+    "focal_occurrence": "Soft_Benth_Her_1124",
+    "focal_replicate": "2024_H5_100B",
+    "focal_individuals": 1,
+    "depth": 100,
+    "date": "2024-08-03",
+    "habitat": "Biocenosis of Mediterranean muddy detritic bottoms"
+  },
+  "gbif_bounding_box": {
+    "counts": [
+      79,
+      77
+    ],
+    "common_datasets": [
+      "1d743188-1e65-4d99-a814-fa3fd51f1490",
+      "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+      "8138eb72-f762-11e1-a439-00145eb45e9a"
+    ]
+  },
+  "western_table_rows": 153,
+  "western_unresolved": [
+    {
+      "name": "Lepetella laterocompressa",
+      "authority": "(de Rayneval and Ponzi, 1854)",
+      "live": 0,
+      "shell": "7",
+      "aphia": null
+    },
+    {
+      "name": "Spirotropis modiolus",
+      "authority": "(de Cristofori and Jan, 1832)",
+      "live": 7,
+      "shell": "11",
+      "aphia": null
+    },
+    {
+      "name": "Raphitoma echinata",
+      "authority": "(Brocchi, 1814)",
+      "live": 1,
+      "shell": "1",
+      "aphia": null
+    },
+    {
+      "name": "Yoldiella sp.",
+      "authority": "",
+      "live": 0,
+      "shell": "3",
+      "aphia": null
+    },
+    {
+      "name": "Limposis minuta",
+      "authority": "(Philippi, 1836)",
+      "live": 0,
+      "shell": "7",
+      "aphia": null
+    },
+    {
+      "name": "Thyasira sp.",
+      "authority": "",
+      "live": 0,
+      "shell": "40",
+      "aphia": null
+    },
+    {
+      "name": "Thracia sp.",
+      "authority": "",
+      "live": 5,
+      "shell": "1",
+      "aphia": null
+    },
+    {
+      "name": "Panacca sp.",
+      "authority": "Dall, 1905",
+      "live": 2,
+      "shell": "1",
+      "aphia": null
+    }
+  ],
+  "western_live_names": 83,
+  "eastern_rows": [
+    {
+      "station": 197,
+      "depth": 608,
+      "listed_star": true,
+      "matches": [
+        {
+          "label": "Dentalium agile",
+          "printed": "*Dentalium (Antalis) agile Sars.",
+          "east_mark": true,
+          "aphia": 196374,
+          "west": null
+        },
+        {
+          "label": "Arca scabra",
+          "printed": "Arca scabra Poli.",
+          "east_mark": false,
+          "aphia": 138791,
+          "west": {
+            "name": "Asperarca nodulosa",
+            "authority": "(Müller, 1776)",
+            "live": 0,
+            "shell": "7",
+            "aphia": 138791
+          }
+        }
+      ]
+    },
+    {
+      "station": 199,
+      "depth": 875,
+      "listed_star": false,
+      "matches": [
+        {
+          "label": "Dentalium agile",
+          "printed": "Dentalium (Antalis) agile Sars.",
+          "east_mark": false,
+          "aphia": 196374,
+          "west": null
+        },
+        {
+          "label": "Lyonsia aegeensis",
+          "printed": "*Lyonsia aegeensis n. sp.",
+          "east_mark": true,
+          "aphia": 140289,
+          "west": null
+        }
+      ]
+    },
+    {
+      "station": 204,
+      "depth": 808,
+      "listed_star": false,
+      "matches": [
+        {
+          "label": "Aporrhais serreseanus",
+          "printed": "*Aporrhais serreseanus Mich.",
+          "east_mark": true,
+          "aphia": 138761,
+          "west": null
+        },
+        {
+          "label": "Arca scabra",
+          "printed": "*Arca scabra Poli.",
+          "east_mark": true,
+          "aphia": 138791,
+          "west": {
+            "name": "Asperarca nodulosa",
+            "authority": "(Müller, 1776)",
+            "live": 0,
+            "shell": "7",
+            "aphia": 138791
+          }
+        }
+      ]
+    },
+    {
+      "station": 208,
+      "depth": 414,
+      "listed_star": true,
+      "matches": [
+        {
+          "label": "Neaera rostrata",
+          "printed": "Neaera rostrata Spglr.",
+          "east_mark": false,
+          "aphia": 139453,
+          "west": {
+            "name": "Cuspidaria rostrata",
+            "authority": "(Spengler, 1793)",
+            "live": 6,
+            "shell": "3",
+            "aphia": 139453
+          }
+        },
+        {
+          "label": "Arca koreni",
+          "printed": "Arca (Bathyarca) koreni Dan.",
+          "east_mark": false,
+          "aphia": 138799,
+          "west": {
+            "name": "Bathyarca pectunculoides",
+            "authority": "(Scacchi, 1835)",
+            "live": 132,
+            "shell": "112",
+            "aphia": 138799
+          }
+        }
+      ]
+    },
+    {
+      "station": 209,
+      "depth": 444,
+      "listed_star": false,
+      "matches": [
+        {
+          "label": "Neaera rostrata",
+          "printed": "Neaera rostrata Spglr.",
+          "east_mark": false,
+          "aphia": 139453,
+          "west": {
+            "name": "Cuspidaria rostrata",
+            "authority": "(Spengler, 1793)",
+            "live": 6,
+            "shell": "3",
+            "aphia": 139453
+          }
+        },
+        {
+          "label": "Nucula aegeensis",
+          "printed": "Nucula aegeensis Forb.",
+          "east_mark": false,
+          "aphia": 140581,
+          "west": {
+            "name": "Ennucula aegeensis",
+            "authority": "(Forbes, 1844)",
+            "live": 2,
+            "shell": "1",
+            "aphia": 140581
+          }
+        },
+        {
+          "label": "Arca koreni",
+          "printed": "Arca (Bathyarca) koreni Dan.",
+          "east_mark": false,
+          "aphia": 138799,
+          "west": {
+            "name": "Bathyarca pectunculoides",
+            "authority": "(Scacchi, 1835)",
+            "live": 132,
+            "shell": "112",
+            "aphia": 138799
+          }
+        },
+        {
+          "label": "Pecten hoskynsi",
+          "printed": "Pecten (Amussium) hoskynsi Forb.",
+          "east_mark": false,
+          "aphia": 140700,
+          "west": {
+            "name": "Cyclopecten hoskynsi",
+            "authority": "(Forbes, 1844)",
+            "live": 0,
+            "shell": "9",
+            "aphia": 140700
+          }
+        }
+      ]
+    },
+    {
+      "station": 210,
+      "depth": 287,
+      "listed_star": true,
+      "matches": [
+        {
+          "label": "Neaera rostrata",
+          "printed": "Neaera rostrata Spglr.",
+          "east_mark": false,
+          "aphia": 139453,
+          "west": {
+            "name": "Cuspidaria rostrata",
+            "authority": "(Spengler, 1793)",
+            "live": 6,
+            "shell": "3",
+            "aphia": 139453
+          }
+        },
+        {
+          "label": "Nucula sulcata",
+          "printed": "Nucula sulcata Bronn.",
+          "east_mark": false,
+          "aphia": 140592,
+          "west": null
+        },
+        {
+          "label": "Anomia ephippium",
+          "printed": "*Anomia ephippium L.",
+          "east_mark": true,
+          "aphia": 138748,
+          "west": null
+        }
+      ]
+    },
+    {
+      "station": 213,
+      "depth": 597,
+      "listed_star": true,
+      "matches": [
+        {
+          "label": "Trophon vaginatus",
+          "printed": "Trophon vaginatus Jan.",
+          "east_mark": false,
+          "aphia": null,
+          "west": null
+        },
+        {
+          "label": "Trophon muricatus",
+          "printed": "» muricatus Mont.",
+          "east_mark": false,
+          "aphia": 152370,
+          "west": null
+        },
+        {
+          "label": "Pleurotoma loprestianum",
+          "printed": "Pleurotoma loprestianum Calc.",
+          "east_mark": false,
+          "aphia": null,
+          "west": null
+        },
+        {
+          "label": "Defrancia anceps",
+          "printed": "Defrancia anceps Eichw.",
+          "east_mark": false,
+          "aphia": null,
+          "west": null
+        },
+        {
+          "label": "Raphitoma nuperrima",
+          "printed": "Raphitoma nuperrima Tib. typ. et n. var. pseudacanthodes.",
+          "east_mark": false,
+          "aphia": null,
+          "west": null
+        },
+        {
+          "label": "Pleurotoma macra",
+          "printed": "Pleurotoma (Mangelia) macra Wats.",
+          "east_mark": false,
+          "aphia": 139224,
+          "west": null
+        },
+        {
+          "label": "Rissoa cimicoides",
+          "printed": "Rissoa cimicoides Forb.",
+          "east_mark": false,
+          "aphia": 141168,
+          "west": {
+            "name": "Alvania cimicoides",
+            "authority": "(Forbes, 1844)",
+            "live": 2,
+            "shell": "18",
+            "aphia": 141168
+          }
+        },
+        {
+          "label": "Scissurella aspera",
+          "printed": "Scissurella aspera Phil.",
+          "east_mark": false,
+          "aphia": 532383,
+          "west": {
+            "name": "Anatoma aspera",
+            "authority": "(Philippi, 1844)",
+            "live": 24,
+            "shell": "17",
+            "aphia": 532383
+          }
+        },
+        {
+          "label": "Tectura unicolor",
+          "printed": "Tectura unicolor Forb.",
+          "east_mark": false,
+          "aphia": 153552,
+          "west": null
+        },
+        {
+          "label": "Actaeon pusillus",
+          "printed": "Actaeon pusillus Forb.",
+          "east_mark": false,
+          "aphia": 138696,
+          "west": null
+        },
+        {
+          "label": "Dentalium agile",
+          "printed": "*Dentalium (Antalis) agile Sars.",
+          "east_mark": true,
+          "aphia": 196374,
+          "west": null
+        },
+        {
+          "label": "Siphonodentalium quinquangulare",
+          "printed": "Siphonodentalium quinquangulare Forb.",
+          "east_mark": false,
+          "aphia": 139691,
+          "west": null
+        },
+        {
+          "label": "Lyonsia aegeensis",
+          "printed": "Lyonsia aegeensis n. sp.",
+          "east_mark": false,
+          "aphia": 140289,
+          "west": null
+        },
+        {
+          "label": "Neaera abbreviata",
+          "printed": "Neaera abbreviata Forb.",
+          "east_mark": false,
+          "aphia": 139470,
+          "west": {
+            "name": "Tropidomya abbreviata",
+            "authority": "(Forbes, 1843)",
+            "live": 1,
+            "shell": "6",
+            "aphia": 139470
+          }
+        },
+        {
+          "label": "Neaera rostrata",
+          "printed": "» rostrata Spglr.",
+          "east_mark": false,
+          "aphia": 139453,
+          "west": {
+            "name": "Cuspidaria rostrata",
+            "authority": "(Spengler, 1793)",
+            "live": 6,
+            "shell": "3",
+            "aphia": 139453
+          }
+        },
+        {
+          "label": "Kelliella miliaris",
+          "printed": "Kelliella miliaris Phil.",
+          "east_mark": false,
+          "aphia": 152396,
+          "west": {
+            "name": "Kelliella miliaris",
+            "authority": "(Philippi, 1844)",
+            "live": 148,
+            "shell": "84",
+            "aphia": 152396
+          }
+        },
+        {
+          "label": "Arca scabra",
+          "printed": "Arca scabra Poli.",
+          "east_mark": false,
+          "aphia": 138791,
+          "west": {
+            "name": "Asperarca nodulosa",
+            "authority": "(Müller, 1776)",
+            "live": 0,
+            "shell": "7",
+            "aphia": 138791
+          }
+        },
+        {
+          "label": "Arca koreni",
+          "printed": "» (Bathyarca) koreni Dan.",
+          "east_mark": false,
+          "aphia": 138799,
+          "west": {
+            "name": "Bathyarca pectunculoides",
+            "authority": "(Scacchi, 1835)",
+            "live": 132,
+            "shell": "112",
+            "aphia": 138799
+          }
+        },
+        {
+          "label": "Arca pectunculoides",
+          "printed": "» » pectunculoides Scacchi.",
+          "east_mark": false,
+          "aphia": 138799,
+          "west": {
+            "name": "Bathyarca pectunculoides",
+            "authority": "(Scacchi, 1835)",
+            "live": 132,
+            "shell": "112",
+            "aphia": 138799
+          }
+        },
+        {
+          "label": "Pecten abyssorum",
+          "printed": "Pecten abyssorum Lovén.",
+          "east_mark": false,
+          "aphia": null,
+          "west": null
+        },
+        {
+          "label": "Pecten hoskynsi",
+          "printed": "» (Amussium) hoskynsi Forb.",
+          "east_mark": false,
+          "aphia": 140700,
+          "west": {
+            "name": "Cyclopecten hoskynsi",
+            "authority": "(Forbes, 1844)",
+            "live": 0,
+            "shell": "9",
+            "aphia": 140700
+          }
+        },
+        {
+          "label": "Lima sarsii",
+          "printed": "Lima (Limatula) sarsii Lovén.",
+          "east_mark": false,
+          "aphia": 156214,
+          "west": {
+            "name": "Notolimea crassa",
+            "authority": "(Forbes, 1844)",
+            "live": 10,
+            "shell": "76",
+            "aphia": 156214
+          }
+        },
+        {
+          "label": "Lima subauriculata",
+          "printed": "» » subauriculata Mont.",
+          "east_mark": false,
+          "aphia": 140242,
+          "west": null
+        }
+      ]
+    },
+    {
+      "station": 214,
+      "depth": 533,
+      "listed_star": true,
+      "matches": [
+        {
+          "label": "Nassa limata",
+          "printed": "Nassa limata Chemn.",
+          "east_mark": false,
+          "aphia": 1115499,
+          "west": null
+        },
+        {
+          "label": "Dentalium agile",
+          "printed": "Dentalium (Antalis) agile Sars.",
+          "east_mark": false,
+          "aphia": 196374,
+          "west": null
+        },
+        {
+          "label": "Neaera rostrata",
+          "printed": "Neaera rostrata Spglr.",
+          "east_mark": false,
+          "aphia": 139453,
+          "west": {
+            "name": "Cuspidaria rostrata",
+            "authority": "(Spengler, 1793)",
+            "live": 6,
+            "shell": "3",
+            "aphia": 139453
+          }
+        },
+        {
+          "label": "Pecten hoskynsi",
+          "printed": "Pecten (Amussium) hoskynsi Forb.",
+          "east_mark": false,
+          "aphia": 140700,
+          "west": {
+            "name": "Cyclopecten hoskynsi",
+            "authority": "(Forbes, 1844)",
+            "live": 0,
+            "shell": "9",
+            "aphia": 140700
+          }
+        }
+      ]
+    },
+    {
+      "station": 229,
+      "depth": 580,
+      "listed_star": false,
+      "matches": []
+    },
+    {
+      "station": 237,
+      "depth": 588,
+      "listed_star": false,
+      "matches": [
+        {
+          "label": "Natica fusca",
+          "printed": "*Natica fusca Blainv.",
+          "east_mark": true,
+          "aphia": 140529,
+          "west": {
+            "name": "Euspira fusca",
+            "authority": "(Blainville, 1825)",
+            "live": 9,
+            "shell": "nc",
+            "aphia": 140529
+          }
+        },
+        {
+          "label": "Lyonsia aegeensis",
+          "printed": "Lyonsia aegeensis n. sp.",
+          "east_mark": false,
+          "aphia": 140289,
+          "west": null
+        },
+        {
+          "label": "Neaera rostrata",
+          "printed": "Neaera rostrata Spglr.",
+          "east_mark": false,
+          "aphia": 139453,
+          "west": {
+            "name": "Cuspidaria rostrata",
+            "authority": "(Spengler, 1793)",
+            "live": 6,
+            "shell": "3",
+            "aphia": 139453
+          }
+        }
+      ]
+    }
+  ],
+  "contrasts": {
+    "primary": {
+      "listed": {
+        "live": 0.40555555555555556,
+        "shell_only": 0.17222222222222222,
+        "any": 0.5777777777777777,
+        "stations": 5,
+        "positions": 29,
+        "live_positions": 12,
+        "shell_only_positions": 4
+      },
+      "unlisted": {
+        "live": 0.35416666666666663,
+        "shell_only": 0.1875,
+        "any": 0.5416666666666666,
+        "stations": 4,
+        "positions": 11,
+        "live_positions": 5,
+        "shell_only_positions": 2
+      },
+      "mean_live_difference": 0.05138888888888893
+    },
+    "without_213": {
+      "listed": {
+        "live": 0.3958333333333333,
+        "shell_only": 0.1875,
+        "any": 0.5833333333333334,
+        "stations": 4,
+        "positions": 11,
+        "live_positions": 4,
+        "shell_only_positions": 2
+      },
+      "unlisted": {
+        "live": 0.35416666666666663,
+        "shell_only": 0.1875,
+        "any": 0.5416666666666666,
+        "stations": 4,
+        "positions": 11,
+        "live_positions": 5,
+        "shell_only_positions": 2
+      },
+      "mean_live_difference": 0.041666666666666685
+    },
+    "deduplicate": {
+      "listed": {
+        "live": 0.3990196078431372,
+        "shell_only": 0.17352941176470588,
+        "any": 0.5725490196078431,
+        "stations": 5,
+        "positions": 28,
+        "live_positions": 11,
+        "shell_only_positions": 4
+      },
+      "unlisted": {
+        "live": 0.35416666666666663,
+        "shell_only": 0.1875,
+        "any": 0.5416666666666666,
+        "stations": 4,
+        "positions": 11,
+        "live_positions": 5,
+        "shell_only_positions": 2
+      },
+      "mean_live_difference": 0.044852941176470595
+    },
+    "only_marked_east": {
+      "listed": {
+        "live": 0.0,
+        "shell_only": 0.0,
+        "any": 0.0,
+        "stations": 3,
+        "positions": 3,
+        "live_positions": 0,
+        "shell_only_positions": 0
+      },
+      "unlisted": {
+        "live": 0.3333333333333333,
+        "shell_only": 0.16666666666666666,
+        "any": 0.5,
+        "stations": 3,
+        "positions": 4,
+        "live_positions": 1,
+        "shell_only_positions": 1
+      },
+      "mean_live_difference": -0.3333333333333333
+    },
+    "only_unmarked_east": {
+      "listed": {
+        "live": 0.4441176470588235,
+        "shell_only": 0.2735294117647059,
+        "any": 0.7176470588235294,
+        "stations": 5,
+        "positions": 26,
+        "live_positions": 12,
+        "shell_only_positions": 4
+      },
+      "unlisted": {
+        "live": 0.4166666666666667,
+        "shell_only": 0.08333333333333333,
+        "any": 0.5,
+        "stations": 3,
+        "positions": 7,
+        "live_positions": 4,
+        "shell_only_positions": 1
+      },
+      "mean_live_difference": 0.02745098039215682
+    },
+    "unresolved_all_absent": {
+      "listed": {
+        "live": 0.386231884057971,
+        "shell_only": 0.1673913043478261,
+        "any": 0.553623188405797,
+        "stations": 5,
+        "positions": 34,
+        "live_positions": 12,
+        "shell_only_positions": 4
+      },
+      "unlisted": {
+        "live": 0.35416666666666663,
+        "shell_only": 0.1875,
+        "any": 0.5416666666666666,
+        "stations": 4,
+        "positions": 11,
+        "live_positions": 5,
+        "shell_only_positions": 2
+      },
+      "mean_live_difference": 0.03206521739130436
+    },
+    "unresolved_all_live": {
+      "listed": {
+        "live": 0.42971014492753623,
+        "shell_only": 0.1673913043478261,
+        "any": 0.5971014492753624,
+        "stations": 5,
+        "positions": 34,
+        "live_positions": 17,
+        "shell_only_positions": 4
+      },
+      "unlisted": {
+        "live": 0.35416666666666663,
+        "shell_only": 0.1875,
+        "any": 0.5416666666666666,
+        "stations": 4,
+        "positions": 11,
+        "live_positions": 5,
+        "shell_only_positions": 2
+      },
+      "mean_live_difference": 0.0755434782608696
+    }
+  }
+}

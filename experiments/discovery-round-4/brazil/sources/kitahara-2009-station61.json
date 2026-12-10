@@ -1,0 +1,16 @@
+{
+  "source": "https://www.scielo.br/j/isz/a/7FrR8w4FJSnkyqD9vJNLmZb/?format=pdf",
+  "table": "Table I, printed page 227",
+  "station": 61,
+  "south_dmm": [
+    27,
+    35.18
+  ],
+  "west_dmm": [
+    47,
+    10.72
+  ],
+  "depth_m": 400,
+  "date": "2002-09-14",
+  "cited_source": "Bastos, 2004"
+}
