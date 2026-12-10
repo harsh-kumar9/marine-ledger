@@ -1,0 +1,16 @@
+{
+  "note": "Manual reading from the archived U.S. Fish and Wildlife Service station tables. Latitude and west longitude are degrees and minutes. Depth is in fathoms in printed order. A null means no time printed.",
+  "Oregon1249": {"file": "noaa196.pdf", "printed_page": 122, "day": "1955-02-26", "north": [29, 11], "west": [88, 3], "time": ["1400", "1745"], "fathoms": [205], "bottom_F": 51, "gear": "100 ft shrimp trawl"},
+  "Oregon1670": {"file": "ssrf510.pdf", "printed_page": 67, "day": "1957-02-08", "north": [29, 33], "west": [88, 10], "time": ["1340", "1435"], "fathoms": [23]},
+  "Oregon1671": {"file": "ssrf510.pdf", "printed_page": 67, "day": "1957-02-08", "north": [29, 37], "west": [88, 8], "time": ["1520", "1630"], "fathoms": [19], "gear": "52/70 ft trawl"},
+  "Oregon1672": {"file": "ssrf510.pdf", "printed_page": 67, "day": "1957-02-10", "north": [29, 41], "west": [85, 34], "time": null, "fathoms": [13], "gear": "8 ft scallop dredge"},
+  "SilverBay1665": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [34, 9], "west": [77, 43], "time": ["0000", "0100"], "fathoms": [7]},
+  "SilverBay1666": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [33, 57.5], "west": [77, 50.5], "time": ["0215", "0315"], "fathoms": [6]},
+  "SilverBay1667": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [33, 45], "west": [77, 52], "time": ["0430", "0530"], "fathoms": [5]},
+  "SilverBay1668": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [33, 36.5], "west": [77, 40], "time": ["0700", "0800"], "fathoms": [6.5, 9]},
+  "SilverBay1669": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [33, 25.5], "west": [77, 31.5], "time": ["0920", "1020"], "fathoms": [12, 13]},
+  "SilverBay1670": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [34, 11], "west": [77, 18], "time": ["1220", "1350"], "fathoms": [105, 100]},
+  "SilverBay1671": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [33, 6], "west": [77, 11], "time": ["1453", "1653"], "fathoms": [150]},
+  "SilverBay1672": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [33, 11], "west": [77, 31], "time": ["1916", "2017"], "fathoms": [32, 30]},
+  "SilverBay1673": {"file": "ssrf510.pdf", "printed_page": 106, "day": "1960-02-27", "north": [33, 14.5], "west": [77, 41], "time": ["2137", "2237"], "fathoms": [19]}
+}

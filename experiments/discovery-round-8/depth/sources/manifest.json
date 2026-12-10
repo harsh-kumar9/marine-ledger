@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-10",
+  "sources": {
+    "a0": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1957-02-10&decimalLatitude=29.520000,29.720000&decimalLongitude=-88.230000,-88.030000&limit=300",
+      "download_sha256": "7f6d487fa0c62fb5990a019177126c6b96e52e2e8fc2f4128158f3876dc5a0e1",
+      "file": "a0.json.gz",
+      "sha256": "978876e8f7ff63f9394245894d7bb2412e4a3f3085098cb914b3f67964d5c70d"
+    },
+    "p0": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1955-02-26&decimalLatitude=29.080000,29.280000&decimalLongitude=-88.150000,-87.950000&limit=300",
+      "download_sha256": "35cbe9dd092c0031a88ed5ee9a1ecc277ffd9b9370c7aac4a5e0a795fe25422e",
+      "file": "p0.json.gz",
+      "sha256": "ce13ad48c106d7ad0fad79773588369ae7ef6fe767a78e23b423cad1d766844e"
+    },
+    "m0": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1964-08-12&decimalLatitude=26.583333,26.783333&decimalLongitude=-79.183333,-78.983333&limit=300",
+      "download_sha256": "3207e4cd5cffd99c952a87bf2f49f6bf4748d9f52ca91f262a05d5342556dfce",
+      "file": "m0.json.gz",
+      "sha256": "c8773bc983c0bb75cee4fefcf13b3a8c29e52370ac9b499818ee4ec8e115f21c"
+    },
+    "av": {
+      "url": "https://api.gbif.org/v1/occurrence/1455969499/verbatim",
+      "download_sha256": "b49efd35f275235f107dcc0d35768714b18304f8f8d406e689b4d1f42291014b",
+      "file": "av.json.gz",
+      "sha256": "76c91821437c43da14386ddbadf4469631ae7e42cdfafc582100307562e9897a"
+    },
+    "pv": {
+      "url": "https://api.gbif.org/v1/occurrence/1322466193/verbatim",
+      "download_sha256": "26f1b270af8b65f8c407e7426b337ccbb2a626a10351703d84bab4a5597478c6",
+      "file": "pv.json.gz",
+      "sha256": "63ff79b78ee67bb9bab42c707c843804723c609f454cd466b88d2a7dd0e881c8"
+    },
+    "mv": {
+      "url": "https://api.gbif.org/v1/occurrence/4104116241/verbatim",
+      "download_sha256": "00f1f96d6ddb14d7089678ff7c8a22fc65a7264af37d8dd26cd5ef457e0ac9bc",
+      "file": "mv.json.gz",
+      "sha256": "0904794349e2376243e6ef0d79aa1a64c367f3cbd6ae5bb771061012c4d31ad0"
+    },
+    "agulf": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1957-02-10&decimalLatitude=23,31&decimalLongitude=-98,-80&limit=300",
+      "download_sha256": "c7d24e54910ab2707f7f3b30dbfe66d0f66b83a413431d7db932448845157683",
+      "file": "agulf.json.gz",
+      "sha256": "629bed8d7b8745c218a51d84a93541249c42e0bf24d6b04a678909727974a194"
+    },
+    "pgulf": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1955-02-26&decimalLatitude=23,31&decimalLongitude=-98,-80&limit=300",
+      "download_sha256": "f0e34564557d960100254421ddf95c20b5a2716256b187d8af697689b42c1c3a",
+      "file": "pgulf.json.gz",
+      "sha256": "fec1f244d461ef462b80a5df97d4ab9f441d0e1da1eef0228292c1710214fbf1"
+    },
+    "gulf08": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1957-02-08&decimalLatitude=25,31&decimalLongitude=-91,-83&limit=300",
+      "download_sha256": "ee20b0a87acf9c5814830bbbd70f9b35bf93b851fcfc9d9650aa33633d53b78d",
+      "file": "gulf08.json.gz",
+      "sha256": "d012469ce18dc1877028c8a5af741f04c0585eda20f8702feef9d5b2686594c4"
+    },
+    "grid": {
+      "url": "https://api.opentopodata.org/v1/gebco2020?locations=29.62,-88.13%7C29.620000,-88.119655%7C29.626359,-88.122685%7C29.628993,-88.130000%7C29.626359,-88.137315%7C29.620000,-88.140345%7C29.613641,-88.137315%7C29.611007,-88.130000%7C29.613641,-88.122685%7C29.620000,-88.078275%7C29.651796,-88.093425%7C29.664966,-88.130000%7C29.651796,-88.166575%7C29.620000,-88.181725%7C29.588204,-88.166575%7C29.575034,-88.130000%7C29.588204,-88.093425%7C29.18,-88.05%7C29.180000,-88.039700%7C29.186359,-88.042717%7C29.188993,-88.050000%7C29.186359,-88.057283%7C29.180000,-88.060300%7C29.173641,-88.057283%7C29.171007,-88.050000%7C29.173641,-88.042717%7C29.180000,-87.998498%7C29.211796,-88.013583%7C29.224966,-88.050000%7C29.211796,-88.086417%7C29.180000,-88.101502%7C29.148204,-88.086417%7C29.135034,-88.050000%7C29.148204,-88.013583%7C26.683333,-79.083333%7C26.683333,-79.073268%7C26.689692,-79.076216%7C26.692326,-79.083333%7C26.689692,-79.090450%7C26.683333,-79.093398%7C26.676974,-79.090450%7C26.674340,-79.083333%7C26.676974,-79.076216%7C26.683333,-79.033007%7C26.715129,-79.047747%7C26.728299,-79.083333%7C26.715129,-79.118919%7C26.683333,-79.133659%7C26.651537,-79.118919%7C26.638367,-79.083333%7C26.651537,-79.047747",
+      "download_sha256": "db3c40024cc03f4879471790be7c61d7d0cf34ae13d492eb1416126d55a39ab6",
+      "file": "grid.json.gz",
+      "sha256": "b59f6295613344e0e5d531c449db37de798443989da18b6540c6e3ca322f1fe6"
+    },
+    "gbgrid": {
+      "url": "https://api.opentopodata.org/v1/gebco2020?locations=26.8983,-79.1217%7C33.1,-77.18%7C29.6166667,-88.1333333%7C29.183333,-88.05",
+      "download_sha256": "e2414f4be77604c94ca51a02b37bdb392ad8c433c5864cec0502d87aa228fb43",
+      "file": "gbgrid.json.gz",
+      "sha256": "fe0c692cb6fe2607d123c3151a033ff69415a0bcda69e2691460ca21da256d43"
+    },
+    "latgrid": {
+      "url": "https://api.opentopodata.org/v1/gebco2020?locations=33.425000,-77.525000%7C33.425000,-77.514225%7C33.433993,-77.525000%7C33.425000,-77.535775%7C33.416007,-77.525000%7C33.425000,-77.471123%7C33.469966,-77.525000%7C33.425000,-77.578877%7C33.380034,-77.525000%7C34.183333,-77.300000%7C34.183333,-77.289129%7C34.192327,-77.300000%7C34.183333,-77.310871%7C34.174340,-77.300000%7C34.183333,-77.245644%7C34.228299,-77.300000%7C34.183333,-77.354356%7C34.138367,-77.300000%7C33.183333,-77.300000%7C33.183333,-77.289254%7C33.192327,-77.300000%7C33.183333,-77.310746%7C33.174340,-77.300000%7C33.183333,-77.246272%7C33.228299,-77.300000%7C33.183333,-77.353728%7C33.138367,-77.300000%7C33.190000,-77.310000%7C33.190000,-77.299254%7C33.198993,-77.310000%7C33.190000,-77.320746%7C33.181007,-77.310000%7C33.190000,-77.256268%7C33.234966,-77.310000%7C33.190000,-77.363732%7C33.145034,-77.310000%7C33.100000,-77.183333%7C33.100000,-77.172598%7C33.108993,-77.183333%7C33.100000,-77.194069%7C33.091007,-77.183333%7C33.100000,-77.129657%7C33.144966,-77.183333%7C33.100000,-77.237010%7C33.055034,-77.183333%7C33.183333,-77.516667%7C33.183333,-77.505921%7C33.192327,-77.516667%7C33.183333,-77.527412%7C33.174340,-77.516667%7C33.183333,-77.462939%7C33.228299,-77.516667%7C33.183333,-77.570394%7C33.138367,-77.516667",
+      "download_sha256": "fd88fbbe420fc75f9149369712699ff9ec026b1e697cf321561b62717e123b09",
+      "file": "latgrid.json.gz",
+      "sha256": "2680e13dfc2bb19d11777c1926b0d01cfddbe2c501111a7dcd2d2502414617b5"
+    },
+    "conus": {
+      "url": "https://api.opentopodata.org/v1/gebco2020?locations=33.183333,-79.3%7C33.18,-79.30%7C34.18,-77.3",
+      "download_sha256": "b478201228ff7d31a7b4ef558405d80f7fdd2ead8c52321083470c518737d9ce",
+      "file": "conus.json.gz",
+      "sha256": "43736455750e4a4630970619ecc4f1b4e0aa5aabee6f40c1c2410ef17b0a2bb2"
+    },
+    "anmnh": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=ark%200fca291de60942088ab47b7b6d429531",
+      "download_sha256": "4b1941322c15220aea2c92bdaed1979b7c78fdd107adc44fb51978fb3700bbcd",
+      "file": "anmnh.json.gz",
+      "sha256": "e06cb0e79f5fab298d0a4d89ad87fac85bb3a01effc6f91cb9c06a9604dc30d6"
+    },
+    "pnmnh": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=ark%20e8d8ca6b7d1b4f8e9e5db32bc9130a41",
+      "download_sha256": "bd7b28add1167fc4dabcb2f3f19b88e5dd2388995db85abcb7779beeeb216507",
+      "file": "pnmnh.json.gz",
+      "sha256": "c426f41e6f26672ea61d9567d603d56af1f311a061528b38a5bfed7e48809752"
+    },
+    "snmnh": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=sn%201671",
+      "download_sha256": "017ca976b3c652d5f4482c811f5dc58c721e5c90b0f938453055571ee1155e5e",
+      "file": "snmnh.json.gz",
+      "sha256": "ef6f32e8ba5e69bb0dd58192219d523a6bd0065ddb4d422161b15ada877fde7a"
+    },
+    "psc": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=sn%201249",
+      "download_sha256": "805e47d7ad1c7f31933f572fca5b2ee9333cfeb83a8bd2ef092b6acbd631a9d7",
+      "file": "psc.json.gz",
+      "sha256": "d1eda76f0e039bcc29190dba2d7385951e58f4b4a2ac75401e136e6687e8e6ad"
+    },
+    "sb1670": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=sn%201670",
+      "download_sha256": "34577836b4377b2d77532c0b52f9b87aaad5f7164ccf2c93bfd40e2853662757",
+      "file": "sb1670.json.gz",
+      "sha256": "c5c2b975b540b7c93dc0429d3591287eb7640e552940d19bd2882d25de6c1bd5"
+    },
+    "fish1249": {
+      "url": "https://collections.nmnh.si.edu/search/fishes/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=sn%201249",
+      "download_sha256": "3a57a34904ffca8e0a78d184f8627957f758516ac9253d83733852a982621563",
+      "file": "fish1249.json.gz",
+      "sha256": "771c1d45a593297790c7c8f11b4ec205b19c88de1b72162aec0b05fee29153da"
+    },
+    "fish1670": {
+      "url": "https://collections.nmnh.si.edu/search/fishes/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=sn%201670",
+      "download_sha256": "1e26c234bb69dc38936dc3b80c8c600384463c1641306dc61a50a0affc41fa09",
+      "file": "fish1670.json.gz",
+      "sha256": "3e04a09f6556aeb85d6bd5634c69b26fceaa57716fb705f7aad2205207fd29fe"
+    },
+    "pills": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=sn%20211",
+      "download_sha256": "641a718f3f485a524d00787fdcae953e083bce14f3c3ea2612986f4e044c8bbb",
+      "file": "pills.json.gz",
+      "sha256": "8e63a2199692dcf18e3899b27802c1ed51229d12d91209474a70e4b80bfca542"
+    },
+    "pills1": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=100&limit=100&terms=sn%20211",
+      "download_sha256": "78b56c6a9f36683a10a5b857e51a2b31f70f4c92a2f34df77707de6c2269a611",
+      "file": "pills1.json.gz",
+      "sha256": "c225d3ee6d27c9e4e13cece2d2f0b85ae760d9fbd8a02c0ec5e73eef33ff9a15"
+    },
+    "pills2": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=200&limit=100&terms=sn%20211",
+      "download_sha256": "d6be66ece0fa0b9e62ba4a055c4c29276fd00bf31e438c6f7261a0f3ef81b122",
+      "file": "pills2.json.gz",
+      "sha256": "3f3570676848a1147155036b507ce6c01a29f32853321684b1880a94cebd199c"
+    },
+    "as1": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=qn%20Astracme%20mucronata",
+      "download_sha256": "78063d5d678c162f83211befa8f6b0f30db7ef738d66defde22ffab8d9b22ba4",
+      "file": "as1.json.gz",
+      "sha256": "8b5e647f3f07941ba9e672c1d6b44a140e86ab78979e550f6720d789e5622d28"
+    },
+    "as2": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=qn%20Astrospartus%20mucronatus",
+      "download_sha256": "65f9cffe9f04a25229ecf6ce06404e9df426ec24142c3cb756a967ff6a4fe238",
+      "file": "as2.json.gz",
+      "sha256": "466f12c2ec1267675285e6311c6f5f2f4a14836de225860f596a218ab1add668"
+    },
+    "ps1": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=qn%20Astrophyton%20muricatum",
+      "download_sha256": "818fe505a2875bca92ba56e45cc5bbc02f84976d2adfbacf6a0d2b41d6810d45",
+      "file": "ps1.json.gz",
+      "sha256": "ed88684fe101c93abb4a3e80014a866b5e7ab70f40f6cd5f940c4e03ad8ef625"
+    },
+    "ps11": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=100&limit=100&terms=qn%20Astrophyton%20muricatum",
+      "download_sha256": "5c4df55b87db8d03368bf2c685d26f90ba4641a1e6b6631781c0852574db43ae",
+      "file": "ps11.json.gz",
+      "sha256": "41729e7c202c8f6453ccc3217d07b28459531ec422f2ddbeea80373faa3d9c6f"
+    },
+    "ps12": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=200&limit=100&terms=qn%20Astrophyton%20muricatum",
+      "download_sha256": "9acea3eca6e544ff869fd93db11352468c7a1ed9b7613e56ec04e0f00abad6e4",
+      "file": "ps12.json.gz",
+      "sha256": "230ca646d5994bfce246d72f568dd3a463bf7d48e4f1f4551b946eff359c221d"
+    },
+    "east": {
+      "url": "https://collections.nmnh.si.edu/search/iz/search.php?action=1&qtype=12&view=Grid&start=0&limit=100&terms=sn%2031281",
+      "download_sha256": "f9a02043f64149d8088dce48388eae340d04da230e020196caeda6ae23e6e539",
+      "file": "east.json.gz",
+      "sha256": "549d1d249b6bac7ca893f8d774a7ef6b89ea5afc8b35e0383701bba846bad789"
+    },
+    "eastday": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1977-03&decimalLatitude=26.88,26.91&decimalLongitude=-79.14,-79.10&limit=300",
+      "download_sha256": "e1d13f686ca1db6726d2fd0951ec87d5e079d1cafb640a6d478d95cdf7682c5f",
+      "file": "eastday.json.gz",
+      "sha256": "446379d396bf93733e5735cb6512413859e2dc710357f4463fbf5fa6ecf2c388"
+    },
+    "synt": {
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Astrospartus%20mucronatus?like=false&marine_only=false",
+      "download_sha256": "6ff4c433a7a41408f143c38eea1d259648b092521dfae9553c924e1a138a4974",
+      "file": "synt.json.gz",
+      "sha256": "35d800936ed9ef1a3a9c11ac1296574163258a26009943ff4672f2fbba87362a"
+    },
+    "silver": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1960-02-27&decimalLatitude=33,33.2&decimalLongitude=-77.28,-77.08&limit=300",
+      "download_sha256": "50729066e09611b2f40006408fff7c84dfe6154d3aa17207089593a2afa5f0b8",
+      "file": "silver.json.gz",
+      "sha256": "2ad62b7937d361d5963fb19f182dbc84397b98f4f5926123d4784384a9716d2a"
+    },
+    "region": {
+      "url": "https://api.gbif.org/v1/occurrence/search?eventDate=1960-02-27&decimalLatitude=32.6,34.7&decimalLongitude=-79.7,-76.45&limit=300",
+      "download_sha256": "8ccad75429a6639b076433a21a64f850fcc98c66d37906e73302587e1415b1e0",
+      "file": "region.json.gz",
+      "sha256": "5ded4ed35b2033dcd23e49fea1df9d8f60516ab7ccfdf3238110d960c51ce396"
+    },
+    "casv": {
+      "url": "https://api.gbif.org/v1/occurrence/473231492/verbatim",
+      "download_sha256": "37ffe21e49b48210f25f8ea7c0cff2c890bd2da68e0cbd0e059be910a9e0512e",
+      "file": "casv.json.gz",
+      "sha256": "480473ae4498dc3d72b12745fa2f1669e86b6697f0730da6a2f193c9c0cc57ce"
+    },
+    "mczv": {
+      "url": "https://api.gbif.org/v1/occurrence/863127377/verbatim",
+      "download_sha256": "01d6524b539d3b84f7febb4fa2cd2f3f7373901546f0a298c6fadd979b8675a7",
+      "file": "mczv.json.gz",
+      "sha256": "dd0a767183c1295c73a0f9e4c4f7e65fe1db8e85e4c7e8d55cc049ee31f4b9ae"
+    },
+    "umv": {
+      "url": "https://api.gbif.org/v1/occurrence/4104110838/verbatim",
+      "download_sha256": "841a9cdc2797a5fcc112073f60bf98d891cef959ea54052ad6b8ec628d8e1489",
+      "file": "umv.json.gz",
+      "sha256": "8aff3ce990c1cfe725ad0e0b133fa778dab998176bd771ab0eeb0cd1dda8f543"
+    },
+    "starfish": {
+      "url": "https://invertebase.org/portal/collections/individual/index.php?occid=7812104",
+      "download_sha256": "3265a0cd4fe39d771fa69fdfd094bf55880a53586b02dd1e027f8be7a2389051",
+      "file": "starfish.html.gz",
+      "sha256": "11d13cca0a8ff98e490d11aae5555b40bbb14a6c46e2f105bd65abd276759d19"
+    },
+    "delta": {
+      "url": "https://invertebase.org/portal/collections/individual/index.php?occid=7880107",
+      "download_sha256": "6593ee3fa831ea1dcba50383f78422454925dda03e7e4c1e2f750eeea040a0c6",
+      "file": "delta.html.gz",
+      "sha256": "993e70db161a142e3b802aaf6f0305275200328eab40043aabd52ca67c1cb33c"
+    },
+    "noaa196": {
+      "url": "https://spo.nmfs.noaa.gov/sites/default/files/legacy-pdfs/SSRF196.pdf",
+      "download_sha256": "2e64ff08554c7715a00269245c79737ab20dae543972528f6a0061e3d03698ae",
+      "file": "noaa196.pdf",
+      "pages_one_based": [
+        3,
+        126
+      ],
+      "sha256": "082e56b34524216cc8a9db8b06c260851649f697fc5cf4477fe48f19762d89f5"
+    },
+    "ssrf510": {
+      "url": "https://spo.nmfs.noaa.gov/SSRF/SSRF510.pdf",
+      "download_sha256": "af715abaefd189335151cfd9c64e94e3a70b9708c24c95b35d7fd36ba4bebb6b",
+      "file": "ssrf510.pdf",
+      "pages_one_based": [
+        3,
+        73,
+        112
+      ],
+      "sha256": "6d884219b25c32124f8526f2f9cc0000018c5e63ceecefc1642a90e3ad62d350"
+    },
+    "stations": {
+      "file": "stations.json",
+      "method": "Manual reading of the two archived reports, including the adjacent control stations.",
+      "sha256": "d3ec348dbf83b8487a58f0d4bbf7520f4cc644c3da7a9700b1f15f972792424a"
+    }
+  }
+}

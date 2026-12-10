@@ -1,0 +1,4 @@
+{
+ "trigger": "A control on the way to checking the second 1671 recovered Silver Bay 1670 printed at 34°11′N, 77°18′W between stations at 33°25.5′N and 33°06′N. The fish database contains one large 34° group and two 33.19° records. The latter are already visible. The exact GEBCO depths at the proposed 33°11′ and printed 34°11′ positions have not been consulted.",
+ "prediction": "If the 34 is a one-degree recording error, changing only the latitude degree to 33 should greatly reduce both inter-station transit speeds, and 100–105 fathoms should match gridded bathymetry considerably better. Check both locations, nearby stations and the 33.19° alternative, count event-linked lots with incompatible/local coordinates and preserve competing depths. This test alone cannot settle corrected coordinates. Search independent cruise literature, direct museum records, and assess whether a prior correction already exists."
+}

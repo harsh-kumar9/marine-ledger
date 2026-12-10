@@ -1,0 +1,4 @@
+{
+ "known": "The initial test recovered two NMNH lots labelled Astrospartus mucronatus, the historical synonym on USNM 1233479, from a different vessel's 1671. The shallowest record has no vessel or gear and a different collecting event ID from the three Oregon 1671 comparators. The Oregon 1249 target has an explicit vessel, gear and date.",
+ "test": "Check the published Silver Bay 1671 row and its flanking controls. Check all Smithsonian invertebrate records at 1249 for alternative vessels and the same taxa at contrasting depths. Compare the complete NMNH invertebrate search for Astracme mucronata and Astrospartus mucronatus, including any shallow outliers, and verify whether 1671 is exceptional as a repeated station number across vessels. Verify exact synonyms. Keep event IDs, gear and dates visible. Multiple lots from the same station are a single event. A shared station number does not prove a reassignment."
+}

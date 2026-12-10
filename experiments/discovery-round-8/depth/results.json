@@ -1,0 +1,501 @@
+{
+  "starting_cases": {
+    "USNM 1233479": {
+      "species": "Astracme mucronata",
+      "day": "1957-02-10",
+      "original_metres": [
+        35.0
+      ],
+      "nearby": 4,
+      "station_including_target": 4,
+      "GBIF_keys": [
+        1455969499,
+        1456276820,
+        1456383963,
+        1456431039
+      ],
+      "other_keys": [],
+      "bathymetry_m": {
+        "center": 38.0,
+        "1km_min_max": [
+          38.0,
+          40.0
+        ],
+        "5km_min_max": [
+          37.0,
+          42.0
+        ]
+      }
+    },
+    "USNM 1226457": {
+      "species": "Astrophyton muricatum",
+      "day": "1955-02-26",
+      "original_metres": [
+        375.0,
+        375.0
+      ],
+      "nearby": 13,
+      "station_including_target": 6,
+      "GBIF_keys": [
+        1317370955,
+        1318352374,
+        1320923116,
+        1320972427,
+        1321455121,
+        1322466193
+      ],
+      "other_keys": [
+        1317681579,
+        1318887261,
+        1319073078,
+        1319618838,
+        1320078614,
+        1320461138,
+        1321768339
+      ],
+      "bathymetry_m": {
+        "center": 459.0,
+        "1km_min_max": [
+          420.0,
+          497.0
+        ],
+        "5km_min_max": [
+          304.0,
+          641.0
+        ]
+      }
+    },
+    "41.803": {
+      "species": "Astrophyton muricatum",
+      "day": "1964-08-12",
+      "original_metres": [
+        393.0,
+        394.0
+      ],
+      "nearby": 40,
+      "station_including_target": 30,
+      "GBIF_keys": [
+        1317436374,
+        1317551123,
+        1317793678,
+        1317971263,
+        1318776644,
+        1318945399,
+        1319092089,
+        1319248522,
+        1319679358,
+        1319716075,
+        1319903931,
+        1320472663,
+        1321166811,
+        1321188491,
+        1321470009,
+        1321515416,
+        1321863335,
+        1322194777,
+        1322566407,
+        1322749295,
+        4104092879,
+        4104095693,
+        4104100455,
+        4104100532,
+        4104102970,
+        4104102971,
+        4104116241,
+        5206989350,
+        5207008301,
+        5207045305
+      ],
+      "other_keys": [
+        624186722,
+        624235809,
+        1321523110,
+        1321867505,
+        2556900621,
+        2556902467,
+        2556903705,
+        2556904054,
+        4104095613,
+        4104111051
+      ],
+      "bathymetry_m": {
+        "center": 555.0,
+        "1km_min_max": [
+          531.0,
+          577.0
+        ],
+        "5km_min_max": [
+          397.0,
+          642.0
+        ]
+      }
+    }
+  },
+  "Oregon": {
+    "1671": {
+      "lot": "USNM 1233479",
+      "event": 10692740,
+      "vessel": null,
+      "logged_day": "1957-02-08",
+      "database_day": "1957-02-10",
+      "days_later_in_catalogue": 2,
+      "converted_depth_m": 34.7472,
+      "grid_at_log_m": 37.0,
+      "other_IZ_events": {
+        "10693623": 3
+      },
+      "all_IZ_hits": 19,
+      "adjacent_controls": {
+        "1670": [
+          863151441
+        ],
+        "1672": [
+          1317215626
+        ]
+      }
+    },
+    "1249": {
+      "lot": "USNM 1226457",
+      "event": 10664833,
+      "vessel": "Oregon R/V",
+      "logged_day": "1955-02-26",
+      "database_day": "1955-02-26",
+      "days_later_in_catalogue": 0,
+      "converted_depth_m": 374.904,
+      "grid_at_log_m": 442.0,
+      "fish_lots": [
+        "USNM 157795",
+        "USNM 157862",
+        "USNM 158147",
+        "USNM 158968",
+        "USNM RAD100038"
+      ],
+      "bottom_C": 10.6,
+      "station_number_all_IZ_vessels": {
+        "missing": 4,
+        "Pillsbury R/V": 9,
+        "Oregon R/V": 1,
+        "Fish Hawk R/V": 10
+      }
+    }
+  },
+  "Pillsbury": {
+    "USNM_lots": 23,
+    "USNM_event": 502960,
+    "USNM_range_m": [
+      384,
+      403
+    ],
+    "Miami_original_depths": {
+      "8.377": "18 m",
+      "40.974": "393-394 meters",
+      "44.154": "393-394 meters",
+      "44.133": "393-394 meters",
+      "30.10524": "393-394 m",
+      "30.10502": "393",
+      "41.803": "393-394 meters"
+    },
+    "Miami_box_dredge": [
+      "8.377",
+      "40.974",
+      "44.154",
+      "44.133",
+      "30.10524",
+      "30.10502",
+      "41.803"
+    ]
+  },
+  "taxon_search": {
+    "Astracme_including_synonym": {
+      "records": 23,
+      "catalogue_numbers": 23,
+      "unique_event_ids": 19,
+      "with_depth": 21
+    },
+    "Astrophyton": {
+      "records": 201,
+      "catalogue_numbers": 199,
+      "unique_event_ids": 183,
+      "with_depth": 174
+    },
+    "duplicate_catalogue_numbers": [
+      "USNM 1409904",
+      "USNM 1676241"
+    ],
+    "Astracme_shallower_than_100m": [
+      "USNM 1233479"
+    ],
+    "Astrophyton_at_least_300m": [
+      "USNM 1226457",
+      "USNM E35104",
+      "USNM 7422"
+    ],
+    "same_number_different_vessel": {
+      "USNM 1233479": [
+        null,
+        10692740,
+        "1957-02-10",
+        35
+      ],
+      "USNM 1234707": [
+        "Silver Bay R/V",
+        329979,
+        "1960-02-27",
+        274
+      ],
+      "USNM 1234712": [
+        "Silver Bay R/V",
+        329979,
+        "1960-02-27",
+        274
+      ]
+    },
+    "other_1671_fathoms_to_m": 274.32,
+    "full_day_shared": [],
+    "only_shared_event": 204782,
+    "lots": {
+      "USNM E50109": [
+        "Astracme mucronata",
+        "2010"
+      ],
+      "USNM E50108": [
+        "Astracme mucronata",
+        "16 Feb 2006"
+      ],
+      "USNM E35104": [
+        "Astrophyton muricatum",
+        "1 Oct 1987"
+      ]
+    },
+    "exact_event_lots": 15,
+    "other_31281_lots": 8,
+    "grid_at_event_m": 334.0
+  },
+  "Silver_Bay_1670": {
+    "regional_day_hits": 73,
+    "station_counts": {
+      "1670": {
+        "matched": 22
+      },
+      "1671": {
+        "matched": 18
+      },
+      "1672": {
+        "matched": 6
+      }
+    },
+    "fields_with_printed_position": {
+      "CAS": 2,
+      "UF": 11,
+      "NCSM": 2,
+      "USNM": 4
+    },
+    "printed_GBIF_keys": [
+      473231492,
+      624068074,
+      624076688,
+      624093530,
+      624094411,
+      624124677,
+      624135312,
+      624138074,
+      624138083,
+      624184931,
+      624185271,
+      1229429441,
+      1318957499,
+      1319017787,
+      1322178689,
+      1322213879,
+      1998297270,
+      2423948875,
+      3426440373
+    ],
+    "MCZ_GBIF_keys": [
+      863127377,
+      863152932
+    ],
+    "USNM_mollusk": "USNM 765578",
+    "minutes_between_tows": [
+      120,
+      63
+    ],
+    "other_legs_knots_between_and_start_to_start": {
+      "1665-1666": [
+        10.46,
+        5.81
+      ],
+      "1666-1667": [
+        10.06,
+        5.59
+      ],
+      "1667-1668": [
+        8.75,
+        5.25
+      ],
+      "1668-1669": [
+        9.82,
+        5.61
+      ],
+      "1671-1672": [
+        7.34,
+        3.99
+      ],
+      "1672-1673": [
+        6.81,
+        3.86
+      ]
+    },
+    "other_leg_maxima": [
+      10.46,
+      5.81
+    ],
+    "log_depth_m": [
+      182.88,
+      192.024
+    ],
+    "printed": {
+      "position": [
+        34.183333,
+        -77.3
+      ],
+      "km_from_previous_to_next": [
+        86.85,
+        120.94
+      ],
+      "knots_between_tows": [
+        23.45,
+        62.19
+      ],
+      "knots_start_to_start": [
+        15.63,
+        25.61
+      ],
+      "bathymetry_m": {
+        "center": 24.0,
+        "1km_min_max": [
+          24.0,
+          25.0
+        ],
+        "5km_min_max": [
+          22.0,
+          26.0
+        ]
+      }
+    },
+    "change_34_to_33": {
+      "position": [
+        33.183333,
+        -77.3
+      ],
+      "km_from_previous_to_next": [
+        34.05,
+        14.28
+      ],
+      "knots_between_tows": [
+        9.19,
+        7.34
+      ],
+      "knots_start_to_start": [
+        6.13,
+        3.02
+      ],
+      "bathymetry_m": {
+        "center": 176.0,
+        "1km_min_max": [
+          156.0,
+          188.0
+        ],
+        "5km_min_max": [
+          69.0,
+          230.0
+        ]
+      }
+    },
+    "MCZ": {
+      "position": [
+        33.19,
+        -77.31
+      ],
+      "km_from_previous_to_next": [
+        32.89,
+        15.47
+      ],
+      "knots_between_tows": [
+        8.88,
+        7.95
+      ],
+      "knots_start_to_start": [
+        5.92,
+        3.28
+      ],
+      "bathymetry_m": {
+        "center": 155.0,
+        "1km_min_max": [
+          126.0,
+          174.0
+        ],
+        "5km_min_max": [
+          67.0,
+          219.0
+        ]
+      }
+    },
+    "mollusk_label": {
+      "position": [
+        33.183333,
+        -79.3
+      ],
+      "km_from_previous_to_next": [
+        167.13,
+        197.29
+      ],
+      "knots_between_tows": [
+        45.12,
+        101.45
+      ],
+      "knots_start_to_start": [
+        30.08,
+        41.78
+      ],
+      "bathymetry_m": {
+        "center": 5.0
+      }
+    },
+    "controls": {
+      "1669": {
+        "center": 22.0,
+        "1km_min_max": [
+          20.0,
+          23.0
+        ],
+        "5km_min_max": [
+          23.0,
+          26.0
+        ]
+      },
+      "1671": {
+        "center": 289.0,
+        "1km_min_max": [
+          282.0,
+          314.0
+        ],
+        "5km_min_max": [
+          240.0,
+          346.0
+        ]
+      },
+      "1672": {
+        "center": 51.0,
+        "1km_min_max": [
+          49.0,
+          57.0
+        ],
+        "5km_min_max": [
+          44.0,
+          125.0
+        ]
+      }
+    }
+  }
+}

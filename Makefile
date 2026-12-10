@@ -50,3 +50,4 @@ verify: test
 	$(PYTHON) experiments/discovery-round-7/stars/size/verify.py --check
 	$(PYTHON) experiments/discovery-round-7/stars/verify.py --check
 	$(PYTHON) experiments/discovery-round-7/stars/geography/verify.py --check
+	$(PYTHON) experiments/discovery-round-8/depth/verify.py --check

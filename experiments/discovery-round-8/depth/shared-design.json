@@ -1,0 +1,4 @@
+{
+ "trigger": "The NMNH species-list screen revealed both species at Eastward 31281, recorded depth 320 m, and an Albatross 2139 Astrophyton at 393 m. These observations are exploratory. No detailed records for the Eastward collecting event have yet been inspected here.",
+ "test": "Check all NMNH hits for both species plus the old Astrospartus name. Match nonempty vessel, station and day and compare exact NMNH event identifiers, coordinates and information in historical identifications. Report all dual-name stations, flag cases in which the names refer to the same lot, a later redetermination or apparent split lot. Check independent collections and older references for the shared haul and any available taxonomic account. A documented occurrence of two different labels in one haul does not establish biological coexistence."
+}
